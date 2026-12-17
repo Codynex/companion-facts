@@ -449,6 +449,156 @@
       "ref": "Revelation 1:9",
       "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Patmos/",
       "added": "2026-11-05"
+    },
+    {
+      "id": "q_matthias",
+      "mode": "who",
+      "q": {
+        "en": "Who was chosen by lot to replace Judas Iscariot as an apostle?",
+        "ta": "யூதாஸ் இஸ்காரியோத்துக்குப் பதிலாக அப்போஸ்தலராகச் சீட்டுப்போட்டுத் தேர்ந்தெடுக்கப்பட்டவர் யார்?"
+      },
+      "options": [
+        {
+          "en": "Barnabas",
+          "ta": "பர்னபா"
+        },
+        {
+          "en": "Silas",
+          "ta": "சீலா"
+        },
+        {
+          "en": "Stephen",
+          "ta": "ஸ்தேவான்"
+        },
+        {
+          "en": "Matthias",
+          "ta": "மத்தியா"
+        }
+      ],
+      "answer": 3,
+      "ref": "Acts 1:23-26",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Matthias/",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "q_book_handwriting_wall",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book tells about the hand that wrote on the wall at Belshazzar’s feast?",
+        "ta": "பெல்ஷாத்சாரின் விருந்தில் ஒரு கை சுவரில் எழுதியதைப் பற்றி எந்த பைபிள் புத்தகம் சொல்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Ezekiel",
+          "ta": "எசேக்கியேல்"
+        },
+        {
+          "en": "Daniel",
+          "ta": "தானியேல்"
+        },
+        {
+          "en": "Esther",
+          "ta": "எஸ்தர்"
+        },
+        {
+          "en": "Jeremiah",
+          "ta": "எரேமியா"
+        }
+      ],
+      "answer": 1,
+      "ref": "Daniel 5:5, 25-30",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Belshazzar/",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "q_cana_first_miracle",
+      "mode": "basics",
+      "q": {
+        "en": "In which town did Jesus perform his first miracle, turning water into wine?",
+        "ta": "தண்ணீரைத் திராட்சமதுவாக மாற்றி இயேசு தன் முதல் அற்புதத்தை எந்த ஊரில் செய்தார்?"
+      },
+      "options": [
+        {
+          "en": "Cana",
+          "ta": "கானா"
+        },
+        {
+          "en": "Nazareth",
+          "ta": "நாசரேத்து"
+        },
+        {
+          "en": "Capernaum",
+          "ta": "கப்பர்நகூம்"
+        },
+        {
+          "en": "Bethany",
+          "ta": "பெத்தானியா"
+        }
+      ],
+      "answer": 0,
+      "ref": "John 2:1-11",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Cana/",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "q_wilderness_40",
+      "mode": "basics",
+      "q": {
+        "en": "For how many years did Jehovah say Israel would wander in the wilderness after the bad report of the ten spies?",
+        "ta": "பத்து உளவாளிகள் கெட்ட செய்தி சொன்ன பிறகு, இஸ்ரவேலர்கள் வனாந்தரத்தில் எத்தனை வருஷம் அலைவார்கள் என்று யெகோவா சொன்னார்?"
+      },
+      "options": [
+        {
+          "en": "7 years",
+          "ta": "7 வருஷம்"
+        },
+        {
+          "en": "12 years",
+          "ta": "12 வருஷம்"
+        },
+        {
+          "en": "40 years",
+          "ta": "40 வருஷம்"
+        },
+        {
+          "en": "70 years",
+          "ta": "70 வருஷம்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Numbers 14:33, 34",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/numbers/14",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "q_samuel_anoints_david",
+      "mode": "who",
+      "q": {
+        "en": "Which prophet anointed young David, Jesse’s youngest son, in Bethlehem?",
+        "ta": "பெத்லகேமில் ஈசாயின் கடைசி மகனான தாவீதை அபிஷேகம் செய்த தீர்க்கதரிசி யார்?"
+      },
+      "options": [
+        {
+          "en": "Nathan",
+          "ta": "நாத்தான்"
+        },
+        {
+          "en": "Samuel",
+          "ta": "சாமுவேல்"
+        },
+        {
+          "en": "Elijah",
+          "ta": "எலியா"
+        },
+        {
+          "en": "Gad",
+          "ta": "காத்"
+        }
+      ],
+      "answer": 1,
+      "ref": "1 Samuel 16:1, 11-13",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/1-samuel/16/",
+      "added": "2026-12-18"
     }
   ],
   "removed": []

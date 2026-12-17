@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-05",
+ "updated": "2026-12-18",
  "removed": [],
  "facts": [
   {
@@ -3473,6 +3473,440 @@
    "srcTitle": {
     "en": "Insight: Abraham",
     "ta": "Insight: ஆபிரகாம்"
+   }
+  },
+  {
+   "id": "mephibosheth",
+   "cat": "character",
+   "scene": "city",
+   "book": 10,
+   "chapter": 9,
+   "title": {
+    "en": "Mephibosheth at the king’s table",
+    "ta": "ராஜாவின் மேஜையில் மேவிபோசேத்"
+   },
+   "text": {
+    "en": "Jonathan’s son Mephibosheth was lamed in both feet as a child of five. Remembering his promise to Jonathan, King David gave him Saul’s land and a regular place at his table. Later Ziba falsely accused him, and David split the land between them; Mephibosheth said Ziba could have it all, since the king was back safely.",
+    "ta": "யோனத்தானின் மகன் மேவிபோசேத் ஐந்து வயதில் இரண்டு கால்களும் ஊனமானார். யோனத்தானுக்குக் கொடுத்த வாக்கை நினைத்து, தாவீது ராஜா சவுலின் நிலத்தை அவருக்குக் கொடுத்து, தினமும் தன் மேஜையில் சாப்பிட இடம் கொடுத்தார். பிறகு சீபா அவரைப் பற்றிப் பொய் சொன்னான்; தாவீது நிலத்தை இருவருக்கும் பிரித்தார். ராஜா பத்திரமாகத் திரும்பி வந்ததே போதும், நிலம் முழுவதையும் சீபாவே எடுத்துக்கொள்ளட்டும் என்று மேவிபோசேத் சொன்னார்."
+   },
+   "lesson": {
+    "en": "When we are treated unfairly, we can stay humble instead of becoming bitter.",
+    "ta": "அநியாயமாக நடத்தப்படும்போது கசப்படையாமல் மனத்தாழ்மையோடு இருக்கலாம்."
+   },
+   "ref": {
+    "en": "2 Samuel 4:4; 9:1-13; 16:1-4; 19:24-30",
+    "ta": "2 சாமுவேல் 4:4; 9:1-13; 16:1-4; 19:24-30"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Mephibosheth/"
+   },
+   "srcTitle": {
+    "en": "Insight: Mephibosheth",
+    "ta": "Insight: மேவிபோசேத்"
+   }
+  },
+  {
+   "id": "shemaiah",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 14,
+   "chapter": 12,
+   "title": {
+    "en": "Shemaiah speaks to Rehoboam",
+    "ta": "ரெகொபெயாமிடம் செமாயா பேசுகிறார்"
+   },
+   "text": {
+    "en": "When the ten tribes broke away in 997 B.C.E., the prophet Shemaiah told King Rehoboam from Jehovah not to fight them. Later, when Egypt’s King Shishak invaded Judah, Shemaiah said Jehovah had left them because they had left him. The king and his princes humbled themselves, so Jehovah did not let Judah be completely destroyed.",
+    "ta": "கி.மு. 997-ல் பத்துக் கோத்திரங்கள் பிரிந்துபோனபோது, அவர்களோடு போர் செய்ய வேண்டாம் என்று யெகோவா சொன்னதை தீர்க்கதரிசி செமாயா ரெகொபெயாம் ராஜாவிடம் சொன்னார். பிறகு எகிப்து ராஜா சீஷாக் யூதாவைத் தாக்கியபோது, ‘நீங்கள் யெகோவாவை விட்டுவிட்டதால் அவரும் உங்களை விட்டுவிட்டார்’ என்று செமாயா சொன்னார். ராஜாவும் அதிகாரிகளும் தங்களைத் தாழ்த்திக்கொண்டதால், யூதா முழுவதுமாக அழிய யெகோவா விடவில்லை."
+   },
+   "lesson": {
+    "en": "Humbly accepting correction from Jehovah can soften the outcome of our mistakes.",
+    "ta": "யெகோவா தரும் திருத்தத்தை மனத்தாழ்மையோடு ஏற்றுக்கொண்டால், நம் தவறுகளின் விளைவுகள் குறையலாம்."
+   },
+   "ref": {
+    "en": "1 Kings 12:21-24 · 2 Chronicles 12:1-12",
+    "ta": "1 ராஜாக்கள் 12:21-24 · 2 நாளாகமம் 12:1-12"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Shemaiah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Shemaiah",
+    "ta": "Insight: செமாயா"
+   }
+  },
+  {
+   "id": "no_interest_poor",
+   "cat": "law",
+   "scene": "field",
+   "book": 2,
+   "chapter": 22,
+   "title": {
+    "en": "No interest from the needy",
+    "ta": "ஏழையிடம் வட்டி வாங்கக் கூடாது"
+   },
+   "text": {
+    "en": "Under the Law, an Israelite who lent money to a poor fellow Israelite was not to charge him interest. No one was to profit from a brother’s hard times. Faithful Israelites kept this rule, and Jesus went further, urging his followers to lend even when they expect nothing back.",
+    "ta": "திருச்சட்டத்தின்படி, ஏழையான சக இஸ்ரவேலனுக்குப் பணம் கடன் கொடுக்கும் இஸ்ரவேலன் அவனிடம் வட்டி வாங்கக் கூடாது. சகோதரனுடைய கஷ்ட காலத்தைப் பயன்படுத்தி யாரும் லாபம் சம்பாதிக்கக் கூடாது. உண்மையுள்ள இஸ்ரவேலர்கள் இந்தச் சட்டத்தைக் கடைப்பிடித்தார்கள்; திரும்பக் கிடைக்கும் என்று எதிர்பார்க்காமலேயே கடன் கொடுக்கும்படி இயேசு இன்னும் ஒருபடி மேலே போய்ச் சொன்னார்."
+   },
+   "lesson": {
+    "en": "Help people in need without looking for a way to gain from them.",
+    "ta": "கஷ்டப்படுகிறவர்களிடமிருந்து லாபம் பார்க்காமல் அவர்களுக்கு உதவுங்கள்."
+   },
+   "ref": {
+    "en": "Exodus 22:25 · Leviticus 25:35-37 · Luke 6:34, 35",
+    "ta": "யாத்திராகமம் 22:25 · லேவியராகமம் 25:35-37 · லூக்கா 6:34, 35"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Interest/"
+   },
+   "srcTitle": {
+    "en": "Insight: Interest",
+    "ta": "Insight: வட்டி"
+   }
+  },
+  {
+   "id": "big_evening_meal",
+   "cat": "parable",
+   "scene": "city",
+   "book": 42,
+   "chapter": 14,
+   "title": {
+    "en": "The big evening meal",
+    "ta": "பெரிய இரவு விருந்து"
+   },
+   "text": {
+    "en": "Jesus told of a man who invited many to a grand evening meal. When it was ready, the guests made excuses: one had bought a field, another five pairs of cattle, another had just married. The angry host sent his slave to bring in the poor, crippled, blind and lame, and then others from the roads, so his house would be full.",
+    "ta": "ஒருவர் பெரிய இரவு விருந்து வைத்து நிறைய பேரை அழைத்ததைப் பற்றி இயேசு சொன்னார். விருந்து தயாரானபோது, அழைக்கப்பட்டவர்கள் சாக்குப்போக்குச் சொன்னார்கள்: ஒருவன் நிலம் வாங்கியிருந்தான், இன்னொருவன் ஐந்து ஜோடி மாடுகள் வாங்கியிருந்தான், வேறொருவன் அப்போதுதான் கல்யாணம் செய்திருந்தான். கோபமடைந்த அந்த மனிதர், ஏழைகளையும் ஊனமானவர்களையும் பார்வையற்றவர்களையும் முடவர்களையும், பிறகு வழியில் இருந்தவர்களையும் கூட்டிவர அடிமையை அனுப்பினார்; இப்படி அவருடைய வீடு நிறைந்தது."
+   },
+   "lesson": {
+    "en": "Don’t let everyday matters crowd out Jehovah’s invitation.",
+    "ta": "அன்றாட வேலைகள் யெகோவாவின் அழைப்பைத் தள்ளிவிட இடம் கொடுக்காதீர்கள்."
+   },
+   "ref": {
+    "en": "Luke 14:15-24",
+    "ta": "லூக்கா 14:15-24"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/luke/14"
+   },
+   "srcTitle": {
+    "en": "Study Bible: Luke 14",
+    "ta": "Study Bible: லூக்கா 14"
+   }
+  },
+  {
+   "id": "paralytic_roof",
+   "cat": "miracle",
+   "scene": "city",
+   "book": 41,
+   "chapter": 2,
+   "title": {
+    "en": "Lowered through the roof",
+    "ta": "கூரை வழியாக இறக்கப்பட்டவர்"
+   },
+   "text": {
+    "en": "In Capernaum the house where Jesus taught was so crowded that four men could not carry their paralyzed friend inside. They opened the roof and lowered him on his stretcher. Seeing their faith, Jesus forgave the man’s sins, then told him to get up and go home, and he walked out carrying his stretcher as everyone praised God.",
+    "ta": "கப்பர்நகூமில் இயேசு கற்பித்த வீட்டில் அவ்வளவு கூட்டம் இருந்ததால், முடக்குவாதக்காரரான தங்கள் நண்பரை நான்கு பேரால் உள்ளே கொண்டுபோக முடியவில்லை. அதனால் கூரையைத் திறந்து, அவரைப் படுக்கையோடு கீழே இறக்கினார்கள். அவர்களுடைய விசுவாசத்தைப் பார்த்த இயேசு, அவருடைய பாவங்களை மன்னித்தார்; பிறகு எழுந்து வீட்டுக்குப் போகச் சொன்னார். அவர் தன் படுக்கையைத் தூக்கிக்கொண்டு நடந்துபோனார், எல்லாரும் கடவுளைப் புகழ்ந்தார்கள்."
+   },
+   "lesson": {
+    "en": "Faith keeps looking for a way to bring others close to Jesus.",
+    "ta": "மற்றவர்களை இயேசுவிடம் கொண்டுவர விசுவாசம் வழிகளைத் தேடிக்கொண்டே இருக்கும்."
+   },
+   "ref": {
+    "en": "Mark 2:1-12 · Luke 5:17-26",
+    "ta": "மாற்கு 2:1-12 · லூக்கா 5:17-26"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/jesus/ministry-in-galilee/paralyzed-man-sins-forgiven/"
+   },
+   "srcTitle": {
+    "en": "Jesus book: Chapter 26",
+    "ta": "இயேசு புத்தகம்: அதிகாரம் 26"
+   }
+  },
+  {
+   "id": "spoke_in_illustrations",
+   "cat": "prophecy",
+   "scene": "sower",
+   "book": 40,
+   "chapter": 13,
+   "title": {
+    "en": "Taught with illustrations",
+    "ta": "உவமைகளால் கற்பித்தார்"
+   },
+   "text": {
+    "en": "Psalm 78:2 spoke of opening the mouth with a proverbial saying. Matthew noted that Jesus fulfilled this: when teaching the crowds he used illustrations, and without one he would not speak to them. His simple pictures of seeds, nets and pearls carried deep truths.",
+    "ta": "உவமையோடு வாய் திறந்து பேசுவதைப் பற்றி சங்கீதம் 78:2 சொன்னது. இயேசு அதை நிறைவேற்றினார் என்று மத்தேயு குறிப்பிட்டார்: கூட்டங்களுக்குக் கற்பித்தபோது அவர் உவமைகளைப் பயன்படுத்தினார், உவமை இல்லாமல் அவர்களிடம் பேசவில்லை. விதைகள், வலைகள், முத்துக்கள் போன்ற எளிய உதாரணங்கள் மூலம் ஆழமான உண்மைகளைச் சொன்னார்."
+   },
+   "lesson": {
+    "en": "Simple, familiar examples help others grasp Bible truths.",
+    "ta": "எளிய, பழக்கமான உதாரணங்கள் பைபிள் உண்மைகளை மற்றவர்கள் புரிந்துகொள்ள உதவும்."
+   },
+   "ref": {
+    "en": "Psalm 78:2 · Matthew 13:34, 35",
+    "ta": "சங்கீதம் 78:2 · மத்தேயு 13:34, 35"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Illustrations/"
+   },
+   "srcTitle": {
+    "en": "Insight: Illustrations",
+    "ta": "Insight: உவமைகள்"
+   }
+  },
+  {
+   "id": "work_for_jehovah",
+   "cat": "principle",
+   "scene": "field",
+   "book": 51,
+   "chapter": 3,
+   "title": {
+    "en": "Work as for Jehovah",
+    "ta": "யெகோவாவுக்காக வேலை செய்யுங்கள்"
+   },
+   "text": {
+    "en": "Paul told Christian slaves in Colossae to do their work whole-souled, as if for Jehovah rather than for men. Even when no human noticed, Jehovah saw their effort, and he would reward them with an inheritance.",
+    "ta": "கொலோசெயில் இருந்த கிறிஸ்தவ அடிமைகளிடம், மனிதர்களுக்காக அல்ல, யெகோவாவுக்காகச் செய்வதுபோல முழு மனதோடு வேலை செய்யும்படி பவுல் சொன்னார். எந்த மனிதரும் கவனிக்காவிட்டாலும், அவர்களுடைய முயற்சியை யெகோவா பார்த்தார்; அதற்குப் பலனாக அவர்களுக்குச் சொத்தைக் கொடுப்பார்."
+   },
+   "lesson": {
+    "en": "Do your daily work well, knowing Jehovah sees your effort.",
+    "ta": "யெகோவா உங்கள் முயற்சியைப் பார்க்கிறார் என்பதை மனதில் வைத்து அன்றாட வேலையை நன்றாகச் செய்யுங்கள்."
+   },
+   "ref": {
+    "en": "Colossians 3:22-24",
+    "ta": "கொலோசெயர் 3:22-24"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/publications/bible/study-bible/books/colossians/3/"
+   },
+   "srcTitle": {
+    "en": "Study Bible: Colossians 3",
+    "ta": "Study Bible: கொலோசெயர் 3"
+   }
+  },
+  {
+   "id": "anger_sunset",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 49,
+   "chapter": 4,
+   "title": {
+    "en": "Before the sun sets",
+    "ta": "சூரியன் மறைவதற்கு முன்"
+   },
+   "text": {
+    "en": "Anger can sometimes be justified, but Paul warned not to let it turn into sin by holding on to it. Don’t let the sun go down while you are still provoked, or the Devil gets an opening. When a problem is with a brother, take steps to make peace soon.",
+    "ta": "சில சமயம் கோபப்படுவதில் நியாயம் இருக்கலாம்; ஆனால் அதை மனதில் வைத்துக்கொண்டு பாவமாக மாற விடக் கூடாது என்று பவுல் எச்சரித்தார். எரிச்சல் இருக்கும்போதே சூரியன் மறைய விடாதீர்கள், இல்லையென்றால் பிசாசுக்கு இடம் கொடுத்துவிடுவீர்கள். சகோதரரோடு பிரச்சினை இருந்தால், சீக்கிரமாகச் சமாதானம் செய்ய முயற்சி எடுங்கள்."
+   },
+   "lesson": {
+    "en": "Settle hurt feelings quickly instead of carrying them overnight.",
+    "ta": "மனக்காயங்களை இரவு வரை சுமக்காமல் சீக்கிரமாகச் சரிசெய்யுங்கள்."
+   },
+   "ref": {
+    "en": "Ephesians 4:26, 27 · Matthew 5:23, 24 · James 1:19, 20",
+    "ta": "எபேசியர் 4:26, 27 · மத்தேயு 5:23, 24 · யாக்கோபு 1:19, 20"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Anger/"
+   },
+   "srcTitle": {
+    "en": "Insight: Anger",
+    "ta": "Insight: கோபம்"
+   }
+  },
+  {
+   "id": "babylon_ruins",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 23,
+   "chapter": 13,
+   "title": {
+    "en": "Babylon left in ruins",
+    "ta": "பாழடைந்த பாபிலோன்"
+   },
+   "text": {
+    "en": "Isaiah foretold that mighty Babylon would be swept away and in time never be lived in again. Cyrus’ army took the city on the night of October 5, 539 B.C.E. People still lived there for centuries afterward, but today Babylon lies desolate, a field of ruins about 50 miles (80 km) south of Baghdad.",
+    "ta": "வல்லமையான பாபிலோன் அழிக்கப்படும் என்றும், காலப்போக்கில் அங்கே யாருமே குடியிருக்க மாட்டார்கள் என்றும் ஏசாயா முன்னறிவித்தார். கி.மு. 539, அக்டோபர் 5 இரவு கோரேசுவின் படை அந்த நகரத்தைக் கைப்பற்றியது. அதற்குப் பிறகும் பல நூற்றாண்டுகள் அங்கே மக்கள் வாழ்ந்தார்கள்; ஆனால் இன்று பாக்தாத்துக்குத் தெற்கே சுமார் 80 கிலோமீட்டர் தூரத்தில் பாபிலோன் வெறும் இடிபாடுகளாகக் கிடக்கிறது."
+   },
+   "lesson": {
+    "en": "Jehovah’s word comes true, even when it takes centuries.",
+    "ta": "பல நூற்றாண்டுகள் ஆனாலும் யெகோவாவின் வார்த்தை நிறைவேறும்."
+   },
+   "ref": {
+    "en": "Isaiah 13:19, 20; 14:22, 23 · Jeremiah 51:37",
+    "ta": "ஏசாயா 13:19, 20; 14:22, 23 · எரேமியா 51:37"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/brochures/A-Book-For-All-People/A-Book-of-Prophecy/"
+   },
+   "srcTitle": {
+    "en": "A Book for All People: Prophecy",
+    "ta": "எல்லாருக்குமான புத்தகம்: தீர்க்கதரிசனம்"
+   }
+  },
+  {
+   "id": "bad_company",
+   "cat": "principle",
+   "scene": "city",
+   "book": 46,
+   "chapter": 15,
+   "title": {
+    "en": "Friends shape us",
+    "ta": "நண்பர்கள் நம்மை மாற்றுகிறார்கள்"
+   },
+   "text": {
+    "en": "Paul warned that bad associations ruin good habits. Proverbs adds that walking with wise people makes us wise, while keeping company with fools leads to harm. The Bible shows examples like Dinah and Jehoshaphat, who got into trouble through the company they kept.",
+    "ta": "கெட்ட சகவாசம் நல்ல பழக்கங்களைக் கெடுத்துவிடும் என்று பவுல் எச்சரித்தார். ஞானமுள்ளவர்களோடு நடப்பவன் ஞானமுள்ளவனாவான், முட்டாள்களோடு பழகுகிறவன் கஷ்டப்படுவான் என்று நீதிமொழிகள் சொல்கிறது. தங்கள் சகவாசத்தால் பிரச்சினையில் மாட்டிக்கொண்ட தீனாள், யோசபாத் போன்றவர்களின் உதாரணங்களும் பைபிளில் இருக்கின்றன."
+   },
+   "lesson": {
+    "en": "Choose close friends who love Jehovah and help you do right.",
+    "ta": "யெகோவாவை நேசிக்கிற, சரியானதைச் செய்ய உதவுகிற நண்பர்களைத் தேர்ந்தெடுங்கள்."
+   },
+   "ref": {
+    "en": "1 Corinthians 15:33 · Proverbs 13:20 · 2 Timothy 2:22",
+    "ta": "1 கொரிந்தியர் 15:33 · நீதிமொழிகள் 13:20 · 2 தீமோத்தேயு 2:22"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Association/"
+   },
+   "srcTitle": {
+    "en": "Insight: Association",
+    "ta": "Insight: சகவாசம்"
+   }
+  },
+  {
+   "id": "best_use_time",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 49,
+   "chapter": 5,
+   "title": {
+    "en": "Make the best use of your time",
+    "ta": "நேரத்தை ஞானமாகப் பயன்படுத்துங்கள்"
+   },
+   "text": {
+    "en": "Paul urged Christians to watch how they walk and make the best use of their time. Jesus showed the way: he went to quiet places early to pray. Setting priorities, picking a calm setting and cutting distractions such as a phone help us give time to prayer, study and meditation.",
+    "ta": "எப்படி நடக்கிறோம் என்பதைக் கவனித்து, நேரத்தை மிகச் சிறந்த விதத்தில் பயன்படுத்தும்படி பவுல் கிறிஸ்தவர்களிடம் சொன்னார். இயேசு அதற்கு முன்மாதிரி வைத்தார்: ஜெபம் செய்ய அதிகாலையில் அமைதியான இடத்துக்குப் போனார். எது முக்கியம் என்று தீர்மானிப்பது, அமைதியான இடத்தைத் தேர்ந்தெடுப்பது, போன் போன்ற கவனச்சிதறல்களைக் குறைப்பது ஆகியவை ஜெபம், படிப்பு, தியானம் ஆகியவற்றுக்கு நேரம் ஒதுக்க உதவும்."
+   },
+   "lesson": {
+    "en": "Plan quiet time each day for prayer and Bible study.",
+    "ta": "ஜெபத்துக்கும் பைபிள் படிப்புக்கும் தினமும் அமைதியான நேரத்தைத் திட்டமிடுங்கள்."
+   },
+   "ref": {
+    "en": "Ephesians 5:15-17 · Mark 1:35 · Luke 10:38-42",
+    "ta": "எபேசியர் 5:15-17 · மாற்கு 1:35 · லூக்கா 10:38-42"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/watchtower-study-january-2022/Make-the-Best-Use-of-Your-Time/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Best Use of Your Time",
+    "ta": "காவற்கோபுரம்: நேரத்தை ஞானமாக"
+   }
+  },
+  {
+   "id": "bethlehem",
+   "cat": "prophecy",
+   "scene": "stars",
+   "book": 33,
+   "chapter": 5,
+   "title": {
+    "en": "Born in Bethlehem",
+    "ta": "பெத்லகேமில் பிறந்தார்"
+   },
+   "text": {
+    "en": "The prophet Micah foretold that a ruler for Israel would come out of Bethlehem Ephrathah, a small town of Judah. Matthew records that Jesus was born in Bethlehem of Judea in the days of King Herod, just as Micah had said.",
+    "ta": "இஸ்ரவேலை ஆட்சி செய்யப்போகிறவர் யூதாவின் சிறிய ஊரான பெத்லகேம் எப்பிராத்தாவிலிருந்து வருவார் என்று தீர்க்கதரிசி மீகா முன்னறிவித்தார். மீகா சொன்னபடியே, ஏரோது ராஜாவின் காலத்தில் இயேசு யூதேயாவிலுள்ள பெத்லகேமில் பிறந்தார் என்று மத்தேயு பதிவு செய்திருக்கிறார்."
+   },
+   "lesson": {
+    "en": "Fulfilled details like this help us trust the Bible’s other promises.",
+    "ta": "இப்படி நிறைவேறிய விவரங்கள் பைபிளின் மற்ற வாக்குறுதிகளை நம்ப உதவுகின்றன."
+   },
+   "ref": {
+    "en": "Micah 5:2 · Matthew 2:1",
+    "ta": "மீகா 5:2 · மத்தேயு 2:1"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/introduction/messianic-prophecies/"
+   },
+   "srcTitle": {
+    "en": "Study Bible: Messianic prophecies",
+    "ta": "Study Bible: மேசியா பற்றிய தீர்க்கதரிசனங்கள்"
+   }
+  },
+  {
+   "id": "contentment",
+   "cat": "principle",
+   "scene": "field",
+   "book": 54,
+   "chapter": 6,
+   "title": {
+    "en": "Content with enough",
+    "ta": "போதும் என்ற மனம்"
+   },
+   "text": {
+    "en": "Paul wrote that godly devotion together with contentment is a great gain. We brought nothing into the world and can take nothing out, so having food and covering is enough. He warned that those set on getting rich fall into temptation, and that the love of money, not money itself, leads to much harm.",
+    "ta": "போதும் என்ற மனதோடு கூடிய தேவபக்தி பெரிய லாபம் என்று பவுல் எழுதினார். நாம் இந்த உலகத்துக்கு எதையும் கொண்டுவரவில்லை, எதையும் கொண்டுபோகவும் முடியாது; அதனால் உணவும் உடையும் இருந்தால் போதும். பணக்காரராக வேண்டும் என்று தீர்மானிக்கிறவர்கள் சோதனையில் விழுவார்கள் என்றும், பணம் அல்ல, பண ஆசைதான் பல கேடுகளுக்குக் காரணம் என்றும் அவர் எச்சரித்தார்."
+   },
+   "lesson": {
+    "en": "Be thankful for what you need and keep Jehovah first.",
+    "ta": "தேவையானது இருப்பதற்கு நன்றியோடு இருந்து யெகோவாவுக்கு முதலிடம் கொடுங்கள்."
+   },
+   "ref": {
+    "en": "1 Timothy 6:6-10",
+    "ta": "1 தீமோத்தேயு 6:6-10"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/1-timothy/6/"
+   },
+   "srcTitle": {
+    "en": "Study note: 1 Timothy 6:6",
+    "ta": "Study note: 1 தீமோத்தேயு 6:6"
+   }
+  },
+  {
+   "id": "cyrus",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 23,
+   "chapter": 45,
+   "title": {
+    "en": "Cyrus, named in advance",
+    "ta": "முன்பே பெயர் சொல்லப்பட்ட கோரேசு"
+   },
+   "text": {
+    "en": "Well over 150 years before Cyrus came to power, Isaiah named him as the one Jehovah would use to free His people. Cyrus took Babylon in 539 B.C.E.; historians say his men entered along the lowered bed of the Euphrates. Then, in 538 or 537 B.C.E., he issued a decree letting the Jews go home and rebuild Jehovah’s temple.",
+    "ta": "கோரேசு ஆட்சிக்கு வருவதற்கு 150-க்கும் அதிகமான வருஷங்களுக்கு முன்பே, தம் மக்களை விடுவிக்க யெகோவா பயன்படுத்தப்போகிறவர் அவர்தான் என்று ஏசாயா அவருடைய பெயரைச் சொன்னார். கி.மு. 539-ல் கோரேசு பாபிலோனைக் கைப்பற்றினார்; தண்ணீர் குறைந்த யூப்ரடீஸ் ஆற்றின் வழியாக அவருடைய வீரர்கள் நுழைந்ததாக சரித்திராசிரியர்கள் சொல்கிறார்கள். பிறகு கி.மு. 538 அல்லது 537-ல், யூதர்கள் தங்கள் தேசத்துக்குத் திரும்பிப்போய் யெகோவாவின் ஆலயத்தைத் திரும்பக் கட்டலாம் என்று கட்டளை கொடுத்தார்."
+   },
+   "lesson": {
+    "en": "Jehovah can foretell and guide events long before they happen.",
+    "ta": "எதுவும் நடப்பதற்கு ரொம்ப முன்பே யெகோவாவால் அதை முன்னறிவித்து வழிநடத்த முடியும்."
+   },
+   "ref": {
+    "en": "Isaiah 44:26–45:4 · Ezra 1:1-4",
+    "ta": "ஏசாயா 44:26–45:4 · எஸ்றா 1:1-4"
+   },
+   "added": "2026-12-18",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Cyrus/"
+   },
+   "srcTitle": {
+    "en": "Insight: Cyrus",
+    "ta": "Insight: கோரேசு"
    }
   }
  ]
