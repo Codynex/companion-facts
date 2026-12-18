@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "removed": [],
  "facts": [
   {
@@ -3907,6 +3907,440 @@
    "srcTitle": {
     "en": "Insight: Cyrus",
     "ta": "Insight: கோரேசு"
+   }
+  },
+  {
+   "id": "apollos",
+   "cat": "character",
+   "scene": "city",
+   "book": 44,
+   "chapter": 18,
+   "title": {
+    "en": "Apollos learns more",
+    "ta": "அப்பொல்லோ இன்னும் கற்றுக்கொள்கிறார்"
+   },
+   "text": {
+    "en": "Apollos, a Jew from Alexandria, spoke well and knew the Scriptures, but at first he knew only John’s baptism. Aquila and Priscilla quietly explained the way of God to him more accurately. In Corinth he went on to build up the brothers, and Paul said Apollos had watered what Paul had planted, while God made it grow.",
+    "ta": "அலெக்சந்திரியாவைச் சேர்ந்த யூதரான அப்பொல்லோ நன்றாகப் பேசுபவர், வேதவசனங்களை நன்கு அறிந்தவர்; ஆனால், ஆரம்பத்தில் யோவானின் ஞானஸ்நானத்தைப் பற்றி மட்டுமே அவருக்குத் தெரிந்திருந்தது. ஆக்கில்லாவும் பிரிஸ்கில்லாளும் தனியாக அழைத்து கடவுளுடைய வழியை இன்னும் திருத்தமாக அவருக்கு விளக்கினார்கள். பிறகு கொரிந்துவில் அவர் சகோதரர்களைப் பலப்படுத்தினார்; பவுல் நட்டதற்கு அப்பொல்லோ தண்ணீர் ஊற்றினார், கடவுளே வளரச் செய்தார் என்று பவுல் சொன்னார்."
+   },
+   "lesson": {
+    "en": "Even a gifted teacher keeps learning, and humbly accepts help from others.",
+    "ta": "திறமையான போதகரும் தொடர்ந்து கற்றுக்கொண்டு, மற்றவர்களின் உதவியை மனத்தாழ்மையோடு ஏற்றுக்கொள்கிறார்."
+   },
+   "ref": {
+    "en": "Acts 18:24-28 · 1 Corinthians 3:5-9",
+    "ta": "அப்போஸ்தலர் 18:24-28 · 1 கொரிந்தியர் 3:5-9"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Apollos/"
+   },
+   "srcTitle": {
+    "en": "Insight: Apollos",
+    "ta": "Insight: அப்பொல்லோ"
+   }
+  },
+  {
+   "id": "hosea",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 28,
+   "chapter": 1,
+   "title": {
+    "en": "Hosea, a prophet to Israel",
+    "ta": "இஸ்ரவேலுக்கு வந்த தீர்க்கதரிசி ஓசியா"
+   },
+   "text": {
+    "en": "Hosea son of Beeri prophesied for a long time, through the reigns of Uzziah, Jotham, Ahaz and Hezekiah of Judah, and of Jeroboam II of Israel. Amos, Isaiah and Micah served in the same era. His message was aimed mainly at the northern kingdom, which his book often calls Israel or Ephraim.",
+    "ta": "பெயேரியின் மகனான ஓசியா நீண்ட காலம் தீர்க்கதரிசனம் சொன்னார்; யூதாவின் ராஜாக்களான உசியா, யோதாம், ஆகாஸ், எசேக்கியா ஆகியோரின் காலத்திலும் இஸ்ரவேலின் இரண்டாம் யெரொபெயாமின் காலத்திலும் சேவை செய்தார். ஆமோஸ், ஏசாயா, மீகா ஆகியோரும் அதே காலத்தில் சேவை செய்தார்கள். அவருடைய செய்தி முக்கியமாக வடக்கு ராஜ்யத்துக்கு இருந்தது; அவருடைய புத்தகம் அதை அடிக்கடி இஸ்ரவேல் அல்லது எப்பிராயீம் என்று அழைக்கிறது."
+   },
+   "lesson": {
+    "en": "Faithful service to Jehovah can last through many years and many changes.",
+    "ta": "பல வருஷங்களும் பல மாற்றங்களும் வந்தாலும் யெகோவாவுக்கு உண்மையோடு சேவை செய்ய முடியும்."
+   },
+   "ref": {
+    "en": "Hosea 1:1",
+    "ta": "ஓசியா 1:1"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hosea/"
+   },
+   "srcTitle": {
+    "en": "Insight: Hosea",
+    "ta": "Insight: ஓசியா"
+   }
+  },
+  {
+   "id": "love_foreigner",
+   "cat": "law",
+   "scene": "field",
+   "book": 3,
+   "chapter": 19,
+   "title": {
+    "en": "Love the foreigner",
+    "ta": "அன்னியரை நேசியுங்கள்"
+   },
+   "text": {
+    "en": "The Law told Israel to treat a foreign resident like one of their own and to love him as themselves, since they had once been foreigners in Egypt. He was not to be cheated or judged unfairly, gleanings were left in the fields for him, and the cities of refuge were open to him too.",
+    "ta": "தங்கள் மத்தியில் குடியிருக்கும் அன்னியரைத் தங்களில் ஒருவரைப் போல நடத்தி, தங்களைப் போலவே நேசிக்கும்படி திருச்சட்டம் இஸ்ரவேலர்களிடம் சொன்னது; ஏனென்றால், ஒருகாலத்தில் அவர்களும் எகிப்தில் அன்னியர்களாக இருந்தார்கள். அவரை ஏமாற்றவோ அநியாயமாகத் தீர்ப்பு செய்யவோ கூடாது; வயல்களில் அவருக்காகச் சிந்திய கதிர்கள் விட்டுவைக்கப்பட்டன; அடைக்கல நகரங்களும் அவருக்குத் திறந்திருந்தன."
+   },
+   "lesson": {
+    "en": "Remembering our own hard times helps us show kindness to people from other places.",
+    "ta": "நாம் பட்ட கஷ்டங்களை நினைத்துப் பார்த்தால், வேறு இடங்களிலிருந்து வந்தவர்களிடம் கருணை காட்டுவோம்."
+   },
+   "ref": {
+    "en": "Leviticus 19:33, 34 · Deuteronomy 24:14, 17-21",
+    "ta": "லேவியராகமம் 19:33, 34 · உபாகமம் 24:14, 17-21"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Alien-Resident/"
+   },
+   "srcTitle": {
+    "en": "Insight: Alien Resident",
+    "ta": "Insight: அன்னியர்"
+   }
+  },
+  {
+   "id": "seed_grows",
+   "cat": "parable",
+   "scene": "sower",
+   "book": 41,
+   "chapter": 4,
+   "title": {
+    "en": "The seed that grows by itself",
+    "ta": "தானாக வளரும் விதை"
+   },
+   "text": {
+    "en": "Jesus told of a man who scatters seed, then sleeps and gets up day after day while it sprouts and grows in a way he does not understand: first a blade, then the head, then the full grain. When it is ripe, he harvests it. The Watchtower applies this to the growth of truth in a person’s heart, which happens gradually and cannot be forced.",
+    "ta": "ஒருவர் விதையைத் தூவிவிட்டு, தினமும் தூங்கி எழுந்திருக்கிறார்; அவருக்குப் புரியாத விதத்தில் அது முளைத்து வளருகிறது: முதலில் பயிர், பிறகு கதிர், பிறகு முற்றிய தானியம். அது விளைந்ததும் அவர் அறுவடை செய்கிறார் என்று இயேசு சொன்னார். ஒருவருடைய இதயத்தில் சத்தியம் படிப்படியாக வளருகிறது, அதை அவசரப்படுத்த முடியாது என்று காவற்கோபுரம் இதைப் பொருத்துகிறது."
+   },
+   "lesson": {
+    "en": "Keep sharing the Bible’s message patiently; it is God who makes it grow.",
+    "ta": "பைபிள் செய்தியைப் பொறுமையாகத் தொடர்ந்து சொல்லுங்கள்; கடவுளே அதை வளரச் செய்கிறார்."
+   },
+   "ref": {
+    "en": "Mark 4:26-29",
+    "ta": "மாற்கு 4:26-29"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20080715/It-Is-God-Who-Makes-It-Grow/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: God makes it grow",
+    "ta": "காவற்கோபுரம்: கடவுள் வளரச் செய்கிறார்"
+   }
+  },
+  {
+   "id": "born_blind",
+   "cat": "miracle",
+   "scene": "city",
+   "book": 43,
+   "chapter": 9,
+   "title": {
+    "en": "The man born blind",
+    "ta": "பிறவியிலேயே பார்வையற்றவர்"
+   },
+   "text": {
+    "en": "On a Sabbath in Jerusalem, Jesus’ disciples asked whose sin caused a man to be born blind. Jesus said it was not because of his or his parents’ sin, and that God’s works would be seen in him. He put a paste of clay on the man’s eyes and sent him to wash in the pool of Siloam, and the man came back seeing.",
+    "ta": "எருசலேமில் ஒரு ஓய்வுநாளில், ஒருவன் பிறவியிலேயே பார்வையற்றவனாகப் பிறந்ததற்கு யாருடைய பாவம் காரணம் என்று சீஷர்கள் இயேசுவிடம் கேட்டார்கள். அவனுடைய பாவமோ அவனுடைய பெற்றோரின் பாவமோ காரணம் இல்லை, கடவுளுடைய செயல்கள் அவன் மூலம் தெரியவரும் என்று இயேசு சொன்னார். அவனுடைய கண்களில் களிமண்ணைப் பூசி, சீலோவாம் குளத்தில் கழுவச் சொன்னார்; அவன் பார்வை பெற்றுத் திரும்பி வந்தான்."
+   },
+   "lesson": {
+    "en": "Instead of blaming those who suffer, we can look for ways to help them.",
+    "ta": "கஷ்டப்படுகிறவர்களைக் குற்றம் சொல்வதற்குப் பதிலாக, அவர்களுக்கு உதவ வழிகளைத் தேடலாம்."
+   },
+   "ref": {
+    "en": "John 9:1-17",
+    "ta": "யோவான் 9:1-17"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/jesus/ministry-in-judea/heals-man-born-blind/"
+   },
+   "srcTitle": {
+    "en": "Jesus book: Man born blind",
+    "ta": "இயேசு புத்தகம்: பார்வையற்றவர்"
+   }
+  },
+  {
+   "id": "rejected_stone",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 19,
+   "chapter": 118,
+   "title": {
+    "en": "The stone the builders rejected",
+    "ta": "கட்டுபவர்கள் ஒதுக்கிய கல்"
+   },
+   "text": {
+    "en": "Psalm 118 foretold that a stone the builders threw aside would become the chief stone of the corner. Jesus quoted this and applied it to himself, and Peter told the rulers in Jerusalem that Jesus was that stone: rejected by men but chosen by God.",
+    "ta": "கட்டுபவர்கள் ஒதுக்கிய கல் மூலைக்குத் தலைக்கல்லாக ஆகும் என்று சங்கீதம் 118 முன்னறிவித்தது. இயேசு இதை மேற்கோள் காட்டி தனக்குப் பொருத்தினார்; மனிதர்கள் ஒதுக்கினாலும் கடவுள் தேர்ந்தெடுத்த அந்தக் கல் இயேசுதான் என்று எருசலேமின் தலைவர்களிடம் பேதுரு சொன்னார்."
+   },
+   "lesson": {
+    "en": "What people reject, Jehovah may value highly; his view is what counts.",
+    "ta": "மனிதர்கள் ஒதுக்குவதை யெகோவா உயர்வாக மதிக்கலாம்; அவருடைய கண்ணோட்டம்தான் முக்கியம்."
+   },
+   "ref": {
+    "en": "Psalm 118:22 · Matthew 21:42 · Acts 4:10-12",
+    "ta": "சங்கீதம் 118:22 · மத்தேயு 21:42 · அப்போஸ்தலர் 4:10-12"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Cornerstone/"
+   },
+   "srcTitle": {
+    "en": "Insight: Cornerstone",
+    "ta": "Insight: மூலைக்கல்"
+   }
+  },
+  {
+   "id": "love_covers",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 60,
+   "chapter": 4,
+   "title": {
+    "en": "Love covers many sins",
+    "ta": "அன்பு பல பாவங்களை மூடும்"
+   },
+   "text": {
+    "en": "Peter urged Christians to have intense love for one another, because love covers a great many sins. This does not mean hiding serious wrongdoing. It means not spreading talk about the everyday faults of our brothers and sisters, since all of us stumble at times.",
+    "ta": "ஒருவர்மேல் ஒருவர் ஊக்கமான அன்பு காட்டும்படி பேதுரு கிறிஸ்தவர்களிடம் சொன்னார்; ஏனென்றால், அன்பு ஏராளமான பாவங்களை மூடும். பெரிய தவறுகளை மறைக்க வேண்டும் என்று இதற்கு அர்த்தம் இல்லை. நம் சகோதர சகோதரிகளின் சின்னச் சின்னக் குறைகளைப் பற்றிப் பேசிப் பரப்பக் கூடாது என்பதுதான் அர்த்தம்; ஏனென்றால், நாம் எல்லாருமே சில சமயம் தவறுகிறோம்."
+   },
+   "lesson": {
+    "en": "Let small faults pass instead of talking about them.",
+    "ta": "சின்னக் குறைகளைப் பற்றிப் பேசாமல் அவற்றை விட்டுவிடுங்கள்."
+   },
+   "ref": {
+    "en": "1 Peter 4:8 · Proverbs 17:9 · James 3:2",
+    "ta": "1 பேதுரு 4:8 · நீதிமொழிகள் 17:9 · யாக்கோபு 3:2"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/brochures/Keep-on-the-Watch/Above-All-Things-Have-Intense-Love/"
+   },
+   "srcTitle": {
+    "en": "Keep on the Watch: Intense love",
+    "ta": "விழித்திருங்கள்: ஊக்கமான அன்பு"
+   }
+  },
+  {
+   "id": "daniel",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 27,
+   "chapter": 6,
+   "title": {
+    "en": "Daniel",
+    "ta": "தானியேல்"
+   },
+   "text": {
+    "en": "Taken to Babylon as a young man, Daniel chose vegetables and water rather than the king’s food so as not to defile himself, and God gave him wisdom. Decades later under Darius, jealous officials got a law passed against praying to anyone but the king. Daniel kept praying to his God, was thrown into the lions’ pit, and an angel kept him safe.",
+    "ta": "இளைஞராக பாபிலோனுக்குக் கொண்டுபோகப்பட்ட தானியேல், தன்னைத் தீட்டுப்படுத்திக்கொள்ளக் கூடாது என்பதற்காக ராஜாவின் உணவுக்குப் பதிலாகக் காய்கறிகளையும் தண்ணீரையும் கேட்டார்; கடவுள் அவருக்கு ஞானம் கொடுத்தார். பல வருஷங்களுக்குப் பிறகு தரியுவின் காலத்தில், பொறாமைப்பட்ட அதிகாரிகள் ராஜாவைத் தவிர வேறு யாரிடமும் ஜெபம் செய்யக் கூடாது என்று சட்டம் கொண்டுவந்தார்கள். தானியேல் தொடர்ந்து தன் கடவுளிடம் ஜெபம் செய்தார்; சிங்கக் குகையில் தூக்கிப்போடப்பட்டார், ஒரு தேவதூதர் அவரைக் காப்பாற்றினார்."
+   },
+   "lesson": {
+    "en": "Staying loyal to Jehovah in small choices prepares us for big tests.",
+    "ta": "சின்னத் தீர்மானங்களில் யெகோவாவுக்கு உண்மையாக இருந்தால், பெரிய சோதனைகளுக்குத் தயாராக இருப்போம்."
+   },
+   "ref": {
+    "en": "Daniel 1:8-17 · 6:4-22",
+    "ta": "தானியேல் 1:8-17 · 6:4-22"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Daniel/"
+   },
+   "srcTitle": {
+    "en": "Insight: Daniel",
+    "ta": "Insight: தானியேல்"
+   }
+  },
+  {
+   "id": "daniel_image",
+   "cat": "prophecy",
+   "scene": "stars",
+   "book": 27,
+   "chapter": 2,
+   "title": {
+    "en": "The immense image",
+    "ta": "பிரமாண்டமான சிலை"
+   },
+   "text": {
+    "en": "Nebuchadnezzar dreamed of a huge image with a head of gold, chest and arms of silver, belly and thighs of copper, legs of iron and feet of iron mixed with clay. Daniel explained that the metals stood for a series of kingdoms, starting with Babylon. A stone cut out without hands struck the image and crushed it, picturing God’s Kingdom, which will end all those kingdoms and stand forever.",
+    "ta": "தலை தங்கத்தாலும், மார்பும் கைகளும் வெள்ளியாலும், வயிறும் தொடைகளும் செம்பாலும், கால்கள் இரும்பாலும், பாதங்கள் இரும்பும் களிமண்ணும் கலந்தும் இருந்த பெரிய சிலையை நேபுகாத்நேச்சார் கனவில் பார்த்தான். பாபிலோனில் ஆரம்பித்து ஒன்றன்பின் ஒன்றாக வரும் ராஜ்யங்களை அந்த உலோகங்கள் குறிப்பதாக தானியேல் விளக்கினார். கைகளால் வெட்டப்படாத ஒரு கல் சிலையைத் தாக்கி நொறுக்கியது; அது கடவுளுடைய அரசாங்கத்தைக் குறிக்கிறது, அது அந்த ராஜ்யங்களையெல்லாம் முடிவுக்குக் கொண்டுவந்து என்றென்றும் நிலைத்திருக்கும்."
+   },
+   "lesson": {
+    "en": "Human governments come and go, but God’s Kingdom will last forever.",
+    "ta": "மனித அரசாங்கங்கள் வந்து போகும், ஆனால் கடவுளுடைய அரசாங்கம் என்றென்றும் நிலைத்திருக்கும்."
+   },
+   "ref": {
+    "en": "Daniel 2:31-45",
+    "ta": "தானியேல் 2:31-45"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1101999023"
+   },
+   "srcTitle": {
+    "en": "Daniel’s Prophecy: The immense image",
+    "ta": "தானியேல் தீர்க்கதரிசனம்: பிரமாண்டமான சிலை"
+   }
+  },
+  {
+   "id": "david",
+   "cat": "character",
+   "scene": "field",
+   "book": 9,
+   "chapter": 16,
+   "title": {
+    "en": "David",
+    "ta": "தாவீது"
+   },
+   "text": {
+    "en": "David, the youngest of Jesse’s eight sons, was anointed by Samuel and later struck down Goliath with a sling stone. He became king over Judah at Hebron at 30, in 1077 B.C.E., ruling there 7½ years and then 33 years from Jerusalem. When he sinned with Bath-sheba, he accepted Nathan’s rebuke and sincerely repented.",
+    "ta": "ஈசாயின் எட்டு மகன்களில் கடைசி மகனான தாவீதை சாமுவேல் அபிஷேகம் செய்தார்; பிறகு தாவீது கவணில் கல் வைத்து கோலியாத்தை வீழ்த்தினார். கி.மு. 1077-ல் தன் 30 வயதில் எப்ரோனில் யூதாவுக்கு ராஜாவானார்; அங்கே ஏழரை வருஷமும் பிறகு எருசலேமிலிருந்து 33 வருஷமும் ஆட்சி செய்தார். பத்சேபாளோடு பாவம் செய்தபோது, நாத்தான் சொன்ன கண்டிப்பை ஏற்றுக்கொண்டு உண்மையாக மனம் திருந்தினார்."
+   },
+   "lesson": {
+    "en": "When we sin, humbly accepting correction opens the way to Jehovah’s mercy.",
+    "ta": "நாம் பாவம் செய்யும்போது, மனத்தாழ்மையோடு கண்டிப்பை ஏற்றுக்கொண்டால் யெகோவாவின் இரக்கத்தைப் பெறலாம்."
+   },
+   "ref": {
+    "en": "1 Samuel 16:1-13; 17:45-50 · 2 Samuel 5:4, 5; 12:1-13",
+    "ta": "1 சாமுவேல் 16:1-13; 17:45-50 · 2 சாமுவேல் 5:4, 5; 12:1-13"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/David/"
+   },
+   "srcTitle": {
+    "en": "Insight: David",
+    "ta": "Insight: தாவீது"
+   }
+  },
+  {
+   "id": "dorcas",
+   "cat": "character",
+   "scene": "city",
+   "book": 44,
+   "chapter": 9,
+   "title": {
+    "en": "Dorcas",
+    "ta": "தொர்க்காள்"
+   },
+   "text": {
+    "en": "Dorcas, also called Tabitha, was a disciple in Joppa known for her good deeds, such as making clothes for needy widows. When she died in 36 C.E., the disciples sent for Peter, and the widows showed him the garments she had made. Peter prayed and raised her to life, and many in Joppa became believers.",
+    "ta": "தபீத்தாள் என்றும் அழைக்கப்பட்ட தொர்க்காள் யோப்பாவில் இருந்த ஒரு சீஷி; ஏழை விதவைகளுக்கு உடைகள் தைத்துக் கொடுப்பது போன்ற நல்ல செயல்களுக்குப் பெயர் பெற்றவள். கி.பி. 36-ல் அவள் இறந்தபோது சீஷர்கள் பேதுருவை வரவழைத்தார்கள்; அவள் தைத்த உடைகளை விதவைகள் அவருக்குக் காட்டினார்கள். பேதுரு ஜெபம் செய்து அவளை உயிரோடு எழுப்பினார்; யோப்பாவில் நிறைய பேர் விசுவாசிகளானார்கள்."
+   },
+   "lesson": {
+    "en": "Simple acts of kindness are remembered and valued.",
+    "ta": "சின்னச் சின்ன அன்பான செயல்களை மற்றவர்கள் நினைவில் வைத்து மதிக்கிறார்கள்."
+   },
+   "ref": {
+    "en": "Acts 9:36-42",
+    "ta": "அப்போஸ்தலர் 9:36-42"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Dorcas/"
+   },
+   "srcTitle": {
+    "en": "Insight: Dorcas",
+    "ta": "Insight: தொர்க்காள்"
+   }
+  },
+  {
+   "id": "elijah",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 11,
+   "chapter": 18,
+   "title": {
+    "en": "Elijah on Mount Carmel",
+    "ta": "கர்மேல் மலையில் எலியா"
+   },
+   "text": {
+    "en": "In Ahab’s day, when Baal worship was widespread, Elijah challenged 450 prophets of Baal on Mount Carmel. Their god gave no answer all day. Elijah had his altar soaked with water and prayed once, and fire from Jehovah burned up the offering. Soon afterward, rain ended the long drought.",
+    "ta": "ஆகாபின் காலத்தில் பாகால் வணக்கம் எங்கும் பரவியிருந்தபோது, கர்மேல் மலையில் பாகாலின் 450 தீர்க்கதரிசிகளுக்கு எலியா சவால் விட்டார். நாள் முழுவதும் அவர்களுடைய தெய்வம் பதில் சொல்லவில்லை. எலியா தன் பலிபீடத்தைத் தண்ணீரால் நனைக்கச் சொல்லி ஒருமுறை ஜெபம் செய்தார்; யெகோவாவிடமிருந்து நெருப்பு இறங்கி பலியை எரித்தது. சீக்கிரத்திலேயே மழை பெய்து நீண்ட வறட்சி முடிந்தது."
+   },
+   "lesson": {
+    "en": "Jehovah is the true God, and he answers those who rely on him.",
+    "ta": "யெகோவாதான் உண்மையான கடவுள்; தம்மை நம்பியிருப்பவர்களுக்கு அவர் பதில் தருகிறார்."
+   },
+   "ref": {
+    "en": "1 Kings 18:18-46",
+    "ta": "1 ராஜாக்கள் 18:18-46"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Elijah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Elijah",
+    "ta": "Insight: எலியா"
+   }
+  },
+  {
+   "id": "elisha",
+   "cat": "prophet",
+   "scene": "field",
+   "book": 12,
+   "chapter": 2,
+   "title": {
+    "en": "Elisha follows Elijah",
+    "ta": "எலியாவைப் பின்பற்றிய எலிசா"
+   },
+   "text": {
+    "en": "Elisha was plowing when Elijah threw his garment over him; he left the plow and became Elijah’s attendant. Before Elijah was taken up in a windstorm, Elisha asked for a double share of his spirit. Insight counts 16 miracles linked with Elisha, the last after his death, when a dead man touched his bones and came to life.",
+    "ta": "எலிசா நிலத்தை உழுதுகொண்டிருந்தபோது எலியா தன் சால்வையை அவர்மேல் போட்டார்; அவர் கலப்பையை விட்டுவிட்டு எலியாவின் உதவியாளரானார். எலியா சுழல்காற்றில் எடுத்துக்கொள்ளப்படுவதற்கு முன், அவருடைய சக்தியில் இரண்டு பங்கு வேண்டுமென்று எலிசா கேட்டார். எலிசாவோடு சம்பந்தப்பட்ட 16 அற்புதங்களை Insight பட்டியலிடுகிறது; கடைசி அற்புதம் அவர் இறந்த பிறகு நடந்தது, இறந்த ஒருவன் அவருடைய எலும்புகளைத் தொட்டதும் உயிர் பெற்றான்."
+   },
+   "lesson": {
+    "en": "Being willing to serve humbly can lead to greater privileges.",
+    "ta": "மனத்தாழ்மையோடு சேவை செய்ய மனமுள்ளவர்களாக இருந்தால் பெரிய வாய்ப்புகள் கிடைக்கலாம்."
+   },
+   "ref": {
+    "en": "1 Kings 19:19-21 · 2 Kings 2:9-15; 13:20, 21",
+    "ta": "1 ராஜாக்கள் 19:19-21 · 2 ராஜாக்கள் 2:9-15; 13:20, 21"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Elisha/"
+   },
+   "srcTitle": {
+    "en": "Insight: Elisha",
+    "ta": "Insight: எலிசா"
+   }
+  },
+  {
+   "id": "esther",
+   "cat": "character",
+   "scene": "city",
+   "book": 17,
+   "chapter": 4,
+   "title": {
+    "en": "Esther",
+    "ta": "எஸ்தர்"
+   },
+   "text": {
+    "en": "Esther, a Jewish orphan raised by her cousin Mordecai, became queen to the Persian king Ahasuerus. When Haman plotted to wipe out the Jews, she followed Mordecai’s counsel even though it put her life at risk, and revealed the plot to the king. Haman was executed, the Jews were allowed to defend themselves, and the festival of Purim began.",
+    "ta": "தன் சொந்தக்காரர் மொர்தெகாயால் வளர்க்கப்பட்ட யூத அனாதைப் பெண்ணான எஸ்தர், பெர்சிய ராஜா அகாஸ்வேருவுக்கு ராணியானாள். யூதர்களை அழிக்க ஆமான் சதி செய்தபோது, தன் உயிருக்கு ஆபத்து இருந்தாலும் மொர்தெகாயின் ஆலோசனைப்படி நடந்து, அந்தச் சதியை ராஜாவிடம் வெளிப்படுத்தினாள். ஆமான் கொல்லப்பட்டான், யூதர்கள் தங்களைக் காத்துக்கொள்ள அனுமதி பெற்றார்கள், பூரிம் பண்டிகை ஆரம்பமானது."
+   },
+   "lesson": {
+    "en": "Courage and good counsel together can protect many people.",
+    "ta": "தைரியமும் நல்ல ஆலோசனையும் சேர்ந்து பலரைக் காப்பாற்ற முடியும்."
+   },
+   "ref": {
+    "en": "Esther 2:7, 17; 4:12-16; 7:3-10; 9:20-32",
+    "ta": "எஸ்தர் 2:7, 17; 4:12-16; 7:3-10; 9:20-32"
+   },
+   "added": "2026-12-19",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Esther/"
+   },
+   "srcTitle": {
+    "en": "Insight: Esther",
+    "ta": "Insight: எஸ்தர்"
    }
   }
  ]

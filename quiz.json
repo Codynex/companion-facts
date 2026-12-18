@@ -599,6 +599,156 @@
       "ref": "1 Samuel 16:1, 11-13",
       "src": "https://www.jw.org/en/library/bible/nwt/books/1-samuel/16/",
       "added": "2026-12-18"
+    },
+    {
+      "id": "q_philip_eunuch",
+      "mode": "who",
+      "q": {
+        "en": "Who explained Isaiah’s prophecy to the Ethiopian official on the road to Gaza and then baptized him?",
+        "ta": "காசாவுக்குப் போகும் வழியில் எத்தியோப்பிய அதிகாரிக்கு ஏசாயாவின் தீர்க்கதரிசனத்தை விளக்கி, அவருக்கு ஞானஸ்நானம் கொடுத்தவர் யார்?"
+      },
+      "options": [
+        {
+          "en": "Peter",
+          "ta": "பேதுரு"
+        },
+        {
+          "en": "Stephen",
+          "ta": "ஸ்தேவான்"
+        },
+        {
+          "en": "Barnabas",
+          "ta": "பர்னபா"
+        },
+        {
+          "en": "Philip",
+          "ta": "பிலிப்பு"
+        }
+      ],
+      "answer": 3,
+      "ref": "Acts 8:26-38",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/acts/8",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "q_rebekah_camels",
+      "mode": "who",
+      "q": {
+        "en": "Which young woman gave Abraham’s servant a drink at the well and also watered his camels, then became Isaac’s wife?",
+        "ta": "கிணற்றருகே ஆபிரகாமின் ஊழியருக்குக் குடிக்கத் தண்ணீர் கொடுத்து, அவருடைய ஒட்டகங்களுக்கும் தண்ணீர் காட்டி, பிறகு ஈசாக்கின் மனைவியான பெண் யார்?"
+      },
+      "options": [
+        {
+          "en": "Rachel",
+          "ta": "ராகேல்"
+        },
+        {
+          "en": "Rebekah",
+          "ta": "ரெபெக்காள்"
+        },
+        {
+          "en": "Leah",
+          "ta": "லேயாள்"
+        },
+        {
+          "en": "Zipporah",
+          "ta": "சிப்போராள்"
+        }
+      ],
+      "answer": 1,
+      "ref": "Genesis 24:15-21, 67",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Rebekah/",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "q_book_sermon_mount",
+      "mode": "book",
+      "q": {
+        "en": "In which Bible book is the Sermon on the Mount recorded in chapters 5 to 7?",
+        "ta": "மலைப்பிரசங்கம் 5 முதல் 7 அதிகாரங்களில் எந்த பைபிள் புத்தகத்தில் பதிவாகியிருக்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Matthew",
+          "ta": "மத்தேயு"
+        },
+        {
+          "en": "Mark",
+          "ta": "மாற்கு"
+        },
+        {
+          "en": "John",
+          "ta": "யோவான்"
+        },
+        {
+          "en": "Acts",
+          "ta": "அப்போஸ்தலர்"
+        }
+      ],
+      "answer": 0,
+      "ref": "Matthew 5:1–7:29",
+      "src": "https://www.jw.org/en/library/books/jesus/ministry-in-galilee/sermon-on-the-mount/",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "q_book_vashti",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book tells how Queen Vashti refused to come when King Ahasuerus called for her?",
+        "ta": "அகாஸ்வேரு ராஜா அழைத்தபோது வஸ்தி ராணி வர மறுத்ததைப் பற்றி எந்த பைபிள் புத்தகம் சொல்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Daniel",
+          "ta": "தானியேல்"
+        },
+        {
+          "en": "Nehemiah",
+          "ta": "நெகேமியா"
+        },
+        {
+          "en": "Esther",
+          "ta": "எஸ்தர்"
+        },
+        {
+          "en": "Ezra",
+          "ta": "எஸ்றா"
+        }
+      ],
+      "answer": 2,
+      "ref": "Esther 1:10-12",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Vashti/",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "q_david_stones",
+      "mode": "basics",
+      "q": {
+        "en": "How many smooth stones did David pick from the stream before he went out to face Goliath?",
+        "ta": "கோலியாத்தை எதிர்க்கப் போவதற்கு முன் தாவீது ஓடையிலிருந்து எத்தனை வழுவழுப்பான கற்களைப் பொறுக்கினார்?"
+      },
+      "options": [
+        {
+          "en": "Three",
+          "ta": "மூன்று"
+        },
+        {
+          "en": "Seven",
+          "ta": "ஏழு"
+        },
+        {
+          "en": "One",
+          "ta": "ஒன்று"
+        },
+        {
+          "en": "Five",
+          "ta": "ஐந்து"
+        }
+      ],
+      "answer": 3,
+      "ref": "1 Samuel 17:40",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/1-samuel/17/",
+      "added": "2026-12-19"
     }
   ],
   "removed": []
