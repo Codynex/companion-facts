@@ -749,6 +749,156 @@
       "ref": "1 Samuel 17:40",
       "src": "https://www.jw.org/en/library/bible/nwt/books/1-samuel/17/",
       "added": "2026-12-19"
+    },
+    {
+      "id": "q_book_remember_lot_wife",
+      "mode": "book",
+      "q": {
+        "en": "In which Gospel does Jesus say, \"Remember the wife of Lot\"?",
+        "ta": "\"லோத்தின் மனைவியை நினைத்துப் பாருங்கள்\" என்று இயேசு சொன்னது எந்தச் சுவிசேஷத்தில் இருக்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Matthew",
+          "ta": "மத்தேயு"
+        },
+        {
+          "en": "Mark",
+          "ta": "மாற்கு"
+        },
+        {
+          "en": "John",
+          "ta": "யோவான்"
+        },
+        {
+          "en": "Luke",
+          "ta": "லூக்கா"
+        }
+      ],
+      "answer": 3,
+      "ref": "Luke 17:32",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/luke/17/",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "q_lazarus_four_days",
+      "mode": "basics",
+      "q": {
+        "en": "How many days had Lazarus been in the tomb when Jesus arrived?",
+        "ta": "இயேசு வந்து சேர்ந்தபோது லாசரு எத்தனை நாட்களாகக் கல்லறையில் இருந்தார்?"
+      },
+      "options": [
+        {
+          "en": "Four",
+          "ta": "நான்கு"
+        },
+        {
+          "en": "Two",
+          "ta": "இரண்டு"
+        },
+        {
+          "en": "Three",
+          "ta": "மூன்று"
+        },
+        {
+          "en": "Seven",
+          "ta": "ஏழு"
+        }
+      ],
+      "answer": 0,
+      "ref": "John 11:17",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/john/11",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "q_naaman_jordan",
+      "mode": "basics",
+      "q": {
+        "en": "How many times did Naaman plunge into the Jordan River before he was healed of leprosy?",
+        "ta": "தொழுநோய் குணமாவதற்கு முன் நாகமான் யோர்தான் ஆற்றில் எத்தனை தடவை முங்கினார்?"
+      },
+      "options": [
+        {
+          "en": "Three",
+          "ta": "மூன்று"
+        },
+        {
+          "en": "Ten",
+          "ta": "பத்து"
+        },
+        {
+          "en": "Seven",
+          "ta": "ஏழு"
+        },
+        {
+          "en": "Twelve",
+          "ta": "பன்னிரண்டு"
+        }
+      ],
+      "answer": 2,
+      "ref": "2 Kings 5:10, 14",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/2-kings/5/",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "q_timothy_grandmother",
+      "mode": "who",
+      "q": {
+        "en": "Who was Timothy's grandmother, whose faith Paul mentioned?",
+        "ta": "பவுல் குறிப்பிட்ட விசுவாசமுள்ள, தீமோத்தேயுவின் பாட்டி யார்?"
+      },
+      "options": [
+        {
+          "en": "Lois",
+          "ta": "லோவிசாள்"
+        },
+        {
+          "en": "Eunice",
+          "ta": "ஐனிக்கேயாள்"
+        },
+        {
+          "en": "Priscilla",
+          "ta": "பிரிஸ்கில்லாள்"
+        },
+        {
+          "en": "Lydia",
+          "ta": "லீதியாள்"
+        }
+      ],
+      "answer": 0,
+      "ref": "2 Timothy 1:5",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/2-timothy/1",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "q_deborah_palm",
+      "mode": "who",
+      "q": {
+        "en": "Which prophetess judged Israel while sitting under a palm tree that was named after her?",
+        "ta": "தன் பெயரால் அழைக்கப்பட்ட பேரீச்ச மரத்தின் கீழ் உட்கார்ந்து இஸ்ரவேலுக்கு நியாயம் தீர்த்த தீர்க்கதரிசி யார்?"
+      },
+      "options": [
+        {
+          "en": "Miriam",
+          "ta": "மிரியாம்"
+        },
+        {
+          "en": "Deborah",
+          "ta": "தெபொராள்"
+        },
+        {
+          "en": "Huldah",
+          "ta": "உல்தாள்"
+        },
+        {
+          "en": "Anna",
+          "ta": "அன்னாள்"
+        }
+      ],
+      "answer": 1,
+      "ref": "Judges 4:4, 5",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/judges/4/",
+      "added": "2026-12-20"
     }
   ],
   "removed": []

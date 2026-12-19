@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "removed": [],
  "facts": [
   {
@@ -4341,6 +4341,440 @@
    "srcTitle": {
     "en": "Insight: Esther",
     "ta": "Insight: எஸ்தர்"
+   }
+  },
+  {
+   "id": "hezekiah",
+   "cat": "character",
+   "scene": "city",
+   "book": 14,
+   "chapter": 29,
+   "title": {
+    "en": "Hezekiah",
+    "ta": "எசேக்கியா"
+   },
+   "text": {
+    "en": "Hezekiah became king of Judah at 25. He reopened and repaired Jehovah's temple, restored the priests' service and held a great Passover. When Sennacherib of Assyria threatened Jerusalem, he relied on Jehovah, and an angel struck down 185,000 Assyrian soldiers. Later, when he was deathly ill, Jehovah added 15 years to his life.",
+    "ta": "எசேக்கியா 25 வயதில் யூதாவின் ராஜாவானார். யெகோவாவின் ஆலயத்தைத் திறந்து பழுதுபார்த்தார், குருமார்களின் சேவையைத் திரும்ப ஏற்படுத்தினார், பெரிய பஸ்கா பண்டிகையை நடத்தினார். அசீரிய ராஜா சனகெரிப் எருசலேமை மிரட்டியபோது அவர் யெகோவாவை நம்பியிருந்தார்; ஒரு தேவதூதர் 1,85,000 அசீரிய வீரர்களைக் கொன்றார். பிற்பாடு அவர் சாகும் நிலையில் நோயுற்றபோது, யெகோவா அவருடைய ஆயுளை 15 வருஷங்கள் கூட்டினார்."
+   },
+   "lesson": {
+    "en": "When pressure mounts, turning to Jehovah first brings real help.",
+    "ta": "நெருக்கடி வரும்போது முதலில் யெகோவாவிடம் திரும்புவதுதான் உண்மையான உதவியைத் தரும்."
+   },
+   "ref": {
+    "en": "2 Chronicles 29:1-36; Isaiah 37:36; 2 Kings 20:1-11",
+    "ta": "2 நாளாகமம் 29:1-36; ஏசாயா 37:36; 2 ராஜாக்கள் 20:1-11"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hezekiah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Hezekiah",
+    "ta": "Insight: எசேக்கியா"
+   }
+  },
+  {
+   "id": "edom_obadiah",
+   "cat": "prophecy",
+   "scene": "desert",
+   "book": 31,
+   "chapter": 1,
+   "title": {
+    "en": "Edom's Fall Foretold",
+    "ta": "ஏதோமின் வீழ்ச்சி முன்னறிவிக்கப்பட்டது"
+   },
+   "text": {
+    "en": "Through Obadiah, Jehovah condemned Edom for gloating when Jerusalem fell, joining in the looting and handing over those who fled. Though Edom felt safe in its high places, it would be brought down and Esau's descendants would disappear as a nation, while Jacob's descendants returned to their land. The Edomites did vanish as a people.",
+    "ta": "எருசலேம் விழுந்தபோது ஏதோம் சந்தோஷப்பட்டு, கொள்ளையில் சேர்ந்து, தப்பி ஓடியவர்களைப் பகைவர்களிடம் ஒப்படைத்ததால், ஒபதியா மூலம் யெகோவா அதைக் கண்டனம் செய்தார். உயரமான இடங்களில் இருந்ததால் ஏதோம் பாதுகாப்பாக உணர்ந்தாலும், அது தாழ்த்தப்படும், ஏசாவின் வம்சம் ஒரு தேசமாக இல்லாமல் போகும், யாக்கோபின் சந்ததியோ தங்கள் தேசத்துக்குத் திரும்புவார்கள் என்று சொல்லப்பட்டது. ஏதோமியர் உண்மையிலேயே ஒரு ஜனமாக மறைந்துபோனார்கள்."
+   },
+   "lesson": {
+    "en": "Jehovah takes note when people rejoice over others' troubles.",
+    "ta": "மற்றவர்களின் கஷ்டத்தைப் பார்த்து சந்தோஷப்படுவதை யெகோவா கவனிக்கிறார்."
+   },
+   "ref": {
+    "en": "Obadiah 1-4, 12-18",
+    "ta": "ஒபதியா 1-4, 12-18"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Obadiah-Book-of/"
+   },
+   "srcTitle": {
+    "en": "Insight: Obadiah, Book of",
+    "ta": "Insight: ஒபதியா புத்தகம்"
+   }
+  },
+  {
+   "id": "joel",
+   "cat": "prophet",
+   "scene": "field",
+   "book": 29,
+   "chapter": 2,
+   "title": {
+    "en": "Joel",
+    "ta": "யோவேல்"
+   },
+   "text": {
+    "en": "Joel, son of Pethuel, prophesied in Judah, possibly around 820 B.C.E. He described a locust invasion stripping the land and urged the people to come back to Jehovah. He also foretold that Jehovah would pour out his spirit on his people, and on Pentecost 33 C.E. Peter showed that this had been fulfilled.",
+    "ta": "பெத்துவேலின் மகனான யோவேல், ஒருவேளை கி.மு. 820 வாக்கில் யூதாவில் தீர்க்கதரிசனம் சொன்னார். வெட்டுக்கிளிகளின் படையெடுப்பு தேசத்தையே மொட்டையாக்குவதை அவர் விவரித்து, ஜனங்கள் யெகோவாவிடம் திரும்பி வர வேண்டும் என்று தூண்டினார். யெகோவா தம் மக்கள்மேல் தம்முடைய சக்தியைப் பொழிவார் என்றும் முன்னறிவித்தார்; கி.பி. 33 பெந்தெகொஸ்தே நாளில் அது நிறைவேறியது என்று பேதுரு காட்டினார்."
+   },
+   "lesson": {
+    "en": "It is never too late to return to Jehovah; he is ready to show mercy.",
+    "ta": "யெகோவாவிடம் திரும்பி வர ஒருபோதும் தாமதமில்லை; அவர் இரக்கம் காட்டத் தயாராக இருக்கிறார்."
+   },
+   "ref": {
+    "en": "Joel 1:1-4; 2:12-32; Acts 2:17-21",
+    "ta": "யோவேல் 1:1-4; 2:12-32; அப்போஸ்தலர் 2:17-21"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Joel-Book-of"
+   },
+   "srcTitle": {
+    "en": "Insight: Joel, Book of",
+    "ta": "Insight: யோவேல் புத்தகம்"
+   }
+  },
+  {
+   "id": "fruit_trees_war",
+   "cat": "law",
+   "scene": "field",
+   "book": 5,
+   "chapter": 20,
+   "title": {
+    "en": "Spare the Fruit Trees",
+    "ta": "கனிமரங்களை வெட்டாதீர்கள்"
+   },
+   "text": {
+    "en": "When Israel besieged a city, the Law forbade cutting down its fruit trees, since their fruit could be eaten. Only trees known not to provide food could be cut down to build siegeworks. Even in war, the Law protected a source of food.",
+    "ta": "இஸ்ரவேலர் ஒரு நகரத்தை முற்றுகையிட்டபோது, அதன் கனிமரங்களை வெட்டக் கூடாது என்று திருச்சட்டம் சொன்னது; அவற்றின் பழங்களைச் சாப்பிடலாம். உணவு தராத மரங்கள் என்று தெரிந்தவற்றை மட்டுமே முற்றுகைக் கொத்தளங்கள் கட்ட வெட்டலாம். போர்க் காலத்திலும், உணவு தரும் ஆதாரத்தை அந்தச் சட்டம் பாதுகாத்தது."
+   },
+   "lesson": {
+    "en": "Care for what Jehovah provides, even when under pressure.",
+    "ta": "நெருக்கடியான சமயத்திலும் யெகோவா தருகிறவற்றை அக்கறையோடு பயன்படுத்துங்கள்."
+   },
+   "ref": {
+    "en": "Deuteronomy 20:19, 20",
+    "ta": "உபாகமம் 20:19, 20"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/5/20"
+   },
+   "srcTitle": {
+    "en": "Bible: Deuteronomy 20",
+    "ta": "பைபிள்: உபாகமம் 20"
+   }
+  },
+  {
+   "id": "pride_before_crash",
+   "cat": "principle",
+   "scene": "city",
+   "book": 20,
+   "chapter": 16,
+   "title": {
+    "en": "Pride Before a Fall",
+    "ta": "வீழ்ச்சிக்கு முன் பெருமை"
+   },
+   "text": {
+    "en": "Proverbs warns that pride leads to ruin and arrogance to a fall. Jehovah hates self-exaltation, and pride deceives a person into thinking he is something when he is nothing. Being lowly in spirit is better than sharing the spoils of the proud.",
+    "ta": "பெருமை அழிவுக்கும், அகந்தை விழுகைக்கும் வழிநடத்தும் என்று நீதிமொழிகள் எச்சரிக்கிறது. தன்னை உயர்த்திக்கொள்வதை யெகோவா வெறுக்கிறார்; ஒன்றுமில்லாதவன் தன்னை ஏதோ ஒருவனாக நினைக்கும்படி பெருமை அவனை ஏமாற்றுகிறது. பெருமைக்காரர்களோடு கொள்ளைப்பொருளைப் பங்கிடுவதைவிட மனத்தாழ்மையோடு இருப்பதே மேல்."
+   },
+   "lesson": {
+    "en": "Stay modest; it protects you from painful falls.",
+    "ta": "அடக்கமாக இருங்கள்; அது வேதனையான வீழ்ச்சிகளிலிருந்து உங்களைக் காக்கும்."
+   },
+   "ref": {
+    "en": "Proverbs 16:18, 19; 8:13; Galatians 6:3",
+    "ta": "நீதிமொழிகள் 16:18, 19; 8:13; கலாத்தியர் 6:3"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Pride/"
+   },
+   "srcTitle": {
+    "en": "Insight: Pride",
+    "ta": "Insight: பெருமை"
+   }
+  },
+  {
+   "id": "dragnet",
+   "cat": "parable",
+   "scene": "sea",
+   "book": 40,
+   "chapter": 13,
+   "title": {
+    "en": "The Dragnet",
+    "ta": "இழுவலை"
+   },
+   "text": {
+    "en": "Jesus likened the Kingdom of the heavens to a dragnet let down into the sea that gathers fish of every kind. When it is full, the fishermen haul it ashore, keep the good fish in containers and throw away the unsuitable ones. Such nets were spread from boats and then pulled to the beach by men holding the ropes.",
+    "ta": "பரலோக அரசாங்கத்தை, கடலில் வீசப்பட்டு எல்லா வகையான மீன்களையும் சேர்க்கும் இழுவலைக்கு இயேசு ஒப்பிட்டார். வலை நிறைந்ததும் மீனவர்கள் அதைக் கரைக்கு இழுத்து, நல்ல மீன்களைக் கூடைகளில் சேர்த்து, உபயோகமில்லாதவற்றை எறிந்துவிடுகிறார்கள். இப்படிப்பட்ட வலைகளைப் படகுகளிலிருந்து விரித்து, கயிறுகளைப் பிடித்து ஆட்கள் கரைக்கு இழுத்தார்கள்."
+   },
+   "lesson": {
+    "en": "Being among God's people is a start; what we prove to be matters most.",
+    "ta": "கடவுளுடைய மக்களோடு இருப்பது ஒரு ஆரம்பம்; நாம் எப்படிப்பட்டவர்களாக நிரூபிக்கிறோம் என்பதே முக்கியம்."
+   },
+   "ref": {
+    "en": "Matthew 13:47, 48",
+    "ta": "மத்தேயு 13:47, 48"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Dragnet/"
+   },
+   "srcTitle": {
+    "en": "Insight: Dragnet",
+    "ta": "Insight: இழுவலை"
+   }
+  },
+  {
+   "id": "viper_malta",
+   "cat": "miracle",
+   "scene": "sea",
+   "book": 44,
+   "chapter": 28,
+   "title": {
+    "en": "The Viper on Malta",
+    "ta": "மால்டாவில் விரியன் பாம்பு"
+   },
+   "text": {
+    "en": "After all 276 people on board survived the shipwreck, the islanders of Malta kindly lit a fire for them. As Paul added sticks, a viper fastened onto his hand, but he suffered no harm, and the people began to think he was a god. During the three months there, Paul also healed Publius' father and other sick people.",
+    "ta": "கப்பல் உடைந்தபோது அதிலிருந்த 276 பேரும் உயிர் பிழைத்த பின், மால்டா தீவு மக்கள் அன்போடு அவர்களுக்காக நெருப்பு மூட்டினார்கள். பவுல் சுள்ளிகளைப் போட்டபோது ஒரு விரியன் பாம்பு அவருடைய கையைக் கவ்வியது; ஆனால் அவருக்கு எந்தத் தீங்கும் வரவில்லை, அதனால் மக்கள் அவரை ஒரு தெய்வம் என்று நினைக்க ஆரம்பித்தார்கள். அங்கே இருந்த மூன்று மாதங்களில், பொப்லியுவின் அப்பாவையும் மற்ற நோயாளிகளையும் பவுல் குணமாக்கினார்."
+   },
+   "lesson": {
+    "en": "Jehovah can protect and use his servants even in hard circumstances.",
+    "ta": "கஷ்டமான சூழ்நிலைகளிலும் யெகோவா தம் ஊழியர்களைப் பாதுகாத்துப் பயன்படுத்த முடியும்."
+   },
+   "ref": {
+    "en": "Acts 27:37, 44; 28:1-9, 11",
+    "ta": "அப்போஸ்தலர் 27:37, 44; 28:1-9, 11"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Malta/"
+   },
+   "srcTitle": {
+    "en": "Insight: Malta",
+    "ta": "Insight: மால்டா"
+   }
+  },
+  {
+   "id": "ezekiel",
+   "cat": "prophet",
+   "scene": "stars",
+   "book": 26,
+   "chapter": 1,
+   "title": {
+    "en": "Ezekiel",
+    "ta": "எசேக்கியேல்"
+   },
+   "text": {
+    "en": "Ezekiel, a priest and son of Buzi, was taken to Babylon with King Jehoiachin in 617 B.C.E. From 613 B.C.E. he prophesied to the exiles by the river Chebar for at least 22 years. Jehovah made him a watchman to warn Israel, and when his wife died, he obeyed the instruction not to mourn openly, as a sign of Jerusalem's coming destruction.",
+    "ta": "பூசியின் மகனும் குருவுமான எசேக்கியேல், கி.மு. 617-ல் யோயாக்கீன் ராஜாவோடு பாபிலோனுக்குக் கொண்டுபோகப்பட்டார். கி.மு. 613 முதல், கேபார் நதியருகே இருந்த சிறைக்கைதிகளிடம் குறைந்தது 22 வருஷங்கள் தீர்க்கதரிசனம் சொன்னார். இஸ்ரவேலை எச்சரிக்க யெகோவா அவரை ஒரு காவல்காரனாக நியமித்தார்; தன் மனைவி இறந்தபோதும், எருசலேமின் அழிவுக்கு அடையாளமாக வெளிப்படையாகத் துக்கம் கொண்டாடாமல் கீழ்ப்படிந்தார்."
+   },
+   "lesson": {
+    "en": "Faithfully warning others is a serious and loving responsibility.",
+    "ta": "மற்றவர்களை உண்மையோடு எச்சரிப்பது ஒரு முக்கியமான, அன்பான பொறுப்பு."
+   },
+   "ref": {
+    "en": "Ezekiel 1:1-3; 3:15-18; 24:16-24; 29:17",
+    "ta": "எசேக்கியேல் 1:1-3; 3:15-18; 24:16-24; 29:17"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ezekiel/"
+   },
+   "srcTitle": {
+    "en": "Insight: Ezekiel",
+    "ta": "Insight: எசேக்கியேல்"
+   }
+  },
+  {
+   "id": "gideon",
+   "cat": "character",
+   "scene": "field",
+   "book": 7,
+   "chapter": 7,
+   "title": {
+    "en": "Gideon",
+    "ta": "கிதியோன்"
+   },
+   "text": {
+    "en": "During seven years of Midianite raids, Jehovah chose Gideon of Manasseh to free Israel. Gideon asked for a sign with a fleece, and Jehovah cut his army from 32,000 to just 300. With horns, jars and torches, the 300 threw the Midianite camp into confusion. Gideon later refused to be made king, but an ephod he made from the spoils became a snare.",
+    "ta": "ஏழு வருஷங்களாக மீதியானியர் கொள்ளையடித்து வந்தபோது, இஸ்ரவேலை விடுவிக்க மனாசே கோத்திரத்தைச் சேர்ந்த கிதியோனை யெகோவா தேர்ந்தெடுத்தார். கிதியோன் கம்பளித் தோலை வைத்து அடையாளம் கேட்டார்; யெகோவா அவருடைய படையை 32,000-லிருந்து வெறும் 300-ஆகக் குறைத்தார். ஊதுகொம்புகள், ஜாடிகள், தீப்பந்தங்களோடு அந்த 300 பேர் மீதியானியர் முகாமைக் குழப்பத்தில் ஆழ்த்தினார்கள். பிறகு ராஜாவாக இருக்க கிதியோன் மறுத்தார்; ஆனால் கொள்ளைப்பொருளிலிருந்து அவர் செய்த ஏபோத் ஒரு கண்ணியானது."
+   },
+   "lesson": {
+    "en": "Victory comes from Jehovah, not from numbers.",
+    "ta": "வெற்றி எண்ணிக்கையால் அல்ல, யெகோவாவால் வருகிறது."
+   },
+   "ref": {
+    "en": "Judges 6:1-6, 36-40; 7:1-22; 8:22-27",
+    "ta": "நியாயாதிபதிகள் 6:1-6, 36-40; 7:1-22; 8:22-27"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Gideon/"
+   },
+   "srcTitle": {
+    "en": "Insight: Gideon",
+    "ta": "Insight: கிதியோன்"
+   }
+  },
+  {
+   "id": "giving",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 44,
+   "chapter": 20,
+   "title": {
+    "en": "Happiness in Giving",
+    "ta": "கொடுப்பதில் சந்தோஷம்"
+   },
+   "text": {
+    "en": "Jesus taught that there is more happiness in giving than in receiving. Jehovah is the Giver of every good gift, and we imitate him when we share Bible truth, show hospitality, support the needy and help fellow believers. Even those with limited means can give, as the poor widow did with her two small coins.",
+    "ta": "வாங்குவதைவிட கொடுப்பதில்தான் அதிக சந்தோஷம் இருக்கிறது என்று இயேசு கற்பித்தார். ஒவ்வொரு நல்ல பரிசையும் கொடுப்பவர் யெகோவா; பைபிள் சத்தியத்தைப் பகிர்ந்துகொள்ளும்போதும், உபசரிக்கும்போதும், தேவையில் இருப்பவர்களுக்கும் சக விசுவாசிகளுக்கும் உதவும்போதும் நாம் அவரைப் பின்பற்றுகிறோம். இரண்டு சிறிய காசுகளைப் போட்ட ஏழை விதவையைப் போல, கொஞ்சம் இருப்பவர்களும் கொடுக்க முடியும்."
+   },
+   "lesson": {
+    "en": "Look for ways to give of your time, attention and resources.",
+    "ta": "உங்கள் நேரத்தையும் கவனத்தையும் பொருளையும் கொடுக்க வழிகளைத் தேடுங்கள்."
+   },
+   "ref": {
+    "en": "Acts 20:35; James 1:17; Romans 12:13; Luke 21:1-4",
+    "ta": "அப்போஸ்தலர் 20:35; யாக்கோபு 1:17; ரோமர் 12:13; லூக்கா 21:1-4"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20010701/Share-in-the-Joy-of-Giving/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Joy of Giving",
+    "ta": "காவற்கோபுரம்: கொடுப்பதில் சந்தோஷம்"
+   }
+  },
+  {
+   "id": "gleaning",
+   "cat": "law",
+   "scene": "field",
+   "book": 3,
+   "chapter": 19,
+   "title": {
+    "en": "Gleaning",
+    "ta": "கதிர் பொறுக்குதல்"
+   },
+   "text": {
+    "en": "The Law told Israelite farmers not to reap the edges of their fields, not to go back for a forgotten sheaf, not to beat their olive trees a second time and not to gather what was left in their vineyards. Those leftovers belonged to the poor, foreigners, orphans and widows, who gathered them by their own work. Ruth gleaned this way in Boaz's field.",
+    "ta": "வயலின் ஓரங்களை அறுக்கக் கூடாது, மறந்துபோன அரிக்கட்டை எடுக்கத் திரும்பிப் போகக் கூடாது, ஒலிவ மரங்களை இரண்டாவது தடவை அடிக்கக் கூடாது, திராட்சைத் தோட்டத்தில் மீதியானதைச் சேகரிக்கக் கூடாது என்று திருச்சட்டம் இஸ்ரவேல் விவசாயிகளிடம் சொன்னது. மீதியிருந்தவை ஏழைகளுக்கும், அன்னியர்களுக்கும், அப்பா இல்லாத பிள்ளைகளுக்கும், விதவைகளுக்கும் உரியவை; அவர்கள் தாங்களே உழைத்து அவற்றைச் சேகரித்தார்கள். போவாஸின் வயலில் ரூத் இப்படிப் பொறுக்கினாள்."
+   },
+   "lesson": {
+    "en": "Generosity can leave room for others to keep their dignity.",
+    "ta": "தாராள மனம், மற்றவர்கள் சுயமரியாதையோடு வாழ இடம் கொடுக்கிறது."
+   },
+   "ref": {
+    "en": "Leviticus 19:9, 10; Deuteronomy 24:19-21; Ruth 2:5-7, 14-17",
+    "ta": "லேவியராகமம் 19:9, 10; உபாகமம் 24:19-21; ரூத் 2:5-7, 14-17"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Gleaning/"
+   },
+   "srcTitle": {
+    "en": "Insight: Gleaning",
+    "ta": "Insight: கதிர் பொறுக்குதல்"
+   }
+  },
+  {
+   "id": "golden_rule",
+   "cat": "principle",
+   "scene": "sower",
+   "book": 40,
+   "chapter": 7,
+   "title": {
+    "en": "The Golden Rule",
+    "ta": "பொன்விதி"
+   },
+   "text": {
+    "en": "In the Sermon on the Mount, Jesus taught that we should treat others the way we want to be treated. The term 'Golden Rule' is not in the Bible, but this teaching sums up love of neighbor. It is about giving, not trading favors, and it applies even to enemies. Living by it means noticing others' needs and caring about what they really want.",
+    "ta": "மற்றவர்கள் நம்மை எப்படி நடத்த வேண்டும் என்று விரும்புகிறோமோ அப்படியே நாமும் அவர்களை நடத்த வேண்டும் என்று மலைப்பிரசங்கத்தில் இயேசு கற்பித்தார். 'பொன்விதி' என்ற வார்த்தை பைபிளில் இல்லை; ஆனால் இந்தப் போதனை அயலார் அன்பைச் சுருக்கமாகச் சொல்கிறது. இது பதிலுக்குப் பதில் செய்வதைப் பற்றியதல்ல, கொடுப்பதைப் பற்றியது; எதிரிகளுக்கும் இது பொருந்தும். இதன்படி வாழ, மற்றவர்களின் தேவைகளைக் கவனித்து, அவர்கள் உண்மையில் எதை விரும்புகிறார்கள் என்பதில் அக்கறை காட்ட வேண்டும்."
+   },
+   "lesson": {
+    "en": "Before acting, ask yourself how you would want to be treated.",
+    "ta": "எதையும் செய்வதற்கு முன், என்னை எப்படி நடத்த வேண்டும் என்று விரும்புவேன் என்று யோசியுங்கள்."
+   },
+   "ref": {
+    "en": "Matthew 7:12; Luke 6:31, 35; Romans 13:8-10",
+    "ta": "மத்தேயு 7:12; லூக்கா 6:31, 35; ரோமர் 13:8-10"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/bible-teachings/questions/golden-rule/"
+   },
+   "srcTitle": {
+    "en": "Bible Questions: Golden Rule",
+    "ta": "பைபிள் கேள்விகள்: பொன்விதி"
+   }
+  },
+  {
+   "id": "guard_heart",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 20,
+   "chapter": 4,
+   "title": {
+    "en": "Guard Your Heart",
+    "ta": "உங்கள் இருதயத்தைப் பாதுகாருங்கள்"
+   },
+   "text": {
+    "en": "Proverbs urges us to guard our figurative heart above everything else, because our inner self can lean toward wrong desires. We protect it by taking in spiritual food, choosing good company, praying and being careful about what we watch and listen to. Our words and prayers show what is in our heart, so they help us check its condition.",
+    "ta": "எல்லாவற்றையும்விட நம் அடையாள இருதயத்தைப் பாதுகாக்கும்படி நீதிமொழிகள் தூண்டுகிறது; ஏனென்றால் நம் உள்ளம் தவறான ஆசைகளை நோக்கிச் சாயலாம். ஆன்மீக உணவை எடுத்துக்கொள்வது, நல்ல நண்பர்களைத் தேர்ந்தெடுப்பது, ஜெபம் செய்வது, எதைப் பார்க்கிறோம் கேட்கிறோம் என்பதில் கவனமாக இருப்பது ஆகியவை அதைப் பாதுகாக்கும். நம் பேச்சும் ஜெபங்களும் இருதயத்தில் இருப்பதை வெளிக்காட்டுவதால், அதன் நிலையைச் சோதிக்க உதவுகின்றன."
+   },
+   "lesson": {
+    "en": "Regularly examine what you feed your mind and heart.",
+    "ta": "மனதுக்கும் இருதயத்துக்கும் எதைக் கொடுக்கிறீர்கள் என்பதைத் தவறாமல் சோதித்துப் பாருங்கள்."
+   },
+   "ref": {
+    "en": "Proverbs 4:23; Luke 6:45; Philippians 4:6-8",
+    "ta": "நீதிமொழிகள் 4:23; லூக்கா 6:45; பிலிப்பியர் 4:6-8"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20011015/Safeguard-Your-Heart/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Safeguard Your Heart",
+    "ta": "காவற்கோபுரம்: இருதயத்தைப் பாதுகாருங்கள்"
+   }
+  },
+  {
+   "id": "habakkuk",
+   "cat": "prophet",
+   "scene": "stars",
+   "book": 35,
+   "chapter": 1,
+   "title": {
+    "en": "Habakkuk",
+    "ta": "ஆபகூக்"
+   },
+   "text": {
+    "en": "Habakkuk was a prophet in Judah who wrote the Bible book named after him. Scripture says nothing about his family, tribe or death, but the song in chapter 3 and its musical notes suggest he may have been a Levite temple singer. He likely prophesied early in Jehoiakim's reign, perhaps before Nebuchadnezzar defeated Egypt at Carchemish in 625 B.C.E.",
+    "ta": "ஆபகூக் யூதாவைச் சேர்ந்த ஒரு தீர்க்கதரிசி; தன் பெயரில் உள்ள பைபிள் புத்தகத்தை எழுதினார். அவருடைய குடும்பம், கோத்திரம், மரணம் பற்றி பைபிள் எதுவும் சொல்வதில்லை; ஆனால் 3-ஆம் அதிகாரத்திலுள்ள பாடலும் இசைக் குறிப்புகளும், அவர் ஆலயத்தில் பாடிய ஒரு லேவியராக இருந்திருக்கலாம் என்று காட்டுகின்றன. யோயாக்கீம் ஆட்சியின் ஆரம்பத்தில், ஒருவேளை கி.மு. 625-ல் கர்கேமிசில் நேபுகாத்நேச்சார் எகிப்தைத் தோற்கடிப்பதற்கு முன், அவர் தீர்க்கதரிசனம் சொல்லியிருக்கலாம்."
+   },
+   "lesson": {
+    "en": "Jehovah's message matters more than the messenger's background.",
+    "ta": "சொல்கிறவரின் பின்னணியைவிட யெகோவாவின் செய்தியே முக்கியம்."
+   },
+   "ref": {
+    "en": "Habakkuk 1:1; 3:1, 19",
+    "ta": "ஆபகூக் 1:1; 3:1, 19"
+   },
+   "added": "2026-12-20",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Habakkuk/"
+   },
+   "srcTitle": {
+    "en": "Insight: Habakkuk",
+    "ta": "Insight: ஆபகூக்"
    }
   }
  ]
