@@ -899,6 +899,156 @@
       "ref": "Judges 4:4, 5",
       "src": "https://www.jw.org/en/library/bible/nwt/books/judges/4/",
       "added": "2026-12-20"
+    },
+    {
+      "id": "q_bezalel",
+      "mode": "who",
+      "q": {
+        "en": "Which man from the tribe of Judah did Jehovah choose to lead the craftsmen who built the tabernacle?",
+        "ta": "வழிபாட்டுக் கூடாரத்தைக் கட்டிய கைவினைஞர்களை வழிநடத்த யெகோவா தேர்ந்தெடுத்த, யூதா கோத்திரத்தைச் சேர்ந்தவர் யார்?"
+      },
+      "options": [
+        {
+          "en": "Caleb",
+          "ta": "காலேப்"
+        },
+        {
+          "en": "Nahshon",
+          "ta": "நகசோன்"
+        },
+        {
+          "en": "Bezalel",
+          "ta": "பெசலெயேல்"
+        },
+        {
+          "en": "Achan",
+          "ta": "ஆகான்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Exodus 31:1-5",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Bezalel/",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "q_simon_cyrene",
+      "mode": "who",
+      "q": {
+        "en": "Who was made to carry Jesus' torture stake while passing by from the countryside?",
+        "ta": "நாட்டுப்புறத்திலிருந்து வந்துகொண்டிருந்தபோது, இயேசுவின் சித்திரவதைக் கம்பத்தைச் சுமக்கும்படி கட்டாயப்படுத்தப்பட்டவர் யார்?"
+      },
+      "options": [
+        {
+          "en": "Simon of Cyrene",
+          "ta": "சிரேனே ஊரைச் சேர்ந்த சீமோன்"
+        },
+        {
+          "en": "Joseph of Arimathea",
+          "ta": "அரிமத்தியா ஊரைச் சேர்ந்த யோசேப்பு"
+        },
+        {
+          "en": "Nicodemus",
+          "ta": "நிக்கொதேமு"
+        },
+        {
+          "en": "Barabbas",
+          "ta": "பரபாஸ்"
+        }
+      ],
+      "answer": 0,
+      "ref": "Mark 15:21",
+      "src": "https://www.jw.org/en/publications/bible/nwt/books/mark/15/",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "q_book_dry_bones",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book describes a vision of a valley full of dry bones that come to life?",
+        "ta": "உலர்ந்த எலும்புகள் நிறைந்த ஒரு பள்ளத்தாக்கில் அவை உயிர்பெறும் தரிசனத்தைப் பற்றி எந்த பைபிள் புத்தகம் சொல்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Isaiah",
+          "ta": "ஏசாயா"
+        },
+        {
+          "en": "Daniel",
+          "ta": "தானியேல்"
+        },
+        {
+          "en": "Zechariah",
+          "ta": "சகரியா"
+        },
+        {
+          "en": "Ezekiel",
+          "ta": "எசேக்கியேல்"
+        }
+      ],
+      "answer": 3,
+      "ref": "Ezekiel 37:1-14",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/ezekiel/37/",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "q_book_faith_examples",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book has a chapter that explains what faith is and lists examples such as Abel, Noah, Sarah and Rahab?",
+        "ta": "விசுவாசம் என்றால் என்ன என்று விளக்கி, ஆபேல், நோவா, சாராள், ராகாப் போன்றவர்களின் உதாரணங்களைப் பட்டியலிடும் அதிகாரம் எந்த பைபிள் புத்தகத்தில் இருக்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Romans",
+          "ta": "ரோமர்"
+        },
+        {
+          "en": "Hebrews",
+          "ta": "எபிரெயர்"
+        },
+        {
+          "en": "James",
+          "ta": "யாக்கோபு"
+        },
+        {
+          "en": "1 Peter",
+          "ta": "1 பேதுரு"
+        }
+      ],
+      "answer": 1,
+      "ref": "Hebrews 11:1-31",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/hebrews/11/",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "q_ararat",
+      "mode": "basics",
+      "q": {
+        "en": "On which mountains did Noah's ark come to rest after the Flood?",
+        "ta": "பெருவெள்ளத்துக்குப் பிறகு நோவாவின் பேழை எந்த மலைகளில் தங்கியது?"
+      },
+      "options": [
+        {
+          "en": "The mountains of Lebanon",
+          "ta": "லீபனோன் மலைகள்"
+        },
+        {
+          "en": "The mountains of Gilboa",
+          "ta": "கில்போவா மலைகள்"
+        },
+        {
+          "en": "The mountains of Ararat",
+          "ta": "அரராத் மலைகள்"
+        },
+        {
+          "en": "The mountains of Abarim",
+          "ta": "அபாரீம் மலைகள்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Genesis 8:4",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ararat/",
+      "added": "2026-12-21"
     }
   ],
   "removed": []

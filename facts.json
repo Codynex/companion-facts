@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "removed": [],
  "facts": [
   {
@@ -4775,6 +4775,440 @@
    "srcTitle": {
     "en": "Insight: Habakkuk",
     "ta": "Insight: ஆபகூக்"
+   }
+  },
+  {
+   "id": "jael",
+   "cat": "character",
+   "scene": "desert",
+   "book": 7,
+   "chapter": 4,
+   "title": {
+    "en": "Jael acts with courage",
+    "ta": "யாகேலின் தைரியம்"
+   },
+   "text": {
+    "en": "Jael was not an Israelite; her husband was Heber the Kenite. When the Canaanite army chief Sisera ran from battle, he hid in her tent. She gave him milk and covered him, and once he was asleep she killed him with a tent pin. This came true just as Deborah had said: Sisera would fall to a woman.",
+    "ta": "யாகேல் ஓர் இஸ்ரவேலர் அல்ல; கேனியனான ஏபேரின் மனைவி. கானானியப் படைத் தளபதி சிசெரா போரிலிருந்து தப்பியோடி அவளுடைய கூடாரத்தில் ஒளிந்துகொண்டான். அவள் அவனுக்குப் பால் கொடுத்து, போர்த்திவிட்டாள்; அவன் தூங்கியதும் கூடார முளையால் அவனைக் கொன்றாள். ஒரு பெண்ணின் கையால் சிசெரா விழுவான் என்று தெபொராள் சொன்னது அப்படியே நிறைவேறியது."
+   },
+   "lesson": {
+    "en": "Whatever our background, we can take Jehovah's side with courage.",
+    "ta": "நம் பின்னணி எதுவாக இருந்தாலும், தைரியமாக யெகோவாவின் பக்கம் நிற்கலாம்."
+   },
+   "ref": {
+    "en": "Judges 4:9, 17-22; 5:24-27",
+    "ta": "நியாயாதிபதிகள் 4:9, 17-22; 5:24-27"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jael/"
+   },
+   "srcTitle": {
+    "en": "Insight: Jael",
+    "ta": "Insight: யாகேல்"
+   }
+  },
+  {
+   "id": "micah",
+   "cat": "prophet",
+   "scene": "field",
+   "book": 33,
+   "chapter": 1,
+   "title": {
+    "en": "Micah, a prophet from a village",
+    "ta": "கிராமத்திலிருந்து வந்த மீகா"
+   },
+   "text": {
+    "en": "Micah came from Moresheth, a village southwest of Jerusalem, and his messages are full of pictures from country life. He prophesied while Jotham, Ahaz and Hezekiah ruled Judah, in the same period as Isaiah and Hosea. He warned that both Samaria and Jerusalem would be ruined. Samaria fell in 740 B.C.E. and Jerusalem in 607 B.C.E.",
+    "ta": "மீகா எருசலேமுக்குத் தென்மேற்கே இருந்த மொரேசேத் என்ற கிராமத்தைச் சேர்ந்தவர்; அவருடைய செய்திகளில் கிராமிய வாழ்க்கையின் காட்சிகள் நிறைய இருக்கின்றன. யோதாம், ஆகாஸ், எசேக்கியா யூதாவை ஆண்ட காலத்தில், ஏசாயாவும் ஓசியாவும் வாழ்ந்த அதே காலப்பகுதியில், அவர் தீர்க்கதரிசனம் சொன்னார். சமாரியாவும் எருசலேமும் அழியும் என்று எச்சரித்தார். சமாரியா கி.மு. 740-லும் எருசலேம் கி.மு. 607-லும் வீழ்ந்தன."
+   },
+   "lesson": {
+    "en": "Jehovah's warnings come true, even if it takes many years.",
+    "ta": "பல வருடங்கள் ஆனாலும் யெகோவாவின் எச்சரிப்புகள் நிறைவேறும்."
+   },
+   "ref": {
+    "en": "Micah 1:1, 6; 3:12 · Jeremiah 26:18",
+    "ta": "மீகா 1:1, 6; 3:12 · எரேமியா 26:18"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Micah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Micah",
+    "ta": "Insight: மீகா"
+   }
+  },
+  {
+   "id": "jericho_rebuilt",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 11,
+   "chapter": 16,
+   "title": {
+    "en": "The price of rebuilding Jericho",
+    "ta": "எரிகோவைத் திரும்பக் கட்டியதன் விலை"
+   },
+   "text": {
+    "en": "After Jericho was destroyed, Joshua said that whoever rebuilt it would lose his firstborn when laying the foundation and his youngest when putting up the gates. More than 500 years later, in King Ahab's time, Hiel of Bethel rebuilt the city. His sons Abiram and Segub died, exactly as foretold.",
+    "ta": "எரிகோ அழிக்கப்பட்ட பிறகு, அதைத் திரும்பக் கட்டுகிறவன் அஸ்திவாரம் போடும்போது மூத்த மகனையும், கதவுகளை வைக்கும்போது கடைசி மகனையும் இழப்பான் என்று யோசுவா சொன்னார். 500 வருடங்களுக்கும் மேல் கழித்து, ஆகாப் ராஜாவின் காலத்தில், பெத்தேலைச் சேர்ந்த ஈயேல் அந்த நகரத்தைத் திரும்பக் கட்டினான். முன்பே சொல்லப்பட்டபடியே, அவனுடைய மகன்களான அபிராமும் செகூபும் இறந்துபோனார்கள்."
+   },
+   "lesson": {
+    "en": "Time does not weaken anything Jehovah has said.",
+    "ta": "காலம் கடந்தாலும் யெகோவா சொன்ன எதுவும் வலுவிழப்பதில்லை."
+   },
+   "ref": {
+    "en": "Joshua 6:26 · 1 Kings 16:33, 34",
+    "ta": "யோசுவா 6:26 · 1 ராஜாக்கள் 16:33, 34"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hiel/"
+   },
+   "srcTitle": {
+    "en": "Insight: Hiel",
+    "ta": "Insight: ஈயேல்"
+   }
+  },
+  {
+   "id": "blue_string",
+   "cat": "law",
+   "scene": "desert",
+   "book": 4,
+   "chapter": 15,
+   "title": {
+    "en": "A blue thread to remember",
+    "ta": "நினைவூட்டும் நீல நூல்"
+   },
+   "text": {
+    "en": "Jehovah told the Israelites to put fringes on the edges of their garments, with a blue string above them. Each time they saw it, they were to remember his commandments and obey them instead of following their own heart and eyes. It reminded them of their special bond with the God who had freed them from Egypt.",
+    "ta": "இஸ்ரவேலர்கள் தங்கள் உடைகளின் ஓரங்களில் தொங்கல்கள் செய்து, அவற்றுக்கு மேல் ஒரு நீல நூலை வைக்க வேண்டும் என்று யெகோவா சொன்னார். அதைப் பார்க்கும்போதெல்லாம், தங்கள் இருதயமும் கண்களும் போகிற போக்கில் போகாமல், அவருடைய கட்டளைகளை நினைத்து அவற்றுக்குக் கீழ்ப்படிய வேண்டியிருந்தது. எகிப்திலிருந்து தங்களை விடுதலை செய்த கடவுளோடு தங்களுக்கு இருந்த விசேஷ பந்தத்தை அது நினைவுபடுத்தியது."
+   },
+   "lesson": {
+    "en": "Keep small daily reminders that help you put Jehovah's thinking first.",
+    "ta": "யெகோவாவின் எண்ணங்களுக்கு முதலிடம் கொடுக்க உதவும் சின்னச் சின்ன நினைவூட்டல்களைத் தினமும் வைத்துக்கொள்ளுங்கள்."
+   },
+   "ref": {
+    "en": "Numbers 15:37-41",
+    "ta": "எண்ணாகமம் 15:37-41"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/2012175"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Colors and Fabrics",
+    "ta": "காவற்கோபுரம்: நிறங்களும் துணிகளும்"
+   }
+  },
+  {
+   "id": "straw_rafter",
+   "cat": "principle",
+   "scene": "sower",
+   "book": 40,
+   "chapter": 7,
+   "title": {
+    "en": "The straw and the rafter",
+    "ta": "துரும்பும் உத்திரமும்"
+   },
+   "text": {
+    "en": "Jesus described someone who notices a bit of straw in his brother's eye but misses a whole rafter in his own. He exaggerated on purpose to show how foolish it is to pick at small faults in others while ignoring bigger ones in ourselves. He was correcting the habit of judging others.",
+    "ta": "தன் சகோதரனின் கண்ணில் இருக்கிற சின்னத் துரும்பைப் பார்க்கிற ஒருவன், தன் கண்ணில் இருக்கிற பெரிய உத்திரத்தைக் கவனிக்காமல் இருப்பதைப் பற்றி இயேசு சொன்னார். நம் பெரிய குறைகளைக் கண்டுகொள்ளாமல் மற்றவர்களின் சின்னக் குறைகளைக் குத்திக்காட்டுவது எவ்வளவு முட்டாள்தனம் என்று காட்டவே அவர் அப்படி மிகைப்படுத்திப் பேசினார். மற்றவர்களை நியாயந்தீர்க்கும் பழக்கத்தை அவர் திருத்தினார்."
+   },
+   "lesson": {
+    "en": "Before pointing out a fault, look honestly at yourself first.",
+    "ta": "மற்றவரின் குறையைச் சொல்வதற்கு முன், முதலில் உங்களையே நேர்மையாகப் பாருங்கள்."
+   },
+   "ref": {
+    "en": "Matthew 7:1-5 · Luke 6:37",
+    "ta": "மத்தேயு 7:1-5 · லூக்கா 6:37"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/publications/bible/study-bible/books/matthew/7/"
+   },
+   "srcTitle": {
+    "en": "Study notes: Matthew 7:1-5",
+    "ta": "ஆராய்ச்சிக் குறிப்புகள்: மத்தேயு 7:1-5"
+   }
+  },
+  {
+   "id": "ten_minas",
+   "cat": "parable",
+   "scene": "city",
+   "book": 42,
+   "chapter": 19,
+   "title": {
+    "en": "Ten slaves, ten minas",
+    "ta": "பத்து அடிமைகள், பத்து மினாக்கள்"
+   },
+   "text": {
+    "en": "A nobleman going away to receive kingly power gave ten slaves one mina each, over three months' wages for a farm worker, to do business with. One slave earned ten more and another five; they were put over ten and five cities. A third just hid his in a cloth and lost it. Jesus told this because some thought God's Kingdom would come right away.",
+    "ta": "ராஜ அதிகாரத்தைப் பெறுவதற்காகத் தூர தேசத்துக்குப் புறப்பட்ட ஒரு பிரபு, வியாபாரம் செய்யும்படி பத்து அடிமைகளுக்கு ஆளுக்கு ஒரு மினா கொடுத்தார்; அது ஒரு விவசாயக் கூலியாளின் மூன்று மாதச் சம்பளத்துக்கும் அதிகம். ஒருவன் இன்னும் பத்து மினாக்களையும், இன்னொருவன் ஐந்து மினாக்களையும் சம்பாதித்தார்கள்; பத்து நகரங்களுக்கும் ஐந்து நகரங்களுக்கும் அதிகாரிகளானார்கள். மூன்றாவது அடிமை அதைத் துணியில் மறைத்து வைத்ததால் அதையும் இழந்தான். கடவுளுடைய அரசாங்கம் உடனே வந்துவிடும் என்று சிலர் நினைத்ததால் இயேசு இதைச் சொன்னார்."
+   },
+   "lesson": {
+    "en": "While we wait for the Kingdom, let us stay busy with what Jesus has entrusted to us.",
+    "ta": "கடவுளுடைய அரசாங்கத்துக்காகக் காத்திருக்கும்போது, இயேசு ஒப்படைத்த வேலையைச் சுறுசுறுப்பாகச் செய்வோம்."
+   },
+   "ref": {
+    "en": "Luke 19:11-27",
+    "ta": "லூக்கா 19:11-27"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/jesus/ministry-east-of-the-jordan/illustration-of-ten-minas/"
+   },
+   "srcTitle": {
+    "en": "Jesus—The Way: Ten Minas",
+    "ta": "இயேசு—வழி: பத்து மினாக்கள்"
+   }
+  },
+  {
+   "id": "officers_slave",
+   "cat": "miracle",
+   "scene": "city",
+   "book": 42,
+   "chapter": 7,
+   "title": {
+    "en": "Just say the word",
+    "ta": "ஒரு வார்த்தை சொன்னால் போதும்"
+   },
+   "text": {
+    "en": "In Capernaum, a Roman army officer cared about his slave, who was close to death. He felt unworthy to have Jesus enter his house, so he sent friends to say that a word from Jesus would be enough. Jesus was amazed; he had not found faith like that even in Israel. When the friends got back, the slave was well.",
+    "ta": "கப்பர்நகூமில் இருந்த ஒரு ரோமப் படை அதிகாரி, சாகும் நிலையில் இருந்த தன் அடிமைமேல் அக்கறையாக இருந்தார். இயேசு தன் வீட்டுக்குள் வர தனக்குத் தகுதியில்லை என்று நினைத்து, அவர் ஒரு வார்த்தை சொன்னாலே போதும் என்று நண்பர்களிடம் சொல்லி அனுப்பினார். இயேசு ஆச்சரியப்பட்டார்; இஸ்ரவேலில்கூட அப்படிப்பட்ட விசுவாசத்தை அவர் பார்த்ததில்லை. நண்பர்கள் திரும்பிப் போனபோது அந்த அடிமை குணமாகியிருந்தான்."
+   },
+   "lesson": {
+    "en": "Real faith is humble and trusts what Jesus says.",
+    "ta": "உண்மையான விசுவாசம் தாழ்மையானது; இயேசு சொல்வதை அது நம்பும்."
+   },
+   "ref": {
+    "en": "Luke 7:1-10 · Matthew 8:5-13",
+    "ta": "லூக்கா 7:1-10 · மத்தேயு 8:5-13"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/jesus/ministry-in-galilee/centurion-great-faith/"
+   },
+   "srcTitle": {
+    "en": "Jesus—The Way: An Officer's Faith",
+    "ta": "இயேசு—வழி: அதிகாரியின் விசுவாசம்"
+   }
+  },
+  {
+   "id": "donkey",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 38,
+   "chapter": 9,
+   "title": {
+    "en": "A king on a donkey",
+    "ta": "கழுதைமேல் வந்த ராஜா"
+   },
+   "text": {
+    "en": "Zechariah foretold that Jerusalem's king would come humbly, riding a donkey's colt. On Nisan 9, Jesus sent two disciples to bring a donkey and its colt, and he rode the colt toward the city. Crowds spread garments and branches on the road and welcomed him. Only later did the disciples see that this had fulfilled prophecy.",
+    "ta": "எருசலேமின் ராஜா தாழ்மையோடு கழுதைக்குட்டியின்மேல் வருவார் என்று சகரியா முன்னறிவித்தார். நிசான் 9-ஆம் தேதி இயேசு இரண்டு சீஷர்களை அனுப்பி, ஒரு கழுதையையும் அதன் குட்டியையும் கொண்டுவரச் சொன்னார்; அந்தக் குட்டியின்மேல் ஏறி நகரத்துக்குப் போனார். மக்கள் வழியில் மேலங்கிகளையும் மரக்கிளைகளையும் விரித்து அவரை வரவேற்றார்கள். இது தீர்க்கதரிசனத்தின் நிறைவேற்றம் என்று சீஷர்கள் பிறகுதான் புரிந்துகொண்டார்கள்."
+   },
+   "lesson": {
+    "en": "Jesus, our King, is humble, so we can gladly follow him.",
+    "ta": "நம் ராஜாவான இயேசு தாழ்மையுள்ளவர்; அதனால் சந்தோஷமாக அவரைப் பின்பற்றலாம்."
+   },
+   "ref": {
+    "en": "Zechariah 9:9 · Matthew 21:1-9 · John 12:14-16",
+    "ta": "சகரியா 9:9 · மத்தேயு 21:1-9 · யோவான் 12:14-16"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1102014702"
+   },
+   "srcTitle": {
+    "en": "Jesus—The Way: The King on a Colt",
+    "ta": "இயேசு—வழி: கழுதைக்குட்டியின்மேல் ராஜா"
+   }
+  },
+  {
+   "id": "hannah",
+   "cat": "character",
+   "scene": "dawn",
+   "book": 9,
+   "chapter": 1,
+   "title": {
+    "en": "Hannah pours out her heart",
+    "ta": "அன்னாள் இருதயத்தைக் கொட்டுகிறாள்"
+   },
+   "text": {
+    "en": "Hannah had no children, and Peninnah, her husband's other wife, kept taunting her. At Shiloh she prayed long and hard, promising that if she had a son, he would serve Jehovah. Afterward she was no longer downcast. She had Samuel, brought him to the tabernacle once he was weaned, and later had five more children.",
+    "ta": "அன்னாளுக்குப் பிள்ளை இல்லை; அவளுடைய கணவனின் இன்னொரு மனைவியான பெனின்னாள் அவளைக் குத்திப் பேசிக்கொண்டே இருந்தாள். சீலோவில் அன்னாள் நீண்ட நேரம் உருக்கமாக ஜெபம் செய்து, ஒரு மகன் பிறந்தால் அவன் யெகோவாவுக்குச் சேவை செய்வான் என்று நேர்ந்துகொண்டாள். அதன்பின் அவள் முகம் வாடியிருக்கவில்லை. அவளுக்குச் சாமுவேல் பிறந்தான்; பால் மறந்ததும் அவனை வழிபாட்டுக் கூடாரத்துக்குக் கொண்டுவந்தாள். பிறகு இன்னும் ஐந்து பிள்ளைகள் பிறந்தார்கள்."
+   },
+   "lesson": {
+    "en": "Tell Jehovah exactly how you feel, then leave the matter with him.",
+    "ta": "உங்கள் மனதில் இருப்பதை அப்படியே யெகோவாவிடம் சொல்லுங்கள்; பிறகு அதை அவரிடம் விட்டுவிடுங்கள்."
+   },
+   "ref": {
+    "en": "1 Samuel 1:1-28; 2:18-21",
+    "ta": "1 சாமுவேல் 1:1-28; 2:18-21"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/wp20100701/She-Opened-Her-Heart-to-God-in-Prayer/"
+   },
+   "srcTitle": {
+    "en": "Imitate Their Faith: Hannah",
+    "ta": "விசுவாசத்தைப் பின்பற்றுங்கள்: அன்னாள்"
+   }
+  },
+  {
+   "id": "honor_parents",
+   "cat": "law",
+   "scene": "dawn",
+   "book": 2,
+   "chapter": 20,
+   "title": {
+    "en": "Honor your father and mother",
+    "ta": "அப்பா அம்மாவுக்கு மதிப்புக் கொடுங்கள்"
+   },
+   "text": {
+    "en": "One of the Ten Commandments tells us to honor our parents, and Jesus and Paul both repeated it. Honoring them means valuing what they have done, respecting their authority and speaking to them with respect. When they grow old, it also means helping them get what they need. Even when he was dying, Jesus made sure his mother would be cared for.",
+    "ta": "அப்பா அம்மாவுக்கு மதிப்புக் கொடுக்க வேண்டும் என்பது பத்துக் கட்டளைகளில் ஒன்று; இயேசுவும் பவுலும் அதைத் திரும்பச் சொன்னார்கள். அவர்கள் செய்ததையெல்லாம் நன்றியோடு நினைப்பது, அவர்களுடைய அதிகாரத்தை ஏற்றுக்கொள்வது, மரியாதையோடு பேசுவது ஆகியவை இதில் அடங்கும். அவர்களுக்கு வயதாகும்போது, தேவையானதைச் செய்துகொடுப்பதும் அதில் அடங்கும். இயேசு சாகும் நேரத்திலும் தன் அம்மாவைக் கவனிக்க ஏற்பாடு செய்தார்."
+   },
+   "lesson": {
+    "en": "Do one kind thing this week that shows your parents you value them.",
+    "ta": "உங்கள் அப்பா அம்மாவை மதிக்கிறீர்கள் என்று காட்டும் ஓர் அன்பான செயலை இந்த வாரம் செய்யுங்கள்."
+   },
+   "ref": {
+    "en": "Exodus 20:12 · Ephesians 6:1-3 · 1 Timothy 5:4 · John 19:25-27",
+    "ta": "யாத்திராகமம் 20:12 · எபேசியர் 6:1-3 · 1 தீமோத்தேயு 5:4 · யோவான் 19:25-27"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/bible-teachings/questions/honor-your-father-and-mother/"
+   },
+   "srcTitle": {
+    "en": "Bible Questions: Honor Your Parents",
+    "ta": "பைபிள் கேள்விகள்: பெற்றோருக்கு மதிப்பு"
+   }
+  },
+  {
+   "id": "isaiah",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 23,
+   "chapter": 6,
+   "title": {
+    "en": "Isaiah",
+    "ta": "ஏசாயா"
+   },
+   "text": {
+    "en": "Isaiah, the son of Amoz, served as a prophet to Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz and Hezekiah. He began about 778 B.C.E. or perhaps earlier, and was still serving after 732 B.C.E. When Jehovah asked whom he could send, Isaiah offered himself. His wife was called a prophetess, and the names of his two sons carried messages too.",
+    "ta": "ஆமோத்சின் மகனான ஏசாயா, உசியா, யோதாம், ஆகாஸ், எசேக்கியா ஆகியோரின் காலத்தில் யூதாவுக்கும் எருசலேமுக்கும் தீர்க்கதரிசியாகச் சேவை செய்தார். சுமார் கி.மு. 778-ல், ஒருவேளை அதற்கும் முன்பே, ஆரம்பித்து, கி.மு. 732-க்குப் பிறகும் சேவை செய்தார். யாரை அனுப்புவது என்று யெகோவா கேட்டபோது, ஏசாயா தானாகவே முன்வந்தார். அவருடைய மனைவி தீர்க்கதரிசினி என்று அழைக்கப்பட்டார்; அவருடைய இரண்டு மகன்களின் பெயர்களிலும் செய்தி இருந்தது."
+   },
+   "lesson": {
+    "en": "When there is work to do for Jehovah, be ready to volunteer.",
+    "ta": "யெகோவாவுக்காகச் செய்ய வேலை இருக்கும்போது, மனதார முன்வாருங்கள்."
+   },
+   "ref": {
+    "en": "Isaiah 1:1; 6:1, 8; 7:3; 8:1-4, 18",
+    "ta": "ஏசாயா 1:1; 6:1, 8; 7:3; 8:1-4, 18"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Isaiah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Isaiah",
+    "ta": "Insight: ஏசாயா"
+   }
+  },
+  {
+   "id": "jeremiah",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 24,
+   "chapter": 1,
+   "title": {
+    "en": "Jeremiah",
+    "ta": "எரேமியா"
+   },
+   "text": {
+    "en": "Jeremiah was the son of Hilkiah, a priest from Anathoth, close to Jerusalem. Jehovah made him a prophet in 647 B.C.E., the 13th year of King Josiah, and he served for more than 40 years. He was told not to marry, he felt discouraged at times, and enemies wanted him dead. Still, Jehovah protected him and gave him loyal friends such as Baruch and Ebed-melech.",
+    "ta": "எரேமியா, எருசலேமுக்குப் பக்கத்திலிருந்த ஆனதோத் ஊரைச் சேர்ந்த குருவான இல்க்கியாவின் மகன். யோசியா ராஜாவின் 13-ஆம் வருடத்தில், கி.மு. 647-ல், யெகோவா அவரைத் தீர்க்கதரிசியாக நியமித்தார்; 40 வருடங்களுக்கும் மேல் அவர் சேவை செய்தார். கல்யாணம் செய்யக் கூடாது என்று அவரிடம் சொல்லப்பட்டது; சில நேரங்களில் அவர் சோர்ந்துபோனார்; எதிரிகள் அவரைக் கொல்லப் பார்த்தார்கள். ஆனாலும், யெகோவா அவரைப் பாதுகாத்தார்; பாருக், எபெத்மெலேக் போன்ற உண்மையான நண்பர்களையும் கொடுத்தார்."
+   },
+   "lesson": {
+    "en": "When you feel discouraged, remember that Jehovah is with you and often helps through friends.",
+    "ta": "சோர்ந்துபோகும்போது, யெகோவா உங்களோடு இருக்கிறார் என்பதையும், நண்பர்கள் மூலம் அடிக்கடி உதவுகிறார் என்பதையும் நினைத்துக்கொள்ளுங்கள்."
+   },
+   "ref": {
+    "en": "Jeremiah 1:1-8, 19; 16:1-4; 26:7-24; 38:7-13",
+    "ta": "எரேமியா 1:1-8, 19; 16:1-4; 26:7-24; 38:7-13"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jeremiah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Jeremiah",
+    "ta": "Insight: எரேமியா"
+   }
+  },
+  {
+   "id": "job",
+   "cat": "character",
+   "scene": "desert",
+   "book": 18,
+   "chapter": 1,
+   "title": {
+    "en": "Job stays loyal",
+    "ta": "யோபு உண்மையாக இருந்தார்"
+   },
+   "text": {
+    "en": "Job lived in the land of Uz, and God himself called him blameless. Satan claimed that Job's loyalty would not last, and Job lost his animals, his servants, his children and his health. Even when his wife and companions pressured him, he stayed loyal to God. Jehovah then blessed him with a family and twice the wealth, and he lived 140 more years.",
+    "ta": "யோபு ஊத்ஸ் தேசத்தில் வாழ்ந்தார்; அவர் குற்றமற்றவர் என்று கடவுளே சொன்னார். யோபுவின் உண்மைத்தன்மை நிலைக்காது என்று சாத்தான் சவால்விட்டான்; யோபு தன் கால்நடைகள், வேலைக்காரர்கள், பிள்ளைகள், ஆரோக்கியம் எல்லாவற்றையும் இழந்தார். மனைவியும் நண்பர்களும் அழுத்தம் கொடுத்தபோதும் அவர் கடவுளுக்கு உண்மையாக இருந்தார். பிறகு யெகோவா அவருக்குக் குடும்பத்தையும் இரண்டு மடங்கு சொத்தையும் கொடுத்து ஆசீர்வதித்தார்; அவர் இன்னும் 140 வருடங்கள் வாழ்ந்தார்."
+   },
+   "lesson": {
+    "en": "Even in deep pain, we can stay loyal to Jehovah, and he will not forget it.",
+    "ta": "ஆழமான வேதனையிலும் யெகோவாவுக்கு உண்மையாக இருக்க முடியும்; அதை அவர் மறக்க மாட்டார்."
+   },
+   "ref": {
+    "en": "Job 1:1–2:10; 42:7-17",
+    "ta": "யோபு 1:1–2:10; 42:7-17"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Job/"
+   },
+   "srcTitle": {
+    "en": "Insight: Job",
+    "ta": "Insight: யோபு"
+   }
+  },
+  {
+   "id": "jonah",
+   "cat": "prophet",
+   "scene": "sea",
+   "book": 32,
+   "chapter": 1,
+   "title": {
+    "en": "Jonah gets a second chance",
+    "ta": "யோனாவுக்குக் கிடைத்த இரண்டாவது வாய்ப்பு"
+   },
+   "text": {
+    "en": "Sent to warn Nineveh, Jonah boarded a ship for Tarshish instead. When a fierce storm hit, he told the sailors to throw him overboard. Jehovah had a big fish swallow him, and Jonah prayed inside it. After three days and nights he was back on dry land. When Jehovah sent him to Nineveh again, this time he went.",
+    "ta": "நினிவேயை எச்சரிக்க அனுப்பப்பட்ட யோனா, அதற்குப் பதிலாக தர்ஷீசுக்குப் போகிற கப்பலில் ஏறினார். பயங்கரமான புயல் அடித்தபோது, தன்னைக் கடலில் தூக்கிப் போடும்படி மாலுமிகளிடம் சொன்னார். யெகோவா ஒரு பெரிய மீன் அவரை விழுங்கும்படி செய்தார்; அதன் வயிற்றில் யோனா ஜெபம் செய்தார். மூன்று நாள் இரவும் பகலும் கழித்து அவர் கரைக்கு வந்தார். யெகோவா அவரை மறுபடியும் நினிவேக்கு அனுப்பியபோது, இந்த முறை அவர் போனார்."
+   },
+   "lesson": {
+    "en": "If you have made a mistake, pray, learn from it and obey Jehovah now.",
+    "ta": "தவறு செய்திருந்தால், ஜெபம் செய்து, அதிலிருந்து பாடம் கற்றுக்கொண்டு, இப்போது யெகோவாவுக்குக் கீழ்ப்படியுங்கள்."
+   },
+   "ref": {
+    "en": "Jonah 1:1–3:3",
+    "ta": "யோனா 1:1–3:3"
+   },
+   "added": "2026-12-21",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/wp20090101/He-Learned-From-His-Mistakes"
+   },
+   "srcTitle": {
+    "en": "Watchtower: He Learned From His Mistakes",
+    "ta": "காவற்கோபுரம்: தவறுகளிலிருந்து கற்ற யோனா"
    }
   }
  ]
