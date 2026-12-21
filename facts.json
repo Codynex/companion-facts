@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "removed": [],
  "facts": [
   {
@@ -5209,6 +5209,440 @@
    "srcTitle": {
     "en": "Watchtower: He Learned From His Mistakes",
     "ta": "காவற்கோபுரம்: தவறுகளிலிருந்து கற்ற யோனா"
+   }
+  },
+  {
+   "id": "obadiah_steward",
+   "cat": "character",
+   "scene": "city",
+   "book": 11,
+   "chapter": 18,
+   "title": {
+    "en": "Obadiah protects Jehovah's prophets",
+    "ta": "யெகோவாவின் தீர்க்கதரிசிகளைக் காப்பாற்றிய ஒபதியா"
+   },
+   "text": {
+    "en": "Obadiah managed the household of wicked King Ahab, yet he had feared Jehovah since he was young. When Queen Jezebel set out to kill Jehovah's prophets, he hid 100 of them in caves, 50 to a cave, and kept them supplied with bread and water during a severe famine. He did this right under the eyes of the king, the queen and their many Baal prophets.",
+    "ta": "ஒபதியா பொல்லாத ராஜாவான ஆகாபின் அரண்மனைக்குப் பொறுப்பாக இருந்தார்; ஆனாலும், சின்ன வயதிலிருந்தே யெகோவாவுக்குப் பயந்து நடந்தார். யெகோவாவின் தீர்க்கதரிசிகளைக் கொல்ல ராணி யேசபேல் முயன்றபோது, அவர்களில் 100 பேரை ஒரு குகைக்கு ஐம்பது பேராக ஒளித்து வைத்தார்; கடும் பஞ்ச காலத்தில் அவர்களுக்கு ரொட்டியும் தண்ணீரும் கொடுத்துவந்தார். ராஜா, ராணி, அவர்களுடைய ஏராளமான பாகால் தீர்க்கதரிசிகள் ஆகியோரின் கண்முன்னேயே அவர் இதைச் செய்தார்."
+   },
+   "lesson": {
+    "en": "Fear of displeasing Jehovah can give you courage to do right even when it is risky.",
+    "ta": "யெகோவாவுக்குப் பிரியமில்லாததைச் செய்யக் கூடாது என்ற பயம், ஆபத்தான சமயத்திலும் சரியானதைச் செய்யத் தைரியம் தரும்."
+   },
+   "ref": {
+    "en": "1 Kings 18:2-4, 12, 13",
+    "ta": "1 ராஜாக்கள் 18:2-4, 12, 13"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/watchtower-study-february-2026/Bible-Character-Obadiah-%E2%80%8BCultivate-Godly-Fear/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Obadiah—Godly Fear",
+    "ta": "காவற்கோபுரம்: ஒபதியா"
+   }
+  },
+  {
+   "id": "zephaniah",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 36,
+   "chapter": 1,
+   "title": {
+    "en": "Zephaniah, a prophet in young Josiah's day",
+    "ta": "யோசியாவின் ஆட்சி ஆரம்பத்தில் தீர்க்கதரிசி செப்பனியா"
+   },
+   "text": {
+    "en": "Zephaniah served as Jehovah's prophet in Judah early in King Josiah's reign, and he wrote the Bible book that bears his name. Its first verse traces his family back four generations; he was possibly a great-great-grandson of faithful King Hezekiah. His book urges the humble to look for Jehovah, pursue what is right and be meek before Jehovah's day arrives.",
+    "ta": "யோசியா ராஜா ஆட்சி செய்ய ஆரம்பித்த காலத்தில், செப்பனியா யூதாவில் யெகோவாவின் தீர்க்கதரிசியாக இருந்தார்; அவருடைய பெயரிலுள்ள பைபிள் புத்தகத்தை எழுதினார். அதன் முதல் வசனம் அவருடைய குடும்ப வரிசையை நான்கு தலைமுறைகள் பின்னோக்கிச் சொல்கிறது; உண்மையுள்ள ராஜாவான எசேக்கியாவின் கொள்ளுப்பேரனின் மகனாக அவர் இருந்திருக்கலாம். யெகோவாவின் நாள் வருவதற்கு முன் அவரைத் தேடும்படியும், நீதியையும் மனத்தாழ்மையையும் நாடும்படியும் அவருடைய புத்தகம் தாழ்மையானவர்களைத் தூண்டுகிறது."
+   },
+   "lesson": {
+    "en": "Keep seeking Jehovah now; don't wait for a crisis.",
+    "ta": "நெருக்கடி வரும்வரை காத்திருக்காமல், இப்போதே யெகோவாவைத் தேடுங்கள்."
+   },
+   "ref": {
+    "en": "Zephaniah 1:1; 2:3",
+    "ta": "செப்பனியா 1:1; 2:3"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Zephaniah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Zephaniah",
+    "ta": "Insight: செப்பனியா"
+   }
+  },
+  {
+   "id": "two_witnesses",
+   "cat": "law",
+   "scene": "city",
+   "book": 5,
+   "chapter": 19,
+   "title": {
+    "en": "Two or three witnesses",
+    "ta": "இரண்டு அல்லது மூன்று சாட்சிகள்"
+   },
+   "text": {
+    "en": "Under the Law, one witness was never enough to prove someone guilty; at least two were needed. A person who lied in court received the very punishment he wanted for the accused. In a case calling for death, the witnesses had to throw the first stones, so they had to think hard before testifying.",
+    "ta": "திருச்சட்டத்தின்படி, ஒருவர் குற்றவாளி என்று நிரூபிக்க ஒரு சாட்சி போதாது; குறைந்தது இரண்டு சாட்சிகள் தேவை. நீதிமன்றத்தில் பொய் சாட்சி சொன்னவனுக்கு, குற்றம் சாட்டப்பட்டவருக்கு அவன் எந்தத் தண்டனை வர வேண்டும் என்று நினைத்தானோ அதே தண்டனை கொடுக்கப்பட்டது. மரண தண்டனைக்குரிய வழக்கில், சாட்சிகள்தான் முதலில் கல்லெறிய வேண்டும்; அதனால், சாட்சி சொல்வதற்கு முன் அவர்கள் நன்றாக யோசிக்க வேண்டியிருந்தது."
+   },
+   "lesson": {
+    "en": "Before believing or repeating a charge against someone, make sure of the facts.",
+    "ta": "ஒருவர்மேல் சொல்லப்படும் குற்றச்சாட்டை நம்புவதற்கு அல்லது மற்றவர்களிடம் சொல்வதற்கு முன், உண்மை என்ன என்று உறுதிசெய்யுங்கள்."
+   },
+   "ref": {
+    "en": "Deuteronomy 17:6, 7; 19:15-21",
+    "ta": "உபாகமம் 17:6, 7; 19:15-21"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1200012657"
+   },
+   "srcTitle": {
+    "en": "Aid: Legal Case",
+    "ta": "Aid: வழக்கு"
+   }
+  },
+  {
+   "id": "hidden_treasure",
+   "cat": "parable",
+   "scene": "field",
+   "book": 40,
+   "chapter": 13,
+   "title": {
+    "en": "Treasure hidden in a field",
+    "ta": "நிலத்தில் புதைந்திருந்த புதையல்"
+   },
+   "text": {
+    "en": "Jesus compared the Kingdom to treasure buried in a field. A man who came across it covered it up again, and he was so happy that he went and sold everything he owned to buy that field. Like that man, some of Jesus' disciples had already left a great deal behind to follow him.",
+    "ta": "கடவுளுடைய அரசாங்கத்தை, நிலத்தில் புதைந்திருந்த புதையலுக்கு இயேசு ஒப்பிட்டார். அதைக் கண்டுபிடித்த ஒருவன் அதை மறுபடியும் மறைத்து வைத்தான்; பிறகு, சந்தோஷத்தோடு போய்த் தனக்கு இருந்த எல்லாவற்றையும் விற்று அந்த நிலத்தை வாங்கினான். அவனைப் போலவே, இயேசுவின் சீஷர்களில் சிலர் அவரைப் பின்பற்றுவதற்காக ஏற்கெனவே நிறையவற்றை விட்டுவிட்டு வந்திருந்தார்கள்."
+   },
+   "lesson": {
+    "en": "Gladly make sacrifices for the Kingdom; it is worth far more than what you give up.",
+    "ta": "கடவுளுடைய அரசாங்கத்துக்காகச் சந்தோஷமாகத் தியாகங்கள் செய்யுங்கள்; நீங்கள் விட்டுக்கொடுப்பதைவிட அது எவ்வளவோ மேலானது."
+   },
+   "ref": {
+    "en": "Matthew 13:44 · Matthew 19:27",
+    "ta": "மத்தேயு 13:44 · மத்தேயு 19:27"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/jesus/ministry-in-galilee/illustrations-kingdom-of-heavens/"
+   },
+   "srcTitle": {
+    "en": "Jesus—The Way: Kingdom Illustrations",
+    "ta": "இயேசு—வழி: அரசாங்க உவமைகள்"
+   }
+  },
+  {
+   "id": "zarephath_flour",
+   "cat": "miracle",
+   "scene": "desert",
+   "book": 11,
+   "chapter": 17,
+   "title": {
+    "en": "Flour and oil that did not run out",
+    "ta": "தீர்ந்துபோகாத மாவும் எண்ணெயும்"
+   },
+   "text": {
+    "en": "During a long drought, Jehovah sent Elijah to a widow in Zarephath, a town of Sidon. She had only a handful of flour and a bit of oil left for one last meal with her son, yet when Elijah asked, she made him a small loaf first. Just as Jehovah had promised through Elijah, her flour and oil did not run out.",
+    "ta": "நீண்ட வறட்சி காலத்தில், சீதோனைச் சேர்ந்த சாறிபாத் ஊரிலிருந்த ஒரு விதவையிடம் யெகோவா எலியாவை அனுப்பினார். தனக்கும் தன் மகனுக்கும் கடைசியாக ஒருவேளை சாப்பாடு செய்வதற்கு ஒரு கைப்பிடி மாவும் கொஞ்சம் எண்ணெயும் மட்டுமே அவளிடம் இருந்தது. ஆனாலும், எலியா கேட்டபோது முதலில் அவருக்கு ஒரு சின்ன ரொட்டியைச் செய்து கொடுத்தாள். எலியா மூலம் யெகோவா வாக்குக் கொடுத்தபடியே, அவளுடைய மாவும் எண்ணெயும் தீர்ந்துபோகவில்லை."
+   },
+   "lesson": {
+    "en": "Put Jehovah's interests first and trust him to care for your needs.",
+    "ta": "யெகோவாவுக்கு முதலிடம் கொடுங்கள்; உங்கள் தேவைகளை அவர் கவனித்துக்கொள்வார் என்று நம்புங்கள்."
+   },
+   "ref": {
+    "en": "1 Kings 17:8-16 · Luke 4:25, 26",
+    "ta": "1 ராஜாக்கள் 17:8-16 · லூக்கா 4:25, 26"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20140215/widow-of-zarephath-faith/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Widow of Zarephath",
+    "ta": "காவற்கோபுரம்: சாறிபாத் விதவை"
+   }
+  },
+  {
+   "id": "rachel_weeping",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 24,
+   "chapter": 31,
+   "title": {
+    "en": "Rachel weeping for her children",
+    "ta": "பிள்ளைகளுக்காக அழுத ராகேல்"
+   },
+   "text": {
+    "en": "Jeremiah foretold that Rachel would be heard weeping in Ramah over her children who were gone. Rachel had died long before, so she stood for Israel's grieving mothers. Matthew shows the words came true again when Herod had the boys of Bethlehem and its area, two years old and under, killed. Jeremiah also gave hope that the children would return from the enemy's land.",
+    "ta": "ராமாவில் ராகேல் தன் பிள்ளைகள் இல்லாததால் அழுவது கேட்கும் என்று எரேமியா முன்னறிவித்தார். ராகேல் இறந்து பல காலம் ஆகியிருந்ததால், துக்கப்படும் இஸ்ரவேல் தாய்மார்களுக்கு அவள் அடையாளமாக இருந்தாள். பெத்லகேமிலும் அதன் சுற்றுப்புறங்களிலும் இருந்த இரண்டு வயதுக்கு உட்பட்ட ஆண் குழந்தைகளை ஏரோது கொன்றுபோட்டபோது இந்த வார்த்தைகள் மறுபடியும் நிறைவேறின என்று மத்தேயு காட்டுகிறார். பிள்ளைகள் எதிரியின் தேசத்திலிருந்து திரும்பி வருவார்கள் என்ற நம்பிக்கையையும் எரேமியா கொடுத்தார்."
+   },
+   "lesson": {
+    "en": "When grief comes, hold on to Jehovah's promise that the dead will return.",
+    "ta": "துக்கம் வரும்போது, இறந்தவர்கள் திரும்பி வருவார்கள் என்ற யெகோவாவின் வாக்குறுதியைப் பிடித்துக்கொள்ளுங்கள்."
+   },
+   "ref": {
+    "en": "Jeremiah 31:15, 16 · Matthew 2:16-18",
+    "ta": "எரேமியா 31:15, 16 · மத்தேயு 2:16-18"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20141215/rachel-weeping-over-sons/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Rachel Weeping",
+    "ta": "காவற்கோபுரம்: ராகேலின் அழுகை"
+   }
+  },
+  {
+   "id": "go_to_the_ant",
+   "cat": "principle",
+   "scene": "field",
+   "book": 20,
+   "chapter": 6,
+   "title": {
+    "en": "Learn from the ant",
+    "ta": "எறும்பிடமிருந்து கற்றுக்கொள்ளுங்கள்"
+   },
+   "text": {
+    "en": "Solomon told the lazy person to watch the ant. No boss stands over it, yet it gets its food ready in summer and gathers it in at harvesttime. The Bible calls ants wise by instinct, a wisdom from their Creator that moves them to work hard and plan ahead.",
+    "ta": "சோம்பேறியை எறும்பைப் பார்த்துக் கற்றுக்கொள்ளும்படி சாலொமோன் சொன்னார். அதை மேற்பார்வை செய்ய யாரும் இல்லை; ஆனாலும், கோடைக் காலத்தில் உணவைத் தயார் செய்து, அறுவடைக் காலத்தில் சேர்த்து வைக்கிறது. எறும்புகள் இயல்பாகவே ஞானமுள்ளவை என்று பைபிள் சொல்கிறது; படைப்பாளர் கொடுத்த அந்த ஞானம், கடினமாக உழைக்கவும் முன்கூட்டியே திட்டமிடவும் அவற்றைத் தூண்டுகிறது."
+   },
+   "lesson": {
+    "en": "Work hard and plan ahead—at school, at work and in serving Jehovah—even when no one is watching.",
+    "ta": "யாரும் பார்க்காவிட்டாலும், பள்ளியிலும் வேலையிலும் யெகோவாவின் சேவையிலும் கடினமாக உழைத்து முன்கூட்டியே திட்டமிடுங்கள்."
+   },
+   "ref": {
+    "en": "Proverbs 6:6-8; 30:24, 25",
+    "ta": "நீதிமொழிகள் 6:6-8; 30:24, 25"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w19930515/Why-Go-to-the-Ant"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Why “Go to the Ant”?",
+    "ta": "காவற்கோபுரம்: எறும்பிடம் போ"
+   }
+  },
+  {
+   "id": "jonathan",
+   "cat": "character",
+   "scene": "field",
+   "book": 9,
+   "chapter": 18,
+   "title": {
+    "en": "Jonathan, David's loyal friend",
+    "ta": "தாவீதின் உண்மையான நண்பர் யோனத்தான்"
+   },
+   "text": {
+    "en": "Jonathan was King Saul's eldest son, yet after David defeated Goliath, the two became close friends and made a covenant. Jonathan gave David his robe, sword and bow, warned him of Saul's plans and spoke up for him, even when Saul hurled a spear at him for it. When Jonathan died in battle, David mourned him and later cared for his lame son, Mephibosheth.",
+    "ta": "யோனத்தான் சவுல் ராஜாவின் மூத்த மகன்; ஆனாலும், தாவீது கோலியாத்தை வீழ்த்திய பிறகு, அவர்கள் இருவரும் நெருங்கிய நண்பர்களாகி ஒப்பந்தம் செய்துகொண்டார்கள். யோனத்தான் தன் அங்கியையும் வாளையும் வில்லையும் தாவீதுக்குக் கொடுத்தார்; சவுலின் திட்டங்களைப் பற்றி அவரை எச்சரித்தார், அவருக்காகப் பரிந்து பேசினார்; அதற்காகச் சவுல் அவர்மேல் ஈட்டியை எறிந்தபோதும் பின்வாங்கவில்லை. யோனத்தான் போரில் இறந்தபோது தாவீது அவருக்காக அழுதார்; பிறகு, அவருடைய கால் ஊனமான மகன் மேவிபோசேத்தைக் கவனித்துக்கொண்டார்."
+   },
+   "lesson": {
+    "en": "Be a loyal, unselfish friend, even when it costs you something.",
+    "ta": "உங்களுக்கு இழப்பு ஏற்பட்டாலும், சுயநலமில்லாத உண்மையான நண்பராக இருங்கள்."
+   },
+   "ref": {
+    "en": "1 Samuel 18:1-4; 20:30-34 · 2 Samuel 1:17-27; 9:1-13",
+    "ta": "1 சாமுவேல் 18:1-4; 20:30-34 · 2 சாமுவேல் 1:17-27; 9:1-13"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jonathan/"
+   },
+   "srcTitle": {
+    "en": "Insight: Jonathan",
+    "ta": "Insight: யோனத்தான்"
+   }
+  },
+  {
+   "id": "joseph",
+   "cat": "character",
+   "scene": "egypt",
+   "book": 1,
+   "chapter": 37,
+   "title": {
+    "en": "Joseph, hated by his brothers",
+    "ta": "அண்ணன்களால் வெறுக்கப்பட்ட யோசேப்பு"
+   },
+   "text": {
+    "en": "Joseph, Rachel's son, was Jacob's favorite, and Jacob gave him a special long robe. When Joseph, at 17, told of dreams in which his family bowed to him, his brothers' hatred grew. They threw him into a pit and then sold him to traders for 20 pieces of silver, and he ended up a slave in Egypt. Yet Joseph kept his faith in Jehovah.",
+    "ta": "ராகேலின் மகனான யோசேப்பு, யாக்கோபின் செல்லப் பிள்ளையாக இருந்தார்; யாக்கோபு அவருக்கு விசேஷமான ஒரு நீண்ட அங்கியைக் கொடுத்தார். 17 வயதில், தன் குடும்பத்தார் தனக்கு முன் தலைவணங்குவது போன்ற கனவுகளைப் பற்றி யோசேப்பு சொன்னபோது, அவருடைய அண்ணன்களின் வெறுப்பு அதிகமானது. அவர்கள் அவரை ஒரு குழியில் தள்ளி, பிறகு 20 வெள்ளிக் காசுகளுக்கு வியாபாரிகளிடம் விற்றுவிட்டார்கள்; அவர் எகிப்தில் அடிமையானார். ஆனாலும், யோசேப்பு யெகோவாமேல் வைத்திருந்த விசுவாசத்தை விட்டுவிடவில்லை."
+   },
+   "lesson": {
+    "en": "When others treat you unfairly, keep trusting Jehovah.",
+    "ta": "மற்றவர்கள் உங்களை அநியாயமாக நடத்தும்போதும், யெகோவாமேல் நம்பிக்கை வையுங்கள்."
+   },
+   "ref": {
+    "en": "Genesis 37:2-36",
+    "ta": "ஆதியாகமம் 37:2-36"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/wp20140801/joseph-and-his-brothers/"
+   },
+   "srcTitle": {
+    "en": "Imitate Their Faith: Joseph",
+    "ta": "அவர்களுடைய விசுவாசம்: யோசேப்பு"
+   }
+  },
+  {
+   "id": "josiah",
+   "cat": "character",
+   "scene": "city",
+   "book": 12,
+   "chapter": 22,
+   "title": {
+    "en": "Josiah, the young king who obeyed",
+    "ta": "கீழ்ப்படிந்த இளம் ராஜா யோசியா"
+   },
+   "text": {
+    "en": "Josiah became king of Judah at just eight years old and reigned 31 years. In his 12th year he began clearing the land of idols. While the temple was being repaired, the high priest found the book of Jehovah's Law. When it was read to Josiah, he tore his clothes, then gathered the people to promise to obey it and held a great Passover.",
+    "ta": "யோசியா எட்டு வயதிலேயே யூதாவின் ராஜாவாகி 31 வருஷம் ஆட்சி செய்தார். தன் ஆட்சியின் 12-ஆம் வருஷத்தில் தேசத்திலிருந்து சிலைகளை ஒழிக்க ஆரம்பித்தார். ஆலயம் பழுதுபார்க்கப்பட்டபோது, தலைமைக் குரு யெகோவாவின் திருச்சட்டப் புத்தகத்தைக் கண்டெடுத்தார். அது யோசியாவுக்கு வாசித்துக் காட்டப்பட்டபோது அவர் தன் உடையைக் கிழித்துக்கொண்டார்; பிறகு, அதற்குக் கீழ்ப்படிவதாக வாக்குக் கொடுக்க மக்களைக் கூட்டிச் சேர்த்து, பெரிய பஸ்கா பண்டிகையை ஆசரித்தார்."
+   },
+   "lesson": {
+    "en": "When God's Word shows you something to change, act on it promptly.",
+    "ta": "எதை மாற்ற வேண்டும் என்று கடவுளுடைய வார்த்தை காட்டும்போது, உடனே அதன்படி செய்யுங்கள்."
+   },
+   "ref": {
+    "en": "2 Kings 22:1-13; 23:1-3, 21-23 · 2 Chronicles 34:3",
+    "ta": "2 ராஜாக்கள் 22:1-13; 23:1-3, 21-23 · 2 நாளாகமம் 34:3"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Josiah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Josiah",
+    "ta": "Insight: யோசியா"
+   }
+  },
+  {
+   "id": "jubilee",
+   "cat": "law",
+   "scene": "field",
+   "book": 3,
+   "chapter": 25,
+   "title": {
+    "en": "The Jubilee: a year of freedom",
+    "ta": "யூபிலி: விடுதலை வருஷம்"
+   },
+   "text": {
+    "en": "Every 50th year, after seven cycles of seven years, a horn was blown on the Day of Atonement to begin the Jubilee. Hebrew slaves went free, and family land that had been sold went back to its owners, because the land belonged to Jehovah. The fields rested, and Jehovah promised enough food. This kept families from sinking into lasting poverty.",
+    "ta": "ஏழு ஏழு வருஷங்கள் முடிந்து, ஒவ்வொரு 50-வது வருஷத்திலும், பாவப் பரிகார நாளில் கொம்பு ஊதப்பட்டு யூபிலி ஆரம்பமானது. எபிரெய அடிமைகள் விடுதலை பெற்றார்கள்; விற்கப்பட்ட குடும்ப நிலம் அதன் சொந்தக்காரர்களிடமே திரும்பக் கொடுக்கப்பட்டது, ஏனென்றால் நிலம் யெகோவாவுக்குச் சொந்தமானது. நிலங்களுக்கு ஓய்வு கொடுக்கப்பட்டது; தேவையான உணவைத் தருவதாக யெகோவா வாக்குக் கொடுத்தார். இதனால் குடும்பங்கள் நிரந்தர ஏழ்மையில் சிக்காமல் இருந்தன."
+   },
+   "lesson": {
+    "en": "Jehovah cares about fairness and fresh starts; show that same concern for others.",
+    "ta": "நியாயத்திலும் புதுவாழ்விலும் யெகோவா அக்கறை காட்டுகிறார்; நீங்களும் மற்றவர்களிடம் அதே அக்கறை காட்டுங்கள்."
+   },
+   "ref": {
+    "en": "Leviticus 25:8-24",
+    "ta": "லேவியராகமம் 25:8-24"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jubilee/"
+   },
+   "srcTitle": {
+    "en": "Insight: Jubilee",
+    "ta": "Insight: யூபிலி"
+   }
+  },
+  {
+   "id": "kingdom_first",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 40,
+   "chapter": 6,
+   "title": {
+    "en": "Seek the Kingdom and God's righteousness first",
+    "ta": "கடவுளுடைய அரசாங்கத்தையும் அவருடைய நீதியையும் முதலில் தேடுங்கள்"
+   },
+   "text": {
+    "en": "Jesus told his followers to keep seeking first God's Kingdom and His righteousness. God's righteousness means what is right by Jehovah's own standards, not ours. Seeking it means doing his will because we love him, not merely out of fear. It also means not becoming self-righteous or judging God by our own limited view.",
+    "ta": "கடவுளுடைய அரசாங்கத்தையும் அவருடைய நீதியையும் முதலில் தேடிக்கொண்டே இருக்கும்படி இயேசு தன் சீஷர்களிடம் சொன்னார். கடவுளுடைய நீதி என்பது, நம்முடைய தராதரங்களின்படி அல்ல, யெகோவாவின் சொந்தத் தராதரங்களின்படி சரியானது. அதைத் தேடுவது என்றால், வெறுமனே பயத்தால் அல்ல, அவர்மேல் இருக்கும் அன்பால் அவருடைய விருப்பத்தைச் செய்வது. நம்மையே நீதிமான்களாக நினைக்காமல் இருப்பதும், நம்முடைய குறுகிய பார்வையை வைத்துக் கடவுளை நியாயந்தீர்க்காமல் இருப்பதும் அதில் அடங்கும்."
+   },
+   "lesson": {
+    "en": "Let Jehovah's standards, not your own, decide what is right in your daily choices.",
+    "ta": "தினசரி முடிவுகளில் எது சரி என்பதை உங்கள் தராதரங்கள் அல்ல, யெகோவாவின் தராதரங்களே தீர்மானிக்கட்டும்."
+   },
+   "ref": {
+    "en": "Matthew 6:33 · Romans 10:2, 3",
+    "ta": "மத்தேயு 6:33 · ரோமர் 10:2, 3"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20101015/Keep-On-Seeking-First-His-Righteousness"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Seek His Righteousness",
+    "ta": "காவற்கோபுரம்: அவருடைய நீதியைத் தேடுங்கள்"
+   }
+  },
+  {
+   "id": "love_neighbor",
+   "cat": "principle",
+   "scene": "city",
+   "book": 40,
+   "chapter": 22,
+   "title": {
+    "en": "Love your neighbor as yourself",
+    "ta": "உங்கள்மேல் அன்பு காட்டுவதுபோல் மற்றவர்கள்மேலும் அன்பு காட்டுங்கள்"
+   },
+   "text": {
+    "en": "Jesus called loving our neighbor the second greatest commandment, after loving Jehovah. In the Law it meant actions: leaving some harvest for the poor and foreigners, and not stealing, lying, playing favorites or holding hatred. Through the good Samaritan, Jesus showed it reaches beyond race or nation. \"As yourself\" points to healthy self-respect, not selfishness.",
+    "ta": "யெகோவாமேல் அன்பு காட்டுவதற்கு அடுத்தபடியாக, சக மனிதர்மேல் அன்பு காட்டுவதுதான் இரண்டாவது மிகப் பெரிய கட்டளை என்று இயேசு சொன்னார். திருச்சட்டத்தில் இது செயல்களில் தெரிந்தது: அறுவடையில் ஒரு பகுதியை ஏழைகளுக்கும் அன்னியர்களுக்கும் விட்டுவைப்பது; திருடாமல், பொய் சொல்லாமல், பாரபட்சம் காட்டாமல், மனதில் வெறுப்பை வைக்காமல் இருப்பது. நல்ல சமாரியன் உவமை மூலம், இந்த அன்பு இனத்தையும் தேசத்தையும் தாண்டியது என்று இயேசு காட்டினார். 'உங்கள்மேல் அன்பு காட்டுவதுபோல்' என்பது சுயநலத்தை அல்ல, நியாயமான சுயமரியாதையைக் குறிக்கிறது."
+   },
+   "lesson": {
+    "en": "Show love today with a practical kindness to someone outside your usual circle.",
+    "ta": "உங்களுக்கு வழக்கமாகப் பழக்கமில்லாத ஒருவருக்கு இன்று ஏதாவது ஒரு உதவி செய்து அன்பு காட்டுங்கள்."
+   },
+   "ref": {
+    "en": "Leviticus 19:9-18 · Matthew 22:37-39 · Luke 10:29-37",
+    "ta": "லேவியராகமம் 19:9-18 · மத்தேயு 22:37-39 · லூக்கா 10:29-37"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/2006886"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Love Our Neighbor",
+    "ta": "காவற்கோபுரம்: சக மனிதர்மேல் அன்பு"
+   }
+  },
+  {
+   "id": "mary",
+   "cat": "character",
+   "scene": "dawn",
+   "book": 42,
+   "chapter": 1,
+   "title": {
+    "en": "Mary, Jehovah's humble servant",
+    "ta": "யெகோவாவின் தாழ்மையான ஊழியக்காரி மரியாள்"
+   },
+   "text": {
+    "en": "When the angel Gabriel greeted Mary, she was deeply troubled. He told her she would have a son who would sit on David's throne and rule forever. Mary asked how, since she was a virgin; Gabriel explained that holy spirit would make it happen and nothing is impossible for God. Humbly, Mary called herself Jehovah's slave girl and accepted the assignment.",
+    "ta": "காபிரியேல் தூதர் மரியாளை வாழ்த்தியபோது அவள் ரொம்பக் கலங்கிப்போனாள். தாவீதின் சிம்மாசனத்தில் உட்கார்ந்து என்றென்றும் ஆட்சி செய்யப்போகும் ஒரு மகன் அவளுக்குப் பிறப்பான் என்று அவர் சொன்னார். தான் ஒரு கன்னிப் பெண்ணாக இருப்பதால் இது எப்படி நடக்கும் என்று மரியாள் கேட்டாள்; கடவுளுடைய சக்தியால் இது நடக்கும் என்றும், கடவுளால் முடியாதது எதுவுமில்லை என்றும் காபிரியேல் விளக்கினார். மரியாள் தாழ்மையோடு தன்னை யெகோவாவின் அடிமைப் பெண் என்று சொல்லி அந்த நியமிப்பை ஏற்றுக்கொண்டாள்."
+   },
+   "lesson": {
+    "en": "Accept Jehovah's direction humbly, trusting that he can make it work out.",
+    "ta": "யெகோவாவின் வழிநடத்துதலைத் தாழ்மையோடு ஏற்றுக்கொள்ளுங்கள்; அவர் எல்லாவற்றையும் நல்லபடியாக நடத்துவார் என்று நம்புங்கள்."
+   },
+   "ref": {
+    "en": "Luke 1:26-38",
+    "ta": "லூக்கா 1:26-38"
+   },
+   "added": "2026-12-22",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/wp20080701/Look-Jehovahs-Slave-Girl/"
+   },
+   "srcTitle": {
+    "en": "Imitate Their Faith: Mary",
+    "ta": "அவர்களுடைய விசுவாசம்: மரியாள்"
    }
   }
  ]

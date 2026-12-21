@@ -1049,6 +1049,156 @@
       "ref": "Genesis 8:4",
       "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ararat/",
       "added": "2026-12-21"
+    },
+    {
+      "id": "q_anna_prophetess",
+      "mode": "who",
+      "q": {
+        "en": "Which prophetess, a widow of 84 who was always at the temple, spoke about the child Jesus there?",
+        "ta": "எப்போதும் ஆலயத்தில் இருந்த 84 வயது விதவையான எந்தத் தீர்க்கதரிசி, அங்கே குழந்தை இயேசுவைப் பற்றிப் பேசினாள்?"
+      },
+      "options": [
+        {
+          "en": "Elizabeth",
+          "ta": "எலிசபெத்து"
+        },
+        {
+          "en": "Anna",
+          "ta": "அன்னாள்"
+        },
+        {
+          "en": "Huldah",
+          "ta": "உல்தாள்"
+        },
+        {
+          "en": "Deborah",
+          "ta": "தெபொராள்"
+        }
+      ],
+      "answer": 1,
+      "ref": "Luke 2:36-38",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Anna/",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "q_book_balaam_donkey",
+      "mode": "book",
+      "q": {
+        "en": "In which Bible book does Balaam's donkey speak to him?",
+        "ta": "பிலேயாமின் கழுதை அவனிடம் பேசிய பதிவு பைபிளின் எந்தப் புத்தகத்தில் இருக்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Deuteronomy",
+          "ta": "உபாகமம்"
+        },
+        {
+          "en": "Joshua",
+          "ta": "யோசுவா"
+        },
+        {
+          "en": "Judges",
+          "ta": "நியாயாதிபதிகள்"
+        },
+        {
+          "en": "Numbers",
+          "ta": "எண்ணாகமம்"
+        }
+      ],
+      "answer": 3,
+      "ref": "Numbers 22:28-30",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Balaam/",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "q_jericho_seventh_day",
+      "mode": "basics",
+      "q": {
+        "en": "On the seventh day, how many times did the Israelites march around Jericho?",
+        "ta": "ஏழாவது நாளில், இஸ்ரவேலர் எரிகோவை எத்தனை முறை சுற்றி வந்தார்கள்?"
+      },
+      "options": [
+        {
+          "en": "Once",
+          "ta": "ஒரு முறை"
+        },
+        {
+          "en": "Three times",
+          "ta": "மூன்று முறை"
+        },
+        {
+          "en": "Seven times",
+          "ta": "ஏழு முறை"
+        },
+        {
+          "en": "Twelve times",
+          "ta": "பன்னிரண்டு முறை"
+        }
+      ],
+      "answer": 2,
+      "ref": "Joshua 6:3, 4, 15",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jericho/",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "q_jehosheba",
+      "mode": "who",
+      "q": {
+        "en": "Who hid the baby Jehoash from Queen Athaliah and kept him safe at the temple?",
+        "ta": "அத்தாலியா ராணியிடமிருந்து குழந்தை யோவாசை ஒளித்து, ஆலயத்தில் பாதுகாப்பாக வைத்தது யார்?"
+      },
+      "options": [
+        {
+          "en": "Jehosheba",
+          "ta": "யோசேபாள்"
+        },
+        {
+          "en": "Jezebel",
+          "ta": "யேசபேல்"
+        },
+        {
+          "en": "Michal",
+          "ta": "மீகாள்"
+        },
+        {
+          "en": "Rizpah",
+          "ta": "ரிஸ்பாள்"
+        }
+      ],
+      "answer": 0,
+      "ref": "2 Kings 11:1-3; 2 Chronicles 22:11",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jehosheba/",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "q_paul_tarsus",
+      "mode": "basics",
+      "q": {
+        "en": "Which city was the apostle Paul's hometown?",
+        "ta": "அப்போஸ்தலன் பவுலின் சொந்த ஊர் எது?"
+      },
+      "options": [
+        {
+          "en": "Antioch",
+          "ta": "அந்தியோகியா"
+        },
+        {
+          "en": "Ephesus",
+          "ta": "எபேசு"
+        },
+        {
+          "en": "Damascus",
+          "ta": "தமஸ்கு"
+        },
+        {
+          "en": "Tarsus",
+          "ta": "தர்சு"
+        }
+      ],
+      "answer": 3,
+      "ref": "Acts 21:39; 22:3",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Tarsus/",
+      "added": "2026-12-22"
     }
   ],
   "removed": []
