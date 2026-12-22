@@ -1199,6 +1199,156 @@
       "ref": "Acts 21:39; 22:3",
       "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Tarsus/",
       "added": "2026-12-22"
+    },
+    {
+      "id": "q_gehazi",
+      "mode": "who",
+      "q": {
+        "en": "Which attendant of Elisha lied to get silver and clothes from Naaman and was struck with leprosy?",
+        "ta": "நாகமானிடமிருந்து வெள்ளியையும் உடைகளையும் பெறுவதற்காகப் பொய் சொல்லி, தொழுநோயால் தாக்கப்பட்ட எலிசாவின் உதவியாளர் யார்?"
+      },
+      "options": [
+        {
+          "en": "Baruch",
+          "ta": "பாருக்கு"
+        },
+        {
+          "en": "Gehazi",
+          "ta": "கேயாசி"
+        },
+        {
+          "en": "Ziba",
+          "ta": "சீபா"
+        },
+        {
+          "en": "Joab",
+          "ta": "யோவாப்"
+        }
+      ],
+      "answer": 1,
+      "ref": "2 Kings 5:20-27",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Gehazi/",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "q_zechariah_mute",
+      "mode": "who",
+      "q": {
+        "en": "Which priest could not speak until his son John was born because he did not believe the angel Gabriel?",
+        "ta": "காபிரியேல் தூதர் சொன்னதை நம்பாததால், தன் மகன் யோவான் பிறக்கும் வரை பேச முடியாமல் இருந்த குரு யார்?"
+      },
+      "options": [
+        {
+          "en": "Simeon",
+          "ta": "சிமியோன்"
+        },
+        {
+          "en": "Caiaphas",
+          "ta": "காய்பா"
+        },
+        {
+          "en": "Annas",
+          "ta": "அன்னா"
+        },
+        {
+          "en": "Zechariah",
+          "ta": "சகரியா"
+        }
+      ],
+      "answer": 3,
+      "ref": "Luke 1:5, 18-20, 59-64",
+      "src": "https://wol.jw.org/en/wol/d/r1/lp-e/1951008",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "q_book_gideon_fleece",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book tells how Gideon asked for a sign with a fleece left out on the threshing floor overnight?",
+        "ta": "களத்தில் இரவு முழுவதும் வைக்கப்பட்ட கம்பளித் தோலை வைத்து கிதியோன் அடையாளம் கேட்டதைப் பற்றி எந்த பைபிள் புத்தகம் சொல்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Judges",
+          "ta": "நியாயாதிபதிகள்"
+        },
+        {
+          "en": "Joshua",
+          "ta": "யோசுவா"
+        },
+        {
+          "en": "1 Samuel",
+          "ta": "1 சாமுவேல்"
+        },
+        {
+          "en": "Ruth",
+          "ta": "ரூத்"
+        }
+      ],
+      "answer": 0,
+      "ref": "Judges 6:36-40",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Gideon/",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "q_twelve_baskets",
+      "mode": "basics",
+      "q": {
+        "en": "After Jesus fed about 5,000 men with five loaves and two fish, how many baskets of leftovers were gathered?",
+        "ta": "ஐந்து ரொட்டிகளையும் இரண்டு மீன்களையும் வைத்து சுமார் 5,000 ஆண்களுக்கு இயேசு சாப்பாடு கொடுத்த பிறகு, மீதியானவை எத்தனை கூடைகளில் சேர்க்கப்பட்டன?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "ta": "7"
+        },
+        {
+          "en": "5",
+          "ta": "5"
+        },
+        {
+          "en": "12",
+          "ta": "12"
+        },
+        {
+          "en": "3",
+          "ta": "3"
+        }
+      ],
+      "answer": 2,
+      "ref": "John 6:9-13",
+      "src": "https://www.jw.org/en/library/books/jesus/ministry-in-galilee/feeding-thousands-loaves-fish/",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "q_ur_chaldeans",
+      "mode": "basics",
+      "q": {
+        "en": "From which city did Abraham's family set out on their way to Haran?",
+        "ta": "ஆபிரகாமின் குடும்பம் ஆரானுக்குப் புறப்பட்டுப் போனது எந்த நகரத்திலிருந்து?"
+      },
+      "options": [
+        {
+          "en": "Babylon",
+          "ta": "பாபிலோன்"
+        },
+        {
+          "en": "Nineveh",
+          "ta": "நினிவே"
+        },
+        {
+          "en": "Damascus",
+          "ta": "தமஸ்கு"
+        },
+        {
+          "en": "Ur of the Chaldeans",
+          "ta": "கல்தேயரின் ஊர்"
+        }
+      ],
+      "answer": 3,
+      "ref": "Genesis 11:31; Acts 7:2-4",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ur/",
+      "added": "2026-12-23"
     }
   ],
   "removed": []
