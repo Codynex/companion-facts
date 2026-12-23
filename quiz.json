@@ -1349,6 +1349,156 @@
       "ref": "Genesis 11:31; Acts 7:2-4",
       "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ur/",
       "added": "2026-12-23"
+    },
+    {
+      "id": "q_darius_lions",
+      "mode": "who",
+      "q": {
+        "en": "Which king was ruling when Daniel was thrown into the lions' pit?",
+        "ta": "தானியேல் சிங்கக் குழியில் போடப்பட்டபோது எந்த ராஜா ஆட்சி செய்தார்?"
+      },
+      "options": [
+        {
+          "en": "Nebuchadnezzar",
+          "ta": "நேபுகாத்நேச்சார்"
+        },
+        {
+          "en": "Darius the Mede",
+          "ta": "மேதியனாகிய தரியு"
+        },
+        {
+          "en": "Belshazzar",
+          "ta": "பெல்ஷாத்சார்"
+        },
+        {
+          "en": "Cyrus",
+          "ta": "கோரேசு"
+        }
+      ],
+      "answer": 1,
+      "ref": "Daniel 6:9-23",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Darius/",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "q_antioch_christians",
+      "mode": "basics",
+      "q": {
+        "en": "In which city were the disciples first called Christians?",
+        "ta": "சீஷர்கள் முதன்முதலில் கிறிஸ்தவர்கள் என்று அழைக்கப்பட்டது எந்த நகரத்தில்?"
+      },
+      "options": [
+        {
+          "en": "Jerusalem",
+          "ta": "எருசலேம்"
+        },
+        {
+          "en": "Rome",
+          "ta": "ரோம்"
+        },
+        {
+          "en": "Ephesus",
+          "ta": "எபேசு"
+        },
+        {
+          "en": "Antioch",
+          "ta": "அந்தியோகியா"
+        }
+      ],
+      "answer": 3,
+      "ref": "Acts 11:26",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Antioch/",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "q_joshua_successor",
+      "mode": "who",
+      "q": {
+        "en": "Who was appointed to lead Israel after Moses?",
+        "ta": "மோசேக்குப் பிறகு இஸ்ரவேலை வழிநடத்த யார் நியமிக்கப்பட்டார்?"
+      },
+      "options": [
+        {
+          "en": "Joshua",
+          "ta": "யோசுவா"
+        },
+        {
+          "en": "Aaron",
+          "ta": "ஆரோன்"
+        },
+        {
+          "en": "Caleb",
+          "ta": "காலேப்"
+        },
+        {
+          "en": "Eleazar",
+          "ta": "எலெயாசார்"
+        }
+      ],
+      "answer": 0,
+      "ref": "Numbers 27:18-23; Deuteronomy 34:9",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Joshua/",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "q_jacob_sons",
+      "mode": "basics",
+      "q": {
+        "en": "How many sons did Jacob have, from whom the tribes of Israel came?",
+        "ta": "இஸ்ரவேல் கோத்திரங்கள் தோன்றிய யாக்கோபின் மகன்கள் எத்தனை பேர்?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "ta": "10"
+        },
+        {
+          "en": "7",
+          "ta": "7"
+        },
+        {
+          "en": "12",
+          "ta": "12"
+        },
+        {
+          "en": "13",
+          "ta": "13"
+        }
+      ],
+      "answer": 2,
+      "ref": "Genesis 35:22-26",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jacob/",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "q_book_love_patient",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book says that love is patient and kind?",
+        "ta": "அன்பு பொறுமையும் கருணையும் உள்ளது என்று எந்த பைபிள் புத்தகம் சொல்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Romans",
+          "ta": "ரோமர்"
+        },
+        {
+          "en": "1 Corinthians",
+          "ta": "1 கொரிந்தியர்"
+        },
+        {
+          "en": "Galatians",
+          "ta": "கலாத்தியர்"
+        },
+        {
+          "en": "Ephesians",
+          "ta": "எபேசியர்"
+        }
+      ],
+      "answer": 1,
+      "ref": "1 Corinthians 13:4",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/1-corinthians/13/",
+      "added": "2026-12-24"
     }
   ],
   "removed": []

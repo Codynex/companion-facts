@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "removed": [],
  "facts": [
   {
@@ -6077,6 +6077,440 @@
    "srcTitle": {
     "en": "Imitate Their Faith: Peter",
     "ta": "அவர்களுடைய விசுவாசம்: பேதுரு"
+   }
+  },
+  {
+   "id": "rebekah",
+   "cat": "character",
+   "scene": "desert",
+   "book": 1,
+   "chapter": 24,
+   "title": {
+    "en": "Rebekah at the well",
+    "ta": "கிணற்றருகே ரெபெக்காள்"
+   },
+   "text": {
+    "en": "Abraham's servant prayed that the right young woman would give him a drink and also offer to water his ten camels. Rebekah did both, without being asked twice. When her family agreed to the marriage, she was willing to leave home the very next morning to become Isaac's wife.",
+    "ta": "சரியான பெண் தனக்குத் தண்ணீர் கொடுத்து, தன்னுடைய பத்து ஒட்டகங்களுக்கும் தண்ணீர் காட்ட முன்வர வேண்டும் என்று ஆபிரகாமின் வேலைக்காரர் ஜெபம் செய்தார். ரெபெக்காள் அந்த இரண்டையுமே செய்தாள். அவளுடைய குடும்பம் கல்யாணத்துக்குச் சம்மதித்தபோது, ஈசாக்கின் மனைவியாவதற்கு அடுத்த நாள் காலையிலேயே வீட்டை விட்டுப் போக அவள் தயாராக இருந்தாள்."
+   },
+   "lesson": {
+    "en": "Generous, hard work done willingly is never wasted in Jehovah's eyes.",
+    "ta": "மனப்பூர்வமாக, தாராளமாகச் செய்யும் கடின உழைப்பு யெகோவாவின் பார்வையில் ஒருபோதும் வீண்போவதில்லை."
+   },
+   "ref": {
+    "en": "Genesis 24:10-21, 50-58",
+    "ta": "ஆதியாகமம் 24:10-21, 50-58"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Rebekah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Rebekah",
+    "ta": "Insight: ரெபெக்காள்"
+   }
+  },
+  {
+   "id": "not_left_in_grave",
+   "cat": "prophecy",
+   "scene": "dawn",
+   "book": 19,
+   "chapter": 16,
+   "title": {
+    "en": "Not left in the Grave",
+    "ta": "கல்லறையில் விடப்படவில்லை"
+   },
+   "text": {
+    "en": "In Psalm 16:10 David wrote that God's loyal one would not be left in the Grave or see corruption. At Pentecost, Peter pointed out that David had died and his tomb was still there, so the words must be about the Christ. Peter said they came true when Jehovah raised Jesus from the dead.",
+    "ta": "கடவுளுக்கு உண்மையாக இருப்பவர் கல்லறையில் விடப்பட மாட்டார், அழிவைப் பார்க்க மாட்டார் என்று சங்கீதம் 16:10-ல் தாவீது எழுதினார். தாவீது இறந்துபோனார், அவருடைய கல்லறை இன்னும் அங்கேயே இருக்கிறது, அதனால் இந்த வார்த்தைகள் கிறிஸ்துவைப் பற்றியவைதான் என்று பெந்தெகொஸ்தே நாளில் பேதுரு சுட்டிக்காட்டினார். யெகோவா இயேசுவை உயிர்த்தெழுப்பியபோது அவை நிறைவேறின என்று அவர் சொன்னார்."
+   },
+   "lesson": {
+    "en": "Jehovah's promises about Jesus came true, so we can trust his other promises too.",
+    "ta": "இயேசுவைப் பற்றிய யெகோவாவின் வாக்குறுதிகள் நிறைவேறின, அதனால் அவருடைய மற்ற வாக்குறுதிகளையும் நாம் நம்பலாம்."
+   },
+   "ref": {
+    "en": "Psalm 16:10 · Acts 2:25-32",
+    "ta": "சங்கீதம் 16:10 · அப்போஸ்தலர் 2:25-32"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/acts/2"
+   },
+   "srcTitle": {
+    "en": "Study Bible: Acts 2",
+    "ta": "படிப்பு பைபிள்: அப்போஸ்தலர் 2"
+   }
+  },
+  {
+   "id": "malachi",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 39,
+   "chapter": 1,
+   "title": {
+    "en": "Malachi calls the people back",
+    "ta": "ஜனங்களைத் திரும்ப அழைத்த மல்கியா"
+   },
+   "text": {
+    "en": "Malachi prophesied after the temple in Jerusalem was rebuilt. Priests were offering sick and blemished animals, men were divorcing their wives, and people were holding back their tithes. Through Malachi, Jehovah urged them to bring the full tenth and see how he would pour out blessings.",
+    "ta": "எருசலேம் ஆலயம் திரும்பக் கட்டப்பட்ட பிறகு மல்கியா தீர்க்கதரிசனம் சொன்னார். குருமார்கள் நோயுள்ள, குறையுள்ள மிருகங்களைப் பலி செலுத்தினார்கள்; ஆண்கள் தங்கள் மனைவிகளை விவாகரத்து செய்தார்கள்; ஜனங்கள் பத்திலொரு பாகத்தைக் கொடுக்காமல் வைத்துக்கொண்டார்கள். முழு பத்திலொரு பாகத்தையும் கொண்டுவந்து, தான் எப்படி ஆசீர்வாதங்களைப் பொழிகிறார் என்று பார்க்கும்படி மல்கியா மூலம் யெகோவா அவர்களைத் தூண்டினார்."
+   },
+   "lesson": {
+    "en": "Give Jehovah your best, not what is left over.",
+    "ta": "மீதியானதை அல்ல, உங்களிடம் இருக்கும் மிகச் சிறந்ததை யெகோவாவுக்குக் கொடுங்கள்."
+   },
+   "ref": {
+    "en": "Malachi 1:8; 2:14-16; 3:8-10",
+    "ta": "மல்கியா 1:8; 2:14-16; 3:8-10"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Malachi-Book-of/"
+   },
+   "srcTitle": {
+    "en": "Insight: Malachi",
+    "ta": "Insight: மல்கியா"
+   }
+  },
+  {
+   "id": "rise_for_gray_hair",
+   "cat": "law",
+   "scene": "dawn",
+   "book": 3,
+   "chapter": 19,
+   "title": {
+    "en": "Stand up for gray hair",
+    "ta": "நரைமுடிக்கு முன் எழுந்து நில்லுங்கள்"
+   },
+   "text": {
+    "en": "The Law told Israelites to rise to their feet before a gray-haired person and to show honor to the elderly. This was tied to fearing God. Respect for older ones was a serious duty, not just good manners.",
+    "ta": "நரைமுடி உள்ளவருக்கு முன்பாக எழுந்து நிற்க வேண்டும், வயதானவர்களுக்கு மதிப்புக் காட்ட வேண்டும் என்று திருச்சட்டம் இஸ்ரவேலர்களிடம் சொன்னது. இது கடவுள்மேல் இருக்கும் பயத்தோடு இணைக்கப்பட்டிருந்தது. வயதானவர்களுக்கு மதிப்புக் காட்டுவது வெறும் நல்ல பழக்கம் அல்ல, அது ஒரு முக்கியமான கடமை."
+   },
+   "lesson": {
+    "en": "Take time to visit, listen to and encourage the older ones around you.",
+    "ta": "உங்களைச் சுற்றியிருக்கும் வயதானவர்களைச் சந்தித்து, அவர்கள் சொல்வதைக் கேட்டு, அவர்களை உற்சாகப்படுத்த நேரம் ஒதுக்குங்கள்."
+   },
+   "ref": {
+    "en": "Leviticus 19:32",
+    "ta": "லேவியராகமம் 19:32"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20140315/honor-the-aged"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Honor the Aged",
+    "ta": "காவற்கோபுரம்: வயதானவர்களை மதியுங்கள்"
+   }
+  },
+  {
+   "id": "two_better_than_one",
+   "cat": "principle",
+   "scene": "field",
+   "book": 21,
+   "chapter": 4,
+   "title": {
+    "en": "Two are better than one",
+    "ta": "ஒருவரைவிட இருவர் மேல்"
+   },
+   "text": {
+    "en": "Solomon observed that two people working together do better than one alone. If one falls, the other can help him up, but the one who is by himself has no one to lift him.",
+    "ta": "தனியாக இருப்பதைவிட இரண்டு பேர் சேர்ந்து உழைப்பது நல்லது என்று சாலொமோன் கவனித்தார். ஒருவர் விழுந்தால், மற்றவர் அவரைத் தூக்கிவிடலாம்; ஆனால் தனியாக இருப்பவரைத் தூக்கிவிட யாரும் இல்லை."
+   },
+   "lesson": {
+    "en": "Don't cut yourself off; stay close to your brothers and sisters.",
+    "ta": "உங்களைத் தனிமைப்படுத்திக்கொள்ளாதீர்கள்; சகோதர சகோதரிகளோடு நெருக்கமாக இருங்கள்."
+   },
+   "ref": {
+    "en": "Ecclesiastes 4:9, 10",
+    "ta": "பிரசங்கி 4:9, 10"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20030715/Why-We-Cannot-Stand-Alone"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Why We Cannot Stand Alone",
+    "ta": "காவற்கோபுரம்: ஏன் தனியாக நிற்க முடியாது"
+   }
+  },
+  {
+   "id": "new_wine_old_skins",
+   "cat": "parable",
+   "scene": "city",
+   "book": 40,
+   "chapter": 9,
+   "title": {
+    "en": "New wine, new wineskins",
+    "ta": "புதிய திராட்சமது, புதிய தோல்பைகள்"
+   },
+   "text": {
+    "en": "When asked why his disciples didn't fast like others, Jesus said that no one pours new wine into old wineskins. As new wine ferments, it stretches the skin, and an old, stiff skin bursts. The truth Jesus taught was too full of life to be squeezed into old traditions.",
+    "ta": "மற்றவர்களைப் போல் உங்கள் சீஷர்கள் ஏன் விரதம் இருப்பதில்லை என்று கேட்கப்பட்டபோது, பழைய தோல்பைகளில் யாரும் புதிய திராட்சமதுவை ஊற்றுவதில்லை என்று இயேசு சொன்னார். புதிய திராட்சமது புளிக்கும்போது தோல்பையை விரிவடையச் செய்யும்; பழைய, இறுகிப்போன தோல்பை வெடித்துவிடும். இயேசு கற்பித்த சத்தியம் பழைய பாரம்பரியங்களுக்குள் அடைக்க முடியாத அளவுக்கு உயிரோட்டமுள்ளதாக இருந்தது."
+   },
+   "lesson": {
+    "en": "Be ready to let Bible truth reshape old habits and traditions.",
+    "ta": "பைபிள் சத்தியம் உங்கள் பழைய பழக்கங்களையும் பாரம்பரியங்களையும் மாற்ற அனுமதியுங்கள்."
+   },
+   "ref": {
+    "en": "Matthew 9:14-17",
+    "ta": "மத்தேயு 9:14-17"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Wineskins/"
+   },
+   "srcTitle": {
+    "en": "Insight: Wineskins",
+    "ta": "Insight: தோல்பைகள்"
+   }
+  },
+  {
+   "id": "peters_mother_in_law",
+   "cat": "miracle",
+   "scene": "city",
+   "book": 41,
+   "chapter": 1,
+   "title": {
+    "en": "A fever leaves at a touch",
+    "ta": "தொட்டதும் காய்ச்சல் போனது"
+   },
+   "text": {
+    "en": "In Capernaum, Jesus went to the home of Simon and Andrew, where Simon's mother-in-law lay sick with a fever. Jesus took her by the hand and raised her up, and the fever left her. Right away she began taking care of her guests.",
+    "ta": "கப்பர்நகூமில், சீமோன் மற்றும் அந்திரேயாவின் வீட்டுக்கு இயேசு போனார்; அங்கே சீமோனின் மாமியார் காய்ச்சலோடு படுத்திருந்தாள். இயேசு அவளுடைய கையைப் பிடித்துத் தூக்கிவிட்டார், உடனே காய்ச்சல் அவளை விட்டுப் போனது. அவள் உடனடியாக விருந்தாளிகளைக் கவனிக்க ஆரம்பித்தாள்."
+   },
+   "lesson": {
+    "en": "Show your thanks to Jehovah by using your strength to serve others.",
+    "ta": "உங்கள் பலத்தை மற்றவர்களுக்குச் சேவை செய்யப் பயன்படுத்தி யெகோவாவுக்கு நன்றி காட்டுங்கள்."
+   },
+   "ref": {
+    "en": "Mark 1:29-31",
+    "ta": "மாற்கு 1:29-31"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/41/1"
+   },
+   "srcTitle": {
+    "en": "Study Bible: Mark 1",
+    "ta": "படிப்பு பைபிள்: மாற்கு 1"
+   }
+  },
+  {
+   "id": "quick_to_listen",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 59,
+   "chapter": 1,
+   "title": {
+    "en": "Quick to listen",
+    "ta": "கேட்பதற்குத் தீவிரமாக"
+   },
+   "text": {
+    "en": "James advised Christians to be quick to listen, slow to speak and slow to get angry. Listening well helps us learn, accept counsel and avoid hurtful words. Moses' rash words at Meribah show how costly speaking in anger can be.",
+    "ta": "கேட்பதற்குத் தீவிரமாகவும், பேசுவதற்கு நிதானமாகவும், கோபப்படுவதற்குத் தாமதமாகவும் இருக்கும்படி யாக்கோபு கிறிஸ்தவர்களுக்கு ஆலோசனை கொடுத்தார். நன்றாகக் கேட்பது கற்றுக்கொள்ளவும், அறிவுரையை ஏற்றுக்கொள்ளவும், புண்படுத்தும் வார்த்தைகளைத் தவிர்க்கவும் உதவுகிறது. மேரிபாவில் மோசே யோசிக்காமல் பேசியது, கோபத்தில் பேசுவது எவ்வளவு பெரிய இழப்பைக் கொண்டுவரும் என்று காட்டுகிறது."
+   },
+   "lesson": {
+    "en": "Before you answer, listen fully and let your temper cool.",
+    "ta": "பதில் சொல்வதற்கு முன், முழுமையாகக் கேளுங்கள், கோபம் தணியட்டும்."
+   },
+   "ref": {
+    "en": "James 1:19 · Numbers 20:10-12",
+    "ta": "யாக்கோபு 1:19 · எண்ணாகமம் 20:10-12"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1960162"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Swift to Hear",
+    "ta": "காவற்கோபுரம்: கேட்பதற்குத் தீவிரமாக"
+   }
+  },
+  {
+   "id": "rahab",
+   "cat": "character",
+   "scene": "city",
+   "book": 6,
+   "chapter": 2,
+   "title": {
+    "en": "Rahab and the scarlet cord",
+    "ta": "ராகாபும் சிவப்புக் கயிறும்"
+   },
+   "text": {
+    "en": "Rahab of Jericho hid two Israelite spies under flax on her roof and sent their pursuers the wrong way. In return, her family was spared when the city fell, because she hung a scarlet cord from her window. She later became an ancestor of Jesus.",
+    "ta": "எரிகோவைச் சேர்ந்த ராகாப், இரண்டு இஸ்ரவேல் உளவாளிகளைத் தன் மாடியில் சணல் தட்டைகளுக்குக் கீழே ஒளித்துவைத்து, அவர்களைத் தேடி வந்தவர்களைத் தவறான வழியில் அனுப்பினாள். அதற்குப் பதிலாக, அவள் தன் ஜன்னலில் சிவப்புக் கயிற்றைக் கட்டித் தொங்கவிட்டதால், நகரம் விழுந்தபோது அவளுடைய குடும்பம் காப்பாற்றப்பட்டது. பிற்பாடு அவள் இயேசுவின் முன்னோர்களில் ஒருத்தியானாள்."
+   },
+   "lesson": {
+    "en": "Faith is shown by what we do.",
+    "ta": "நம்முடைய விசுவாசம் நம் செயல்களில் தெரிய வேண்டும்."
+   },
+   "ref": {
+    "en": "Joshua 2:1-21; 6:22-25 · Hebrews 11:31 · James 2:25",
+    "ta": "யோசுவா 2:1-21; 6:22-25 · எபிரெயர் 11:31 · யாக்கோபு 2:25"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Rahab/"
+   },
+   "srcTitle": {
+    "en": "Insight: Rahab",
+    "ta": "Insight: ராகாப்"
+   }
+  },
+  {
+   "id": "refuge",
+   "cat": "law",
+   "scene": "city",
+   "book": 4,
+   "chapter": 35,
+   "title": {
+    "en": "Cities of refuge",
+    "ta": "அடைக்கல நகரங்கள்"
+   },
+   "text": {
+    "en": "Israel had six cities of refuge, three on each side of the Jordan. Someone who killed a person by accident, such as when an axhead flew off, could flee there and be protected after his case was judged. He had to stay inside the city until the high priest died.",
+    "ta": "இஸ்ரவேலில் ஆறு அடைக்கல நகரங்கள் இருந்தன, யோர்தானின் இரண்டு பக்கங்களிலும் மூன்று மூன்று. கோடாலித் தலை கழன்று விழுந்ததுபோல், தெரியாமல் ஒருவரைக் கொன்றுவிட்டவர் அங்கே ஓடிப்போகலாம்; அவருடைய வழக்கு விசாரிக்கப்பட்ட பிறகு அவருக்குப் பாதுகாப்பு கிடைத்தது. தலைமைக் குரு இறக்கும்வரை அவர் அந்த நகரத்துக்குள்ளேயே இருக்க வேண்டியிருந்தது."
+   },
+   "lesson": {
+    "en": "Jehovah values life and shows mercy, but he also expects us to take life seriously.",
+    "ta": "யெகோவா உயிரை மதிக்கிறார், இரக்கம் காட்டுகிறார்; உயிரை நாமும் முக்கியமாக நினைக்க வேண்டும் என்று எதிர்பார்க்கிறார்."
+   },
+   "ref": {
+    "en": "Numbers 35:9-28 · Deuteronomy 19:4, 5 · Joshua 20:1-9",
+    "ta": "எண்ணாகமம் 35:9-28 · உபாகமம் 19:4, 5 · யோசுவா 20:1-9"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Cities-of-Refuge/"
+   },
+   "srcTitle": {
+    "en": "Insight: Cities of Refuge",
+    "ta": "Insight: அடைக்கல நகரங்கள்"
+   }
+  },
+  {
+   "id": "sabbath",
+   "cat": "law",
+   "scene": "dawn",
+   "book": 2,
+   "chapter": 20,
+   "title": {
+    "en": "The Sabbath: a sign for Israel",
+    "ta": "ஓய்வுநாள்: இஸ்ரவேலுக்கு ஒரு அடையாளம்"
+   },
+   "text": {
+    "en": "The weekly Sabbath was a day of rest from ordinary work and a sign between Jehovah and Israel. It gave time for rest, worship and teaching children. The Bible later explains it was a shadow of things to come, so Christians are not required to keep it.",
+    "ta": "வாராந்தர ஓய்வுநாள், அன்றாட வேலையிலிருந்து ஓய்வெடுக்கும் நாளாகவும், யெகோவாவுக்கும் இஸ்ரவேலுக்கும் இடையே ஒரு அடையாளமாகவும் இருந்தது. ஓய்வெடுக்கவும், வழிபடவும், பிள்ளைகளுக்குக் கற்றுக்கொடுக்கவும் அது நேரம் கொடுத்தது. அது வரப்போகிற காரியங்களின் நிழல் என்று பைபிள் பிற்பாடு விளக்குகிறது; அதனால் கிறிஸ்தவர்கள் அதைக் கடைப்பிடிக்க வேண்டியதில்லை."
+   },
+   "lesson": {
+    "en": "Set aside regular time for rest and for spiritual things.",
+    "ta": "ஓய்வுக்கும் ஆன்மீகக் காரியங்களுக்கும் தவறாமல் நேரம் ஒதுக்குங்கள்."
+   },
+   "ref": {
+    "en": "Exodus 20:8-10; 31:16, 17 · Colossians 2:16, 17",
+    "ta": "யாத்திராகமம் 20:8-10; 31:16, 17 · கொலோசெயர் 2:16, 17"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Sabbath-Day/"
+   },
+   "srcTitle": {
+    "en": "Insight: Sabbath Day",
+    "ta": "Insight: ஓய்வுநாள்"
+   }
+  },
+  {
+   "id": "samuel",
+   "cat": "character",
+   "scene": "city",
+   "book": 9,
+   "chapter": 3,
+   "title": {
+    "en": "Samuel grows up with Jehovah",
+    "ta": "யெகோவாவோடு வளர்ந்த சாமுவேல்"
+   },
+   "text": {
+    "en": "As a boy, Samuel served at the tabernacle in Shiloh while Eli's sons were acting wickedly there. Yet Samuel kept growing up with Jehovah. When Jehovah called him at night, he answered that his servant was listening, and none of his words from Jehovah failed.",
+    "ta": "சிறுவனாக இருந்தபோது, சீலோவில் இருந்த வழிபாட்டுக் கூடாரத்தில் சாமுவேல் சேவை செய்தார்; அதே இடத்தில் ஏலியின் மகன்கள் கெட்ட காரியங்களைச் செய்துகொண்டிருந்தார்கள். ஆனாலும், சாமுவேல் யெகோவாவோடு வளர்ந்துகொண்டே இருந்தார். ராத்திரியில் யெகோவா அவரைக் கூப்பிட்டபோது, உங்கள் ஊழியன் கேட்டுக்கொண்டிருக்கிறேன் என்று பதில் சொன்னார்; யெகோவாவிடமிருந்து அவர் சொன்ன எந்த வார்த்தையும் பொய்யாகவில்லை."
+   },
+   "lesson": {
+    "en": "You can stay close to Jehovah even when others around you do wrong.",
+    "ta": "உங்களைச் சுற்றியிருப்பவர்கள் தவறு செய்தாலும், நீங்கள் யெகோவாவுக்கு நெருக்கமாக இருக்க முடியும்."
+   },
+   "ref": {
+    "en": "1 Samuel 2:12, 18, 21, 26; 3:1-19",
+    "ta": "1 சாமுவேல் 2:12, 18, 21, 26; 3:1-19"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/wp20101001/He-Continued-Growing-Up-With-Jehovah/"
+   },
+   "srcTitle": {
+    "en": "Imitate Their Faith: Samuel",
+    "ta": "அவர்களுடைய விசுவாசம்: சாமுவேல்"
+   }
+  },
+  {
+   "id": "seventy_years",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 24,
+   "chapter": 25,
+   "title": {
+    "en": "Seventy years of exile",
+    "ta": "70 வருட சிறையிருப்பு"
+   },
+   "text": {
+    "en": "Jeremiah foretold that the nations would serve Babylon for 70 years, and that Jehovah would then bring his people back. Daniel understood from Jeremiah's words that the desolation of Jerusalem would last 70 years. Following Bible chronology, Jerusalem fell in 607 B.C.E. and the Jews returned in 537 B.C.E., in Cyrus' first year.",
+    "ta": "தேசங்கள் 70 வருடங்களுக்கு பாபிலோனுக்குச் சேவை செய்யும் என்றும், அதன் பிறகு யெகோவா தன் மக்களைத் திரும்பக் கொண்டுவருவார் என்றும் எரேமியா முன்னறிவித்தார். எருசலேம் 70 வருடங்களுக்குப் பாழாகக் கிடக்கும் என்று எரேமியாவின் வார்த்தைகளிலிருந்து தானியேல் புரிந்துகொண்டார். பைபிள் காலக்கணக்குப்படி, கி.மு. 607-ல் எருசலேம் அழிந்தது, கோரேசுவின் முதலாம் வருடமான கி.மு. 537-ல் யூதர்கள் திரும்பி வந்தார்கள்."
+   },
+   "lesson": {
+    "en": "Jehovah's word comes true right on time.",
+    "ta": "யெகோவாவின் வார்த்தை சரியான நேரத்தில் நிறைவேறுகிறது."
+   },
+   "ref": {
+    "en": "Jeremiah 25:11; 29:10 · Daniel 9:2 · 2 Chronicles 36:21, 22",
+    "ta": "எரேமியா 25:11; 29:10 · தானியேல் 9:2 · 2 நாளாகமம் 36:21, 22"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/wp20111101/When-Was-Ancient-Jerusalem-Destroyed-Part-Two/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: When Was Jerusalem Destroyed?",
+    "ta": "காவற்கோபுரம்: எருசலேம் எப்போது அழிக்கப்பட்டது?"
+   }
+  },
+  {
+   "id": "sowing",
+   "cat": "principle",
+   "scene": "sower",
+   "book": 48,
+   "chapter": 6,
+   "title": {
+    "en": "You reap what you sow",
+    "ta": "விதைப்பதையே அறுப்பீர்கள்"
+   },
+   "text": {
+    "en": "Paul reminded the Galatians that God cannot be fooled: whatever a person sows, he will also reap. Sowing to please selfish desires leads to ruin, while sowing with a view to God's spirit leads to everlasting life.",
+    "ta": "கடவுளை ஏமாற்ற முடியாது என்றும், ஒருவர் எதை விதைக்கிறாரோ அதையே அறுப்பார் என்றும் கலாத்தியருக்கு பவுல் நினைப்பூட்டினார். சுயநல ஆசைகளைத் திருப்திப்படுத்த விதைப்பது அழிவுக்கு வழிநடத்தும்; கடவுளுடைய சக்திக்கு ஏற்றபடி விதைப்பது முடிவில்லாத வாழ்வுக்கு வழிநடத்தும்."
+   },
+   "lesson": {
+    "en": "Today's choices shape tomorrow's harvest, so sow what pleases Jehovah.",
+    "ta": "இன்றைய தீர்மானங்கள் நாளைய அறுவடையைத் தீர்மானிக்கின்றன; அதனால் யெகோவாவுக்குப் பிரியமானதை விதையுங்கள்."
+   },
+   "ref": {
+    "en": "Galatians 6:7, 8",
+    "ta": "கலாத்தியர் 6:7, 8"
+   },
+   "added": "2026-12-24",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1968643"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Whatever a Man Is Sowing",
+    "ta": "காவற்கோபுரம்: ஒருவன் எதை விதைக்கிறானோ"
    }
   }
  ]
