@@ -1499,6 +1499,156 @@
       "ref": "1 Corinthians 13:4",
       "src": "https://www.jw.org/en/library/bible/study-bible/books/1-corinthians/13/",
       "added": "2026-12-24"
+    },
+    {
+      "id": "q_malchus",
+      "mode": "who",
+      "q": {
+        "en": "Whose ear did Peter cut off with a sword when Jesus was arrested?",
+        "ta": "இயேசு கைது செய்யப்பட்டபோது பேதுரு வாளால் யாருடைய காதை வெட்டினார்?"
+      },
+      "options": [
+        {
+          "en": "Malchus",
+          "ta": "மல்குஸ்"
+        },
+        {
+          "en": "Caiaphas",
+          "ta": "காய்பா"
+        },
+        {
+          "en": "Annas",
+          "ta": "அன்னா"
+        },
+        {
+          "en": "Barabbas",
+          "ta": "பரபாஸ்"
+        }
+      ],
+      "answer": 0,
+      "ref": "John 18:10",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Malchus/",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "q_zipporah",
+      "mode": "who",
+      "q": {
+        "en": "Who was the daughter of Jethro and became the wife of Moses?",
+        "ta": "எத்திரோவின் மகளும் மோசேயின் மனைவியுமானவள் யார்?"
+      },
+      "options": [
+        {
+          "en": "Miriam",
+          "ta": "மிரியாம்"
+        },
+        {
+          "en": "Jochebed",
+          "ta": "யோகெபேத்"
+        },
+        {
+          "en": "Zipporah",
+          "ta": "சிப்போராள்"
+        },
+        {
+          "en": "Rachel",
+          "ta": "ராகேல்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Exodus 2:16-21",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Zipporah/",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "q_book_elijah_windstorm",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book tells how Elijah was taken up in a windstorm while Elisha watched?",
+        "ta": "எலிசா பார்த்துக்கொண்டிருந்தபோது எலியா சூறாவளியில் எடுத்துக்கொள்ளப்பட்டதைப் பற்றி எந்த பைபிள் புத்தகம் சொல்கிறது?"
+      },
+      "options": [
+        {
+          "en": "1 Kings",
+          "ta": "1 ராஜாக்கள்"
+        },
+        {
+          "en": "2 Samuel",
+          "ta": "2 சாமுவேல்"
+        },
+        {
+          "en": "1 Chronicles",
+          "ta": "1 நாளாகமம்"
+        },
+        {
+          "en": "2 Kings",
+          "ta": "2 ராஜாக்கள்"
+        }
+      ],
+      "answer": 3,
+      "ref": "2 Kings 2:11, 12",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/2-kings/2/",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "q_jonah_three_days",
+      "mode": "basics",
+      "q": {
+        "en": "How long was Jonah inside the huge fish?",
+        "ta": "யோனா அந்தப் பெரிய மீனின் வயிற்றில் எவ்வளவு காலம் இருந்தார்?"
+      },
+      "options": [
+        {
+          "en": "One day and one night",
+          "ta": "ஒரு பகலும் ஒரு இரவும்"
+        },
+        {
+          "en": "Three days and three nights",
+          "ta": "மூன்று பகலும் மூன்று இரவும்"
+        },
+        {
+          "en": "Seven days",
+          "ta": "ஏழு நாட்கள்"
+        },
+        {
+          "en": "Forty days",
+          "ta": "நாற்பது நாட்கள்"
+        }
+      ],
+      "answer": 1,
+      "ref": "Jonah 1:17",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/jonah/1/",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "q_luke_physician",
+      "mode": "basics",
+      "q": {
+        "en": "What was the profession of Luke, Paul's fellow worker and the writer of Acts?",
+        "ta": "பவுலின் சக ஊழியரும் அப்போஸ்தலர் புத்தகத்தை எழுதியவருமான லூக்கா என்ன தொழில் செய்தார்?"
+      },
+      "options": [
+        {
+          "en": "Tentmaker",
+          "ta": "கூடாரம் தைப்பவர்"
+        },
+        {
+          "en": "Tax collector",
+          "ta": "வரி வசூலிப்பவர்"
+        },
+        {
+          "en": "Doctor",
+          "ta": "மருத்துவர்"
+        },
+        {
+          "en": "Fisherman",
+          "ta": "மீனவர்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Colossians 4:14",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Luke/",
+      "added": "2026-12-25"
     }
   ],
   "removed": []

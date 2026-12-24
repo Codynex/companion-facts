@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "removed": [],
  "facts": [
   {
@@ -6511,6 +6511,378 @@
    "srcTitle": {
     "en": "Watchtower: Whatever a Man Is Sowing",
     "ta": "காவற்கோபுரம்: ஒருவன் எதை விதைக்கிறானோ"
+   }
+  },
+  {
+   "id": "nicodemus",
+   "cat": "character",
+   "scene": "city",
+   "book": 43,
+   "chapter": 3,
+   "title": {
+    "en": "Nicodemus comes by night",
+    "ta": "இரவில் வந்த நிக்கொதேமு"
+   },
+   "text": {
+    "en": "Nicodemus, a Pharisee and a ruler of the Jews, visited Jesus after dark and heard him explain God's love and the need for faith. Later he spoke up for Jesus before the other Pharisees, who mocked him. After Jesus died, he brought a large amount of myrrh and aloes and helped Joseph of Arimathea prepare the body for burial.",
+    "ta": "பரிசேயரும் யூதர்களின் தலைவருமான நிக்கொதேமு இருட்டிய பிறகு இயேசுவைப் பார்க்க வந்தார்; கடவுளுடைய அன்பைப் பற்றியும் விசுவாசம் வைப்பது அவசியம் என்பதைப் பற்றியும் இயேசு அவருக்கு விளக்கினார். பிற்பாடு, மற்ற பரிசேயர்களுக்கு முன்பு அவர் இயேசுவுக்கு ஆதரவாகப் பேசினார்; அவர்கள் அவரைக் கேலி செய்தார்கள். இயேசு இறந்த பின், நிறைய வெள்ளைப்போளத்தையும் அகிலையும் கொண்டுவந்து, உடலை அடக்கம் செய்ய அரிமத்தியா ஊரைச் சேர்ந்த யோசேப்புக்கு உதவினார்."
+   },
+   "lesson": {
+    "en": "Fear may slow us down, but we can still choose to stand up for the truth.",
+    "ta": "பயம் நம்மைத் தயங்க வைக்கலாம், ஆனாலும் சத்தியத்துக்கு ஆதரவாக நிற்க நாம் தீர்மானிக்கலாம்."
+   },
+   "ref": {
+    "en": "John 3:1, 2; 7:45-52; 19:38-40",
+    "ta": "யோவான் 3:1, 2; 7:45-52; 19:38-40"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nicodemus/"
+   },
+   "srcTitle": {
+    "en": "Insight: Nicodemus",
+    "ta": "Insight: நிக்கொதேமு"
+   }
+  },
+  {
+   "id": "anna_prophetess",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 42,
+   "chapter": 2,
+   "title": {
+    "en": "Anna, the prophetess at the temple",
+    "ta": "ஆலயத்தில் இருந்த தீர்க்கதரிசி அன்னாள்"
+   },
+   "text": {
+    "en": "Anna, a prophetess from the tribe of Asher, had been widowed after only seven years of marriage. At 84 she was still at the temple day after day, worshipping Jehovah with fasting and prayer. When she saw the baby Jesus, she thanked God and spoke about the child to everyone waiting for Jerusalem's deliverance.",
+    "ta": "ஆசேர் கோத்திரத்தைச் சேர்ந்த தீர்க்கதரிசி அன்னாள், கல்யாணமாகி ஏழு வருஷத்திலேயே விதவையானாள். 84 வயதிலும் அவள் தினமும் ஆலயத்துக்குப் போய், விரதமிருந்து ஜெபம் செய்து யெகோவாவை வணங்கினாள். குழந்தை இயேசுவைப் பார்த்தபோது, கடவுளுக்கு நன்றி சொல்லி, எருசலேமின் விடுதலைக்காகக் காத்திருந்த எல்லாரிடமும் அந்தக் குழந்தையைப் பற்றிப் பேசினாள்."
+   },
+   "lesson": {
+    "en": "Age and loss need not keep us from serving Jehovah faithfully and telling others about him.",
+    "ta": "வயதோ இழப்போ யெகோவாவை உண்மையோடு சேவிப்பதற்கும் மற்றவர்களிடம் அவரைப் பற்றிச் சொல்வதற்கும் தடையாக இருக்க வேண்டியதில்லை."
+   },
+   "ref": {
+    "en": "Luke 2:36-38",
+    "ta": "லூக்கா 2:36-38"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Anna/"
+   },
+   "srcTitle": {
+    "en": "Insight: Anna",
+    "ta": "Insight: அன்னாள்"
+   }
+  },
+  {
+   "id": "enemy_donkey",
+   "cat": "law",
+   "scene": "field",
+   "book": 2,
+   "chapter": 23,
+   "title": {
+    "en": "Help your enemy's donkey",
+    "ta": "எதிரியின் கழுதைக்கு உதவுங்கள்"
+   },
+   "text": {
+    "en": "If an Israelite found his enemy's bull or donkey wandering off, the Law said to take it back to him. If he saw the donkey of someone who hated him collapsed under its load, he was not to walk past but to help free the animal together with its owner.",
+    "ta": "தன் எதிரியின் காளையோ கழுதையோ வழிதவறிப் போவதைப் பார்த்தால், அதை அவனிடமே திருப்பிக் கொண்டுபோய் விட வேண்டும் என்று திருச்சட்டம் சொன்னது. தன்னை வெறுக்கிறவனுடைய கழுதை சுமை தாங்காமல் விழுந்து கிடந்தால், கண்டும் காணாமல் போய்விடாமல், அதன் சொந்தக்காரரோடு சேர்ந்து அதை விடுவிக்க உதவ வேண்டியிருந்தது."
+   },
+   "lesson": {
+    "en": "Kindness should not depend on whether a person likes us.",
+    "ta": "ஒருவர் நம்மை விரும்புகிறாரா இல்லையா என்பதைப் பொறுத்து நம் கருணை இருக்கக் கூடாது."
+   },
+   "ref": {
+    "en": "Exodus 23:4, 5 · Matthew 5:44",
+    "ta": "யாத்திராகமம் 23:4, 5 · மத்தேயு 5:44"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Enemy/"
+   },
+   "srcTitle": {
+    "en": "Insight: Enemy",
+    "ta": "Insight: எதிரி"
+   }
+  },
+  {
+   "id": "fear_of_man",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 20,
+   "chapter": 29,
+   "title": {
+    "en": "Fear of people is a trap",
+    "ta": "மனிதருக்குப் பயப்படுவது ஒரு கண்ணி"
+   },
+   "text": {
+    "en": "Proverbs warns that being afraid of people catches us like a trap, while the one who trusts in Jehovah is kept safe. In Jesus' day some rulers believed in him but kept quiet because they feared being thrown out of the synagogue.",
+    "ta": "மனிதர்களுக்குப் பயப்படுவது நம்மைக் கண்ணியில் சிக்க வைக்கும், யெகோவாமேல் நம்பிக்கை வைக்கிறவனோ பாதுகாக்கப்படுவான் என்று நீதிமொழிகள் எச்சரிக்கிறது. இயேசுவின் காலத்தில், சில தலைவர்கள் அவர்மேல் விசுவாசம் வைத்தாலும், ஜெபக்கூடத்திலிருந்து நீக்கப்படுவோம் என்ற பயத்தில் வாய் திறக்கவில்லை."
+   },
+   "lesson": {
+    "en": "Trusting Jehovah gives us courage to do what is right even when others disapprove.",
+    "ta": "மற்றவர்கள் ஏற்றுக்கொள்ளாவிட்டாலும் சரியானதைச் செய்ய யெகோவாமேல் வைக்கும் நம்பிக்கை நமக்குத் தைரியம் தருகிறது."
+   },
+   "ref": {
+    "en": "Proverbs 29:25 · John 12:42, 43",
+    "ta": "நீதிமொழிகள் 29:25 · யோவான் 12:42, 43"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/wp20090301/Five-Reasons-to-Fear-God-and-Not-Man/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Fear God, Not Man",
+    "ta": "காவற்கோபுரம்: மனிதருக்கு அல்ல, கடவுளுக்குப் பயப்படுங்கள்"
+   }
+  },
+  {
+   "id": "count_the_cost",
+   "cat": "parable",
+   "scene": "city",
+   "book": 42,
+   "chapter": 14,
+   "title": {
+    "en": "Count the cost of the tower",
+    "ta": "கோபுரத்தின் செலவைக் கணக்கிடுங்கள்"
+   },
+   "text": {
+    "en": "Jesus asked who would start building a tower without first sitting down to work out whether he had enough to finish it. Otherwise, after laying the foundation he might have to stop, and everyone watching would laugh at him. In the same way, those who want to follow Jesus should think ahead about what being his disciple will involve.",
+    "ta": "முடிக்கப் போதுமான பணம் இருக்கிறதா என்று முதலில் உட்கார்ந்து கணக்குப் போடாமல் யார் கோபுரம் கட்ட ஆரம்பிப்பார்கள் என்று இயேசு கேட்டார். இல்லையென்றால், அஸ்திவாரம் போட்ட பிறகு வேலையை நிறுத்த வேண்டிவரும், பார்க்கிறவர்கள் எல்லாரும் அவரைக் கேலி செய்வார்கள். அதேபோல், இயேசுவைப் பின்பற்ற விரும்புகிறவர்கள் அவருடைய சீஷராக இருப்பதில் என்னென்ன உட்பட்டிருக்கிறது என்று முன்கூட்டியே யோசிக்க வேண்டும்."
+   },
+   "lesson": {
+    "en": "Expecting trials ahead of time helps us keep serving Jehovah when they come.",
+    "ta": "சோதனைகள் வரும் என்று முன்பே எதிர்பார்ப்பது, அவை வரும்போது யெகோவாவைத் தொடர்ந்து சேவிக்க உதவும்."
+   },
+   "ref": {
+    "en": "Luke 14:27-30",
+    "ta": "லூக்கா 14:27-30"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20020501/Do-You-Count-the-Cost"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Do You Count the Cost?",
+    "ta": "காவற்கோபுரம்: செலவைக் கணக்கிடுகிறீர்களா?"
+   }
+  },
+  {
+   "id": "bent_woman",
+   "cat": "miracle",
+   "scene": "city",
+   "book": 42,
+   "chapter": 13,
+   "title": {
+    "en": "Standing straight after 18 years",
+    "ta": "18 வருஷத்துக்குப் பின் நிமிர்ந்து நின்றாள்"
+   },
+   "text": {
+    "en": "While teaching in a synagogue on the Sabbath, Jesus saw a woman who had been bent over for 18 years and could not straighten up. He laid his hands on her, and she stood up straight and praised God. When the synagogue ruler complained, Jesus pointed out that people untie their animals on the Sabbath to give them water, so why not free this woman?",
+    "ta": "ஓய்வுநாளில் ஒரு ஜெபக்கூடத்தில் கற்பித்துக்கொண்டிருந்தபோது, 18 வருஷமாகக் கூன் விழுந்து நிமிர முடியாமல் இருந்த ஒரு பெண்ணை இயேசு பார்த்தார். அவள்மேல் கைகளை வைத்தார்; உடனே அவள் நிமிர்ந்து நின்று கடவுளைப் புகழ்ந்தாள். ஜெபக்கூடத் தலைவர் குறை சொன்னபோது, ஓய்வுநாளிலும் மக்கள் தங்கள் மிருகங்களை அவிழ்த்துத் தண்ணீர் காட்டுகிறார்களே, இந்தப் பெண்ணை விடுவிக்கக் கூடாதா என்று இயேசு கேட்டார்."
+   },
+   "lesson": {
+    "en": "Compassion for people matters more than rigid rules made by men.",
+    "ta": "மனிதர்கள் உண்டாக்கிய கண்டிப்பான விதிகளைவிட மக்கள்மேல் காட்டும் கரிசனை முக்கியம்."
+   },
+   "ref": {
+    "en": "Luke 13:10-17",
+    "ta": "லூக்கா 13:10-17"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/bc/r1/lp-e/1101989110/22/0"
+   },
+   "srcTitle": {
+    "en": "Study notes: Luke 13",
+    "ta": "ஆராய்ச்சிக் குறிப்புகள்: லூக்கா 13"
+   }
+  },
+  {
+   "id": "good_news_meek",
+   "cat": "prophecy",
+   "scene": "dawn",
+   "book": 23,
+   "chapter": 61,
+   "title": {
+    "en": "Anointed to bring good news",
+    "ta": "நல்ல செய்தி சொல்ல அபிஷேகம் செய்யப்பட்டவர்"
+   },
+   "text": {
+    "en": "Isaiah foretold someone whom Jehovah would anoint with His spirit to bring good news to the lowly, comfort those who mourn and announce freedom. In the synagogue at Nazareth, Jesus stood up, read this passage from the scroll of Isaiah and said that it was being fulfilled that day.",
+    "ta": "யெகோவா தம்முடைய சக்தியால் ஒருவரை அபிஷேகம் செய்வார் என்றும், அவர் தாழ்மையானவர்களுக்கு நல்ல செய்தி சொல்லி, துக்கப்படுகிறவர்களுக்கு ஆறுதல் தந்து, விடுதலையை அறிவிப்பார் என்றும் ஏசாயா முன்னறிவித்தார். நாசரேத்தில் இருந்த ஜெபக்கூடத்தில் இயேசு எழுந்து நின்று, ஏசாயா சுருளிலிருந்து இந்தப் பகுதியை வாசித்து, அது அன்றைக்கே நிறைவேறுகிறது என்று சொன்னார்."
+   },
+   "lesson": {
+    "en": "Jesus' message still brings real comfort and hope to those who are hurting.",
+    "ta": "இயேசுவின் செய்தி இன்றும் வேதனைப்படுகிறவர்களுக்கு உண்மையான ஆறுதலையும் நம்பிக்கையையும் தருகிறது."
+   },
+   "ref": {
+    "en": "Isaiah 61:1, 2 · Luke 4:16-21",
+    "ta": "ஏசாயா 61:1, 2 · லூக்கா 4:16-21"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/dx/r1/lp-e/1001070146/25185"
+   },
+   "srcTitle": {
+    "en": "Study note: Luke 4:18",
+    "ta": "ஆய்வுக் குறிப்பு: லூக்கா 4:18"
+   }
+  },
+  {
+   "id": "thirty_silver",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 38,
+   "chapter": 11,
+   "title": {
+    "en": "Thirty pieces of silver",
+    "ta": "30 வெள்ளிக் காசுகள்"
+   },
+   "text": {
+    "en": "Through Zechariah, Jehovah showed how little the people valued their shepherd: they paid him just 30 pieces of silver, and he was told to throw it into the temple treasury. Centuries later the chief priests paid Judas the same amount to betray Jesus, and Judas threw the money into the temple. Under the Law, 30 shekels was the price of a slave.",
+    "ta": "தங்கள் மேய்ப்பனை மக்கள் எவ்வளவு மட்டமாக நினைத்தார்கள் என்பதை யெகோவா சகரியா மூலம் காட்டினார்: அவருக்குக் கூலியாக 30 வெள்ளிக் காசுகளை மட்டுமே கொடுத்தார்கள்; அதை ஆலயக் கருவூலத்தில் எறியும்படி அவருக்குச் சொல்லப்பட்டது. பல நூற்றாண்டுகளுக்குப் பின், இயேசுவைக் காட்டிக்கொடுப்பதற்காகத் தலைமைக் குருமார் யூதாசுக்கு அதே தொகையைக் கொடுத்தார்கள்; யூதாஸ் அந்தப் பணத்தை ஆலயத்தில் வீசி எறிந்தான். திருச்சட்டத்தின்படி, ஒரு அடிமையின் விலை 30 சேக்கல்."
+   },
+   "lesson": {
+    "en": "Jesus is precious to Jehovah, however little others may value him.",
+    "ta": "மற்றவர்கள் இயேசுவை எவ்வளவு மட்டமாக நினைத்தாலும், யெகோவாவுக்கு அவர் விலைமதிப்புள்ளவர்."
+   },
+   "ref": {
+    "en": "Zechariah 11:12, 13 · Matthew 26:14, 15; 27:3-5 · Exodus 21:32",
+    "ta": "சகரியா 11:12, 13 · மத்தேயு 26:14, 15; 27:3-5 · யாத்திராகமம் 21:32"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/wp20080901/Did-You-Know/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Did You Know?",
+    "ta": "காவற்கோபுரம்: உங்களுக்குத் தெரியுமா?"
+   }
+  },
+  {
+   "id": "three_hebrews",
+   "cat": "character",
+   "scene": "city",
+   "book": 27,
+   "chapter": 3,
+   "title": {
+    "en": "Three who would not bow",
+    "ta": "தலைவணங்காத மூவர்"
+   },
+   "text": {
+    "en": "King Nebuchadnezzar set up a huge gold image on the plain of Dura and ordered everyone to bow to it. Shadrach, Meshach and Abednego refused, saying their God was able to save them but they would not worship the image either way. They were thrown into a furnace heated seven times hotter, yet they walked out unharmed, not even smelling of smoke.",
+    "ta": "நேபுகாத்நேச்சார் ராஜா தூரா சமவெளியில் ஒரு பெரிய தங்கச் சிலையை நிறுத்தி, எல்லாரும் அதற்குத் தலைவணங்க வேண்டும் என்று கட்டளையிட்டான். சாத்ராக், மேஷாக், ஆபேத்நேகோ மறுத்தார்கள்; தங்கள் கடவுளால் தங்களைக் காப்பாற்ற முடியும், எப்படியானாலும் அந்தச் சிலையை வணங்க மாட்டோம் என்றார்கள். ஏழு மடங்கு அதிகமாகச் சூடாக்கப்பட்ட சூளையில் வீசப்பட்டார்கள், ஆனாலும் புகை வாசனைகூட இல்லாமல் ஒரு காயமும் இல்லாமல் வெளியே வந்தார்கள்."
+   },
+   "lesson": {
+    "en": "Stay loyal to Jehovah, whatever the pressure.",
+    "ta": "எவ்வளவு அழுத்தம் வந்தாலும் யெகோவாவுக்கு உண்மையாக இருங்கள்."
+   },
+   "ref": {
+    "en": "Daniel 3:1-30 · Matthew 4:10",
+    "ta": "தானியேல் 3:1-30 · மத்தேயு 4:10"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/bible-stories-lessons/10/shadrach-meshach-abednego/"
+   },
+   "srcTitle": {
+    "en": "Lessons From the Bible: They Did Not Bow Down",
+    "ta": "பைபிள் பாடங்கள்: அவர்கள் தலைவணங்கவில்லை"
+   }
+  },
+  {
+   "id": "timothy",
+   "cat": "character",
+   "scene": "field",
+   "book": 44,
+   "chapter": 16,
+   "title": {
+    "en": "Timothy, Paul's trusted helper",
+    "ta": "பவுலின் நம்பகமான உதவியாளர் தீமோத்தேயு"
+   },
+   "text": {
+    "en": "Timothy, from Lystra, was taught the holy writings from childhood by his mother Eunice and his grandmother Lois. Paul took him along on his second missionary journey and later sent him to strengthen congregations. Paul said he had no one else who cared about the brothers as genuinely as Timothy did.",
+    "ta": "லீஸ்திரா ஊரைச் சேர்ந்த தீமோத்தேயுவுக்கு அவருடைய அம்மா ஐனிக்கேயாளும் பாட்டி லோவிசாளும் சின்ன வயதிலிருந்தே பரிசுத்த எழுத்துக்களைக் கற்றுக்கொடுத்தார்கள். பவுல் தன்னுடைய இரண்டாவது மிஷனரி பயணத்தில் அவரைக் கூட்டிக்கொண்டு போனார்; பிற்பாடு சபைகளைப் பலப்படுத்த அவரை அனுப்பினார். சகோதரர்கள்மேல் தீமோத்தேயுவைப் போல உண்மையான அக்கறை காட்டுகிறவர் வேறு யாரும் தன்னிடம் இல்லை என்று பவுல் சொன்னார்."
+   },
+   "lesson": {
+    "en": "Real concern for others makes a young person valuable in Jehovah's service.",
+    "ta": "மற்றவர்கள்மேல் உண்மையான அக்கறை காட்டும் இளைஞர்கள் யெகோவாவின் சேவையில் மதிப்புள்ளவர்கள்."
+   },
+   "ref": {
+    "en": "Acts 16:1-3 · Philippians 2:19-22 · 2 Timothy 1:5; 3:15",
+    "ta": "அப்போஸ்தலர் 16:1-3 · பிலிப்பியர் 2:19-22 · 2 தீமோத்தேயு 1:5; 3:15"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Timothy/"
+   },
+   "srcTitle": {
+    "en": "Insight: Timothy",
+    "ta": "Insight: தீமோத்தேயு"
+   }
+  },
+  {
+   "id": "tomorrow",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 40,
+   "chapter": 6,
+   "title": {
+    "en": "Don't worry about tomorrow",
+    "ta": "நாளையைப் பற்றிக் கவலைப்படாதீர்கள்"
+   },
+   "text": {
+    "en": "Jesus told his listeners not to be anxious about the next day, because each day has enough troubles of its own. Worrying cannot add even a little to our life. Instead of being weighed down by anxiety, we should keep seeking God's Kingdom first, trusting that Jehovah knows what we need.",
+    "ta": "ஒவ்வொரு நாளுக்கும் அதற்குரிய பிரச்சினைகளே போதும் என்பதால், அடுத்த நாளைப் பற்றிக் கவலைப்பட வேண்டாம் என்று இயேசு சொன்னார். கவலைப்படுவதால் நம் வாழ்நாளைக் கொஞ்சம்கூட கூட்ட முடியாது. கவலையில் மூழ்கிவிடாமல், நமக்கு என்ன தேவை என்று யெகோவாவுக்குத் தெரியும் என்ற நம்பிக்கையோடு கடவுளுடைய அரசாங்கத்தை முதலாவது தேடிக்கொண்டே இருக்க வேண்டும்."
+   },
+   "lesson": {
+    "en": "Plan wisely, but face one day at a time and leave the rest with Jehovah.",
+    "ta": "ஞானமாகத் திட்டமிடுங்கள், ஆனால் ஒவ்வொரு நாளாகச் சமாளித்து, மீதியை யெகோவாவிடம் விட்டுவிடுங்கள்."
+   },
+   "ref": {
+    "en": "Matthew 6:27, 33, 34",
+    "ta": "மத்தேயு 6:27, 33, 34"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20071015/Live-With-Tomorrow-in-View/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Live With Tomorrow in View",
+    "ta": "காவற்கோபுரம்: நாளையை மனதில் வைத்து வாழுங்கள்"
+   }
+  },
+  {
+   "id": "tyre",
+   "cat": "prophecy",
+   "scene": "sea",
+   "book": 26,
+   "chapter": 26,
+   "title": {
+    "en": "The fall of proud Tyre",
+    "ta": "பெருமைபிடித்த தீருவின் வீழ்ச்சி"
+   },
+   "text": {
+    "en": "Ezekiel foretold that proud Tyre would be attacked and its walls torn down. Nebuchadnezzar besieged the city until it fell at the end of 13 years. Later Alexander the Great reached the island city by building a causeway out of the ruins of the mainland city, just as Ezekiel and Zechariah had said.",
+    "ta": "பெருமைபிடித்த தீரு தாக்கப்படும், அதன் மதில்கள் இடிக்கப்படும் என்று எசேக்கியேல் முன்னறிவித்தார். நேபுகாத்நேச்சார் அந்த நகரத்தை முற்றுகையிட்டான்; 13 வருஷங்களின் முடிவில் அது வீழ்ந்தது. பிற்பாடு, மகா அலெக்சாண்டர் கரையிலிருந்த நகரத்தின் இடிபாடுகளைக் கொண்டு ஒரு பாதையைக் கட்டி, தீவு நகரத்தை அடைந்தான்; எசேக்கியேலும் சகரியாவும் சொன்னபடியே நடந்தது."
+   },
+   "lesson": {
+    "en": "No wealth or wall can protect those who defy Jehovah.",
+    "ta": "யெகோவாவை எதிர்க்கிறவர்களை எந்தச் செல்வமும் மதிலும் காப்பாற்ற முடியாது."
+   },
+   "ref": {
+    "en": "Ezekiel 26:3-12 · Zechariah 9:3, 4",
+    "ta": "எசேக்கியேல் 26:3-12 · சகரியா 9:3, 4"
+   },
+   "added": "2026-12-25",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Tyre/"
+   },
+   "srcTitle": {
+    "en": "Insight: Tyre",
+    "ta": "Insight: தீரு"
    }
   }
  ]
