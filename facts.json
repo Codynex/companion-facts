@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "removed": [],
  "facts": [
   {
@@ -6883,6 +6883,223 @@
    "srcTitle": {
     "en": "Insight: Tyre",
     "ta": "Insight: தீரு"
+   }
+  },
+  {
+   "id": "rechabites",
+   "cat": "character",
+   "scene": "desert",
+   "book": 24,
+   "chapter": 35,
+   "title": {
+    "en": "The Rechabites refuse the wine",
+    "ta": "ரேகாபியர் திராட்சமதுவைக் குடிக்க மறுக்கிறார்கள்"
+   },
+   "text": {
+    "en": "Jehonadab told his descendants to live in tents, plant no fields or vineyards and never drink wine. In Jehoiakim's day, Jehovah had Jeremiah set wine before them in a temple room, but they refused out of respect for their forefather. Jehovah praised their obedience, in contrast with Judah, and promised that Jonadab's family would always have someone serving him.",
+    "ta": "யோனதாப் தன் சந்ததியிடம், அன்னியர்களாகக் கூடாரங்களில் வாழ வேண்டும், வயலையோ திராட்சத் தோட்டத்தையோ நடக்கூடாது, திராட்சமது குடிக்கவே கூடாது என்று சொல்லியிருந்தார். யோயாக்கீம் ராஜாவின் காலத்தில், யெகோவா சொன்னபடி எரேமியா அவர்களை ஆலயத்திலிருந்த ஒரு அறைக்குக் கூட்டிக்கொண்டுபோய் திராட்சமதுவை அவர்கள் முன் வைத்தார்; ஆனால், தங்கள் முன்னோருக்கு மதிப்புக் கொடுத்து அவர்கள் குடிக்கவில்லை. யூதா மக்களின் கீழ்ப்படியாமையோடு ஒப்பிட்டு யெகோவா அவர்களுடைய கீழ்ப்படிதலைப் பாராட்டினார்; யோனதாபின் குடும்பத்தில் தமக்குச் சேவை செய்கிற ஒருவர் எப்போதும் இருப்பார் என்று வாக்குக் கொடுத்தார்."
+   },
+   "lesson": {
+    "en": "Jehovah notices and rewards those who stay loyal to what is right, even when others do not.",
+    "ta": "மற்றவர்கள் செய்யாவிட்டாலும், சரியானதை உண்மையோடு செய்கிறவர்களை யெகோவா கவனிக்கிறார், ஆசீர்வதிக்கிறார்."
+   },
+   "ref": {
+    "en": "Jeremiah 35:1-19",
+    "ta": "எரேமியா 35:1-19"
+   },
+   "added": "2026-12-26",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Rechabites/"
+   },
+   "srcTitle": {
+    "en": "Insight: Rechabites",
+    "ta": "Insight: ரேகாபியர்"
+   }
+  },
+  {
+   "id": "miriam",
+   "cat": "prophet",
+   "scene": "sea",
+   "book": 2,
+   "chapter": 15,
+   "title": {
+    "en": "Miriam the prophetess",
+    "ta": "தீர்க்கதரிசியான மிரியாம்"
+   },
+   "text": {
+    "en": "Miriam, the sister of Moses and Aaron, is called a prophetess. After Jehovah saved Israel at the Red Sea, she led the women with tambourines and dancing, singing praise to him. Later she and Aaron spoke against Moses and claimed equal standing; Miriam was struck with leprosy and had to stay outside the camp for seven days after Moses prayed for her.",
+    "ta": "மோசே, ஆரோனின் சகோதரியான மிரியாம் ஒரு தீர்க்கதரிசி என்று அழைக்கப்படுகிறாள். செங்கடலில் யெகோவா இஸ்ரவேலர்களைக் காப்பாற்றிய பிறகு, அவள் தம்புரு அடித்து நடனமாடிய பெண்களை வழிநடத்தி, யெகோவாவைப் புகழ்ந்து பாடினாள். பிற்பாடு, அவளும் ஆரோனும் மோசேக்கு எதிராகப் பேசி, தாங்களும் அவருக்குச் சமம் என்று சொன்னார்கள்; மிரியாமுக்குத் தொழுநோய் வந்தது; மோசே அவளுக்காக ஜெபம் செய்த பிறகு, ஏழு நாட்கள் அவள் முகாமுக்கு வெளியே இருக்க வேண்டியிருந்தது."
+   },
+   "lesson": {
+    "en": "Use the privileges Jehovah gives you with joy and humility, never to compete with others.",
+    "ta": "யெகோவா தரும் பொறுப்புகளைச் சந்தோஷத்தோடும் மனத்தாழ்மையோடும் செய்யுங்கள், மற்றவர்களோடு போட்டிபோட அல்ல."
+   },
+   "ref": {
+    "en": "Exodus 15:20, 21 · Numbers 12:1-15",
+    "ta": "யாத்திராகமம் 15:20, 21 · எண்ணாகமம் 12:1-15"
+   },
+   "added": "2026-12-26",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Miriam/"
+   },
+   "srcTitle": {
+    "en": "Insight: Miriam",
+    "ta": "Insight: மிரியாம்"
+   }
+  },
+  {
+   "id": "tithe",
+   "cat": "law",
+   "scene": "field",
+   "book": 5,
+   "chapter": 14,
+   "title": {
+    "en": "A tenth that cared for the needy",
+    "ta": "ஏழைகளைக் கவனித்துக்கொண்ட பத்திலொரு பங்கு"
+   },
+   "text": {
+    "en": "Under the Law, Israel gave a tenth of their produce to support the Levites, who in turn gave a tenth to the priests. Every third year a tithe was stored in the towns so that Levites, foreigners, widows and fatherless children could eat their fill. Christians are not commanded to tithe; they give what they have decided in their hearts.",
+    "ta": "திருச்சட்டத்தின்படி, இஸ்ரவேலர்கள் தங்கள் விளைச்சலில் பத்திலொரு பங்கை லேவியர்களுக்குக் கொடுத்தார்கள்; லேவியர்கள் தங்களுக்குக் கிடைத்ததில் பத்திலொரு பங்கைக் குருமார்களுக்குக் கொடுத்தார்கள். மூன்று வருஷத்துக்கு ஒருமுறை, லேவியர்களும் அன்னியர்களும் விதவைகளும் அப்பா இல்லாத பிள்ளைகளும் வயிறார சாப்பிடுவதற்காக அந்தப் பங்கு ஊர்களிலேயே சேர்த்து வைக்கப்பட்டது. கிறிஸ்தவர்கள் பத்திலொரு பங்கு கொடுக்க வேண்டும் என்ற கட்டளை இல்லை; தங்கள் இதயத்தில் தீர்மானித்தபடி கொடுக்கிறார்கள்."
+   },
+   "lesson": {
+    "en": "Jehovah wants his people to share so that no one among them is forgotten.",
+    "ta": "தம் மக்களில் யாரும் கவனிக்கப்படாமல் போகக்கூடாது என்பதற்காகப் பகிர்ந்துகொள்ளும்படி யெகோவா விரும்புகிறார்."
+   },
+   "ref": {
+    "en": "Deuteronomy 14:22-29 · Numbers 18:21-28 · 2 Corinthians 9:7",
+    "ta": "உபாகமம் 14:22-29 · எண்ணாகமம் 18:21-28 · 2 கொரிந்தியர் 9:7"
+   },
+   "added": "2026-12-26",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Tithe/"
+   },
+   "srcTitle": {
+    "en": "Insight: Tithe",
+    "ta": "Insight: பத்திலொரு பங்கு"
+   }
+  },
+  {
+   "id": "tame_tongue",
+   "cat": "principle",
+   "scene": "sea",
+   "book": 59,
+   "chapter": 3,
+   "title": {
+    "en": "A small rudder, a big ship",
+    "ta": "சின்ன சுக்கான், பெரிய கப்பல்"
+   },
+   "text": {
+    "en": "James compares the tongue to a bit that guides a horse, a small rudder that steers a large ship and a spark that sets a whole forest burning. People can tame all kinds of animals, yet no one can fully tame the tongue. Praising Jehovah and then cursing people made in his likeness with the same mouth is as unnatural as one spring giving both fresh and bitter water.",
+    "ta": "நாவை, குதிரையை வழிநடத்தும் கடிவாளத்துக்கும், பெரிய கப்பலைத் திருப்பும் சின்ன சுக்கானுக்கும், முழுக் காட்டையும் எரிக்கும் சின்ன நெருப்புக்கும் யாக்கோபு ஒப்பிடுகிறார். மனிதர்கள் எல்லா வகையான மிருகங்களையும் அடக்குகிறார்கள், ஆனால் நாவை யாராலும் முழுமையாக அடக்க முடியாது. ஒரே வாயால் யெகோவாவைப் புகழ்ந்துவிட்டு, அவருடைய சாயலில் படைக்கப்பட்ட மனிதர்களைச் சபிப்பது, ஒரே ஊற்றிலிருந்து நல்ல தண்ணீரும் கசப்பான தண்ணீரும் வருவது போல இயற்கைக்கு மாறானது."
+   },
+   "lesson": {
+    "en": "Before you speak, remember that a few words can steer a whole situation.",
+    "ta": "பேசுவதற்கு முன், ஒருசில வார்த்தைகள் முழு சூழ்நிலையையும் மாற்றிவிடலாம் என்பதை நினைவில் வையுங்கள்."
+   },
+   "ref": {
+    "en": "James 3:2-12",
+    "ta": "யாக்கோபு 3:2-12"
+   },
+   "added": "2026-12-26",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/james/3"
+   },
+   "srcTitle": {
+    "en": "Study notes: James 3",
+    "ta": "படிப்புக் குறிப்புகள்: யாக்கோபு 3"
+   }
+  },
+  {
+   "id": "lowest_place",
+   "cat": "parable",
+   "scene": "city",
+   "book": 42,
+   "chapter": 14,
+   "title": {
+    "en": "Take the lowest place",
+    "ta": "கடைசி இடத்தில் உட்காருங்கள்"
+   },
+   "text": {
+    "en": "At a meal, Jesus noticed guests choosing the most honored places. He said that at a wedding feast it is better to take the lowest place; otherwise the host may ask you to give your seat to someone more distinguished, and you will move down in shame. But if you sit low, the host may invite you higher, and you will be honored before everyone.",
+    "ta": "ஒரு விருந்தில், விருந்தாளிகள் முக்கியமான இடங்களைத் தேர்ந்தெடுப்பதை இயேசு கவனித்தார். கல்யாண விருந்தில் கடைசி இடத்தில் உட்காருவதுதான் நல்லது என்று அவர் சொன்னார்; இல்லையென்றால், உங்களைவிட முக்கியமான ஒருவருக்கு இடம் கொடுக்கும்படி விருந்து கொடுப்பவர் சொல்லலாம், அப்போது அவமானத்தோடு கீழே போக வேண்டியிருக்கும். ஆனால் கடைசி இடத்தில் உட்கார்ந்தால், அவர் உங்களை மேலே வரச் சொல்லலாம், எல்லார் முன்பும் உங்களுக்கு மதிப்பு கிடைக்கும்."
+   },
+   "lesson": {
+    "en": "Let others raise you up; don't push yourself forward.",
+    "ta": "உங்களை நீங்களே முன்னிறுத்தாதீர்கள்; மற்றவர்கள் உங்களை உயர்த்தட்டும்."
+   },
+   "ref": {
+    "en": "Luke 14:7-11",
+    "ta": "லூக்கா 14:7-11"
+   },
+   "added": "2026-12-26",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/luke/14"
+   },
+   "srcTitle": {
+    "en": "Study note: Luke 14:8",
+    "ta": "படிப்புக் குறிப்பு: லூக்கா 14:8"
+   }
+  },
+  {
+   "id": "bethzatha_pool",
+   "cat": "miracle",
+   "scene": "city",
+   "book": 43,
+   "chapter": 5,
+   "title": {
+    "en": "Healed at the pool of Bethzatha",
+    "ta": "பெத்ஸதா குளத்தருகே குணமானவர்"
+   },
+   "text": {
+    "en": "In Jerusalem, near the Sheep Gate, was a pool called Bethzatha with five colonnades, where many sick, blind and lame people lay. One man there had been ill for 38 years. Jesus told him to pick up his mat and walk, and at once he was well and walked away carrying it.",
+    "ta": "எருசலேமில் ஆட்டு வாசலுக்குப் பக்கத்தில், ஐந்து மண்டபங்கள் இருந்த பெத்ஸதா என்ற குளம் இருந்தது; அங்கே நிறைய நோயாளிகளும் பார்வையற்றவர்களும் கால் ஊனமானவர்களும் படுத்திருந்தார்கள். அங்கிருந்த ஒருவர் 38 வருஷங்களாக நோயாளியாக இருந்தார். இயேசு அவரிடம், உன் படுக்கையை எடுத்துக்கொண்டு நட என்று சொன்னார்; உடனே அவர் குணமாகி, அதைத் தூக்கிக்கொண்டு நடந்துபோனார்."
+   },
+   "lesson": {
+    "en": "No suffering is too long for Jehovah and his Son to end.",
+    "ta": "எவ்வளவு காலம் நீடித்த கஷ்டமானாலும், யெகோவாவாலும் அவருடைய மகனாலும் அதை முடிவுக்குக் கொண்டுவர முடியும்."
+   },
+   "ref": {
+    "en": "John 5:1-9",
+    "ta": "யோவான் 5:1-9"
+   },
+   "added": "2026-12-26",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Bethzatha/"
+   },
+   "srcTitle": {
+    "en": "Insight: Bethzatha",
+    "ta": "Insight: பெத்ஸதா"
+   }
+  },
+  {
+   "id": "struck_shepherd",
+   "cat": "prophecy",
+   "scene": "stars",
+   "book": 40,
+   "chapter": 26,
+   "title": {
+    "en": "Strike the shepherd, the sheep scatter",
+    "ta": "மேய்ப்பனை அடித்ததும் ஆடுகள் சிதறுகின்றன"
+   },
+   "text": {
+    "en": "Zechariah foretold that when the shepherd was struck, the sheep would be scattered. On the night before his death, Jesus told his apostles that this would happen to them that very night. When he was arrested, all the disciples left him and ran away, just as the prophets had written.",
+    "ta": "மேய்ப்பன் அடிக்கப்படும்போது ஆடுகள் சிதறிப்போகும் என்று சகரியா முன்னறிவித்தார். தான் சாவதற்கு முந்தின ராத்திரி, அதே ராத்திரியில் இது அவர்களுக்கு நடக்கும் என்று இயேசு தன் அப்போஸ்தலர்களிடம் சொன்னார். அவர் கைது செய்யப்பட்டபோது, தீர்க்கதரிசிகள் எழுதியபடியே சீஷர்கள் எல்லாரும் அவரை விட்டுவிட்டு ஓடிப்போனார்கள்."
+   },
+   "lesson": {
+    "en": "Even when people fail him, Jehovah's word always comes true.",
+    "ta": "மனிதர்கள் தவறினாலும், யெகோவாவின் வார்த்தை எப்போதும் நிறைவேறும்."
+   },
+   "ref": {
+    "en": "Zechariah 13:7 · Matthew 26:31, 56",
+    "ta": "சகரியா 13:7 · மத்தேயு 26:31, 56"
+   },
+   "added": "2026-12-26",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/nwt/books/matthew/26"
+   },
+   "srcTitle": {
+    "en": "Bible: Matthew 26",
+    "ta": "பைபிள்: மத்தேயு 26"
    }
   }
  ]
