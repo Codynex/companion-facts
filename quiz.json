@@ -1799,6 +1799,156 @@
       "ref": "Acts 9:3",
       "src": "https://www.jw.org/en/library/magazines/w20000115/The-Persecutor-Sees-a-Great-Light/",
       "added": "2026-12-26"
+    },
+    {
+      "id": "q_melchizedek",
+      "mode": "who",
+      "q": {
+        "en": "Which king of Salem, a priest of the Most High God, brought out bread and wine to Abram and blessed him?",
+        "ta": "சாலேமின் ராஜாவும் உன்னதமான கடவுளின் குருவுமாக இருந்து, ஆபிராமுக்கு ரொட்டியையும் திராட்சமதுவையும் கொண்டுவந்து அவரை ஆசீர்வதித்தவர் யார்?"
+      },
+      "options": [
+        {
+          "en": "Abimelech",
+          "ta": "அபிமெலேக்கு"
+        },
+        {
+          "en": "Jethro",
+          "ta": "எத்திரோ"
+        },
+        {
+          "en": "Lot",
+          "ta": "லோத்து"
+        },
+        {
+          "en": "Melchizedek",
+          "ta": "மெல்கிசேதேக்கு"
+        }
+      ],
+      "answer": 3,
+      "ref": "Genesis 14:18-20",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Melchizedek/",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "q_caiaphas",
+      "mode": "who",
+      "q": {
+        "en": "Who was the high priest at Jesus' trial before the Sanhedrin, and was the son-in-law of Annas?",
+        "ta": "யூத உயர் நீதிமன்றத்துக்கு முன்னால் இயேசு விசாரிக்கப்பட்டபோது தலைமைக் குருவாக இருந்தவரும், அன்னாவின் மருமகனுமாக இருந்தவர் யார்?"
+      },
+      "options": [
+        {
+          "en": "Gamaliel",
+          "ta": "கமாலியேல்"
+        },
+        {
+          "en": "Ananias",
+          "ta": "அனனியா"
+        },
+        {
+          "en": "Caiaphas",
+          "ta": "காய்பா"
+        },
+        {
+          "en": "Nicodemus",
+          "ta": "நிக்கொதேமு"
+        }
+      ],
+      "answer": 2,
+      "ref": "Matthew 26:57, 65; John 18:13",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Caiaphas/",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "q_jesus_about_30",
+      "mode": "basics",
+      "q": {
+        "en": "About how old was Jesus when he began his work?",
+        "ta": "இயேசு தன் ஊழியத்தை ஆரம்பித்தபோது அவருக்குச் சுமார் எத்தனை வயது?"
+      },
+      "options": [
+        {
+          "en": "33",
+          "ta": "33"
+        },
+        {
+          "en": "40",
+          "ta": "40"
+        },
+        {
+          "en": "25",
+          "ta": "25"
+        },
+        {
+          "en": "30",
+          "ta": "30"
+        }
+      ],
+      "answer": 3,
+      "ref": "Luke 3:23",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/luke/3/",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "q_elijah_ravens",
+      "mode": "basics",
+      "q": {
+        "en": "While Elijah hid by the valley of Cherith, what creatures brought him bread and meat morning and evening?",
+        "ta": "கேரீத் பள்ளத்தாக்கில் எலியா ஒளிந்திருந்தபோது, காலையிலும் சாயங்காலத்திலும் அவருக்கு ரொட்டியும் இறைச்சியும் கொண்டுவந்தவை எவை?"
+      },
+      "options": [
+        {
+          "en": "Doves",
+          "ta": "புறாக்கள்"
+        },
+        {
+          "en": "Ravens",
+          "ta": "அண்டங்காக்கைகள்"
+        },
+        {
+          "en": "Eagles",
+          "ta": "கழுகுகள்"
+        },
+        {
+          "en": "Quail",
+          "ta": "காடைகள்"
+        }
+      ],
+      "answer": 1,
+      "ref": "1 Kings 17:3-6",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/1-kings/17/",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "q_book_jacob_stairway",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book tells of Jacob's dream of a stairway reaching to heaven, with angels going up and down on it?",
+        "ta": "வானம் வரை எட்டிய ஒரு படிக்கட்டில் தேவதூதர்கள் ஏறி இறங்குவதை யாக்கோபு கனவில் பார்த்ததைப் பற்றி எந்த பைபிள் புத்தகம் சொல்கிறது?"
+      },
+      "options": [
+        {
+          "en": "Genesis",
+          "ta": "ஆதியாகமம்"
+        },
+        {
+          "en": "Exodus",
+          "ta": "யாத்திராகமம்"
+        },
+        {
+          "en": "Judges",
+          "ta": "நியாயாதிபதிகள்"
+        },
+        {
+          "en": "Ezekiel",
+          "ta": "எசேக்கியேல்"
+        }
+      ],
+      "answer": 0,
+      "ref": "Genesis 28:10-19",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/genesis/28/",
+      "added": "2026-12-27"
     }
   ],
   "removed": []

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "removed": [],
  "facts": [
   {
@@ -7100,6 +7100,223 @@
    "srcTitle": {
     "en": "Bible: Matthew 26",
     "ta": "பைபிள்: மத்தேயு 26"
+   }
+  },
+  {
+   "id": "ezra",
+   "cat": "character",
+   "scene": "city",
+   "book": 15,
+   "chapter": 7,
+   "title": {
+    "en": "Ezra, a teacher of Jehovah's Law",
+    "ta": "எஸ்றா, யெகோவாவின் திருச்சட்டத்தைக் கற்பித்தவர்"
+   },
+   "text": {
+    "en": "Ezra was a priest from Aaron's family and a skilled copyist and teacher of Jehovah's Law. He had set his heart on studying the Law, living by it and teaching it. In 468 B.C.E., when he led a group from Babylon to Jerusalem, he did not ask the king for soldiers; instead the people fasted and prayed, and Jehovah brought them there safely.",
+    "ta": "எஸ்றா ஆரோனின் குடும்பத்தில் வந்த ஒரு குருவாகவும், யெகோவாவின் திருச்சட்டத்தைத் திறமையாக நகல் எடுத்துக் கற்பித்தவராகவும் இருந்தார். அந்தச் சட்டத்தைப் படிக்கவும், அதன்படி வாழவும், அதைக் கற்பிக்கவும் அவர் மனதில் தீர்மானித்திருந்தார். கி.மு. 468-ல் பாபிலோனிலிருந்து எருசலேமுக்கு ஒரு கூட்டத்தை அழைத்துப்போனபோது, அவர் ராஜாவிடம் படைவீரர்களைக் கேட்கவில்லை; அதற்குப் பதிலாக மக்கள் விரதம் இருந்து ஜெபம் செய்தார்கள், யெகோவா அவர்களைப் பத்திரமாகக் கொண்டுபோய்ச் சேர்த்தார்."
+   },
+   "lesson": {
+    "en": "Study God's word, live by it, and then teach it to others.",
+    "ta": "கடவுளுடைய வார்த்தையைப் படியுங்கள், அதன்படி வாழுங்கள், பிறகு மற்றவர்களுக்குக் கற்றுக்கொடுங்கள்."
+   },
+   "ref": {
+    "en": "Ezra 7:1-10; 8:21-23, 31, 32",
+    "ta": "எஸ்றா 7:1-10; 8:21-23, 31, 32"
+   },
+   "added": "2026-12-27",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ezra/"
+   },
+   "srcTitle": {
+    "en": "Insight: Ezra",
+    "ta": "Insight: எஸ்றா"
+   }
+  },
+  {
+   "id": "azariah_oded",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 14,
+   "chapter": 15,
+   "title": {
+    "en": "Azariah urges Asa to search for Jehovah",
+    "ta": "யெகோவாவைத் தேடும்படி ஆசாவை அசரியா தூண்டுகிறார்"
+   },
+   "text": {
+    "en": "Jehovah's spirit came on the prophet Azariah son of Oded, and he went out to meet King Asa. He told the king and the people that if they kept looking for Jehovah, Jehovah would let them find him. Asa took courage, removed the disgusting idols from the land and led the people into a solemn covenant to seek Jehovah.",
+    "ta": "யெகோவாவின் சக்தி ஓதேதின் மகனான அசரியா என்ற தீர்க்கதரிசிமேல் வந்தது, அவர் ஆசா ராஜாவைச் சந்திக்கப் போனார். யெகோவாவைத் தொடர்ந்து தேடினால், அவரைக் கண்டுபிடிக்க அவர் விடுவார் என்று ராஜாவிடமும் மக்களிடமும் சொன்னார். ஆசா தைரியம் அடைந்து, அருவருப்பான சிலைகளை தேசத்திலிருந்து அகற்றினார்; யெகோவாவைத் தேடுவதாக மக்களை ஒரு உறுதியான ஒப்பந்தம் செய்ய வைத்தார்."
+   },
+   "lesson": {
+    "en": "A timely word of encouragement can move someone to serve Jehovah more fully.",
+    "ta": "சரியான நேரத்தில் சொல்லும் உற்சாகமான வார்த்தை, யெகோவாவுக்கு இன்னும் முழுமையாகச் சேவை செய்ய ஒருவரைத் தூண்டலாம்."
+   },
+   "ref": {
+    "en": "2 Chronicles 15:1-15",
+    "ta": "2 நாளாகமம் 15:1-15"
+   },
+   "added": "2026-12-27",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Azariah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Azariah",
+    "ta": "Insight: அசரியா"
+   }
+  },
+  {
+   "id": "no_bribes",
+   "cat": "law",
+   "scene": "city",
+   "book": 2,
+   "chapter": 23,
+   "title": {
+    "en": "No bribes for judges",
+    "ta": "நீதிபதிகள் லஞ்சம் வாங்கக் கூடாது"
+   },
+   "text": {
+    "en": "Jehovah's Law did not allow anyone in Israel to accept a bribe, because bribes bend justice and can even lead to innocent blood being shed. Jehovah himself judges fairly and never takes a bribe. Samuel's sons ignored this law, taking bribes and twisting judgment, unlike their father.",
+    "ta": "இஸ்ரவேலில் யாரும் லஞ்சம் வாங்க யெகோவாவின் திருச்சட்டம் அனுமதிக்கவில்லை; ஏனென்றால், லஞ்சம் நீதியைப் புரட்டுகிறது, அப்பாவிகளின் இரத்தம் சிந்தப்படுவதற்கும் காரணமாகலாம். யெகோவாவே பாரபட்சமில்லாமல் நியாயந்தீர்க்கிறார், ஒருபோதும் லஞ்சம் வாங்குவதில்லை. ஆனால் சாமுவேலின் மகன்கள், தங்கள் அப்பாவைப் போல் இல்லாமல், லஞ்சம் வாங்கி நியாயத்தைப் புரட்டினார்கள்."
+   },
+   "lesson": {
+    "en": "Don't let any gift or favor move you away from doing what is right.",
+    "ta": "எந்தப் பரிசோ சலுகையோ சரியானதைச் செய்வதிலிருந்து உங்களை விலக்கிவிட விடாதீர்கள்."
+   },
+   "ref": {
+    "en": "Exodus 23:8 · Deuteronomy 16:19 · 1 Samuel 8:3",
+    "ta": "யாத்திராகமம் 23:8 · உபாகமம் 16:19 · 1 சாமுவேல் 8:3"
+   },
+   "added": "2026-12-27",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Bribe/"
+   },
+   "srcTitle": {
+    "en": "Insight: Bribe",
+    "ta": "Insight: லஞ்சம்"
+   }
+  },
+  {
+   "id": "walk_modestly",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 33,
+   "chapter": 6,
+   "title": {
+    "en": "Walk modestly with your God",
+    "ta": "உங்கள் கடவுளோடு அடக்கமாக நடங்கள்"
+   },
+   "text": {
+    "en": "Through the prophet Micah, Jehovah summed up what he asks of his people: be just and fair with others, be loyal and kind, and walk modestly with him. Walking modestly means living in a way that pleases God, accepting our limits and admitting that we depend on Jehovah for everything.",
+    "ta": "மீகா தீர்க்கதரிசி மூலம், யெகோவா தன் மக்களிடம் எதிர்பார்ப்பதைச் சுருக்கமாகச் சொன்னார்: மற்றவர்களிடம் நியாயமாக நடந்துகொள்ளுங்கள், உண்மைப்பற்றுடனும் அன்புடனும் இருங்கள், அவரோடு அடக்கமாக நடங்கள். அடக்கமாக நடப்பது என்றால், கடவுளுக்குப் பிரியமான விதத்தில் வாழ்வது, நம் வரம்புகளை ஏற்றுக்கொள்வது, எல்லாவற்றுக்கும் யெகோவாவைச் சார்ந்திருக்கிறோம் என்பதை ஒத்துக்கொள்வது."
+   },
+   "lesson": {
+    "en": "Admit your limits and lean on Jehovah in every decision.",
+    "ta": "உங்கள் வரம்புகளை ஒத்துக்கொண்டு, ஒவ்வொரு தீர்மானத்திலும் யெகோவாவைச் சார்ந்திருங்கள்."
+   },
+   "ref": {
+    "en": "Micah 6:8",
+    "ta": "மீகா 6:8"
+   },
+   "added": "2026-12-27",
+   "src": {
+    "en": "https://www.jw.org/en/bible-teachings/bible-verses/micah-6-8/"
+   },
+   "srcTitle": {
+    "en": "Bible verses: Micah 6:8",
+    "ta": "பைபிள் வசனங்கள்: மீகா 6:8"
+   }
+  },
+  {
+   "id": "wicked_cultivators",
+   "cat": "parable",
+   "scene": "field",
+   "book": 40,
+   "chapter": 21,
+   "title": {
+    "en": "The cultivators who killed the son",
+    "ta": "மகனைக் கொன்ற தோட்டக்காரர்கள்"
+   },
+   "text": {
+    "en": "Jesus told of a man who planted a vineyard and rented it out to cultivators. When he sent slaves to collect his share of the fruit, the cultivators beat and killed them, and in the end they killed his son as well. The listeners said the owner would destroy those men and give the vineyard to others, and the religious leaders realized Jesus was speaking about them.",
+    "ta": "ஒருவர் திராட்சைத் தோட்டம் போட்டு, அதைத் தோட்டக்காரர்களுக்குக் குத்தகைக்கு விட்டதைப் பற்றி இயேசு சொன்னார். தன் பங்கு பழங்களை வாங்க அவர் அடிமைகளை அனுப்பியபோது, தோட்டக்காரர்கள் அவர்களை அடித்தார்கள், கொலையும் செய்தார்கள்; கடைசியில் அவருடைய மகனையும் கொன்றுபோட்டார்கள். அந்த ஆட்களைத் தோட்டச் சொந்தக்காரர் அழித்துவிட்டு, தோட்டத்தை வேறு ஆட்களுக்குக் கொடுப்பார் என்று கேட்டுக்கொண்டிருந்தவர்கள் சொன்னார்கள்; இயேசு தங்களைப் பற்றித்தான் பேசுகிறார் என்று மதத் தலைவர்கள் புரிந்துகொண்டார்கள்."
+   },
+   "lesson": {
+    "en": "Jehovah is patient, but he expects those he trusts with his work to produce good fruit.",
+    "ta": "யெகோவா பொறுமையானவர், ஆனால் தன் வேலையை ஒப்படைத்தவர்கள் நல்ல பலன் தர வேண்டுமென்று எதிர்பார்க்கிறார்."
+   },
+   "ref": {
+    "en": "Matthew 21:33-46",
+    "ta": "மத்தேயு 21:33-46"
+   },
+   "added": "2026-12-27",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/The-Greatest-Man-Who-Ever-Lived/Exposed-by-Vineyard-Illustrations/"
+   },
+   "srcTitle": {
+    "en": "Greatest Man: Vineyard Illustrations",
+    "ta": "மிகப் பெரிய மனிதர்: திராட்சைத் தோட்ட உவமைகள்"
+   }
+  },
+  {
+   "id": "shunammite_son",
+   "cat": "miracle",
+   "scene": "dawn",
+   "book": 12,
+   "chapter": 4,
+   "title": {
+    "en": "The Shunammite's son lives again",
+    "ta": "சூனேம் பெண்ணின் மகன் மறுபடியும் உயிர்பெறுகிறான்"
+   },
+   "text": {
+    "en": "A woman in Shunem and her husband often gave Elisha meals and a place to stay, and Jehovah blessed her with a son. Years later the boy fell ill in the field and died on her lap. She traveled about 30 kilometers to Elisha at Mount Carmel; he came back with her, prayed to Jehovah, and the child's body grew warm and he lived again.",
+    "ta": "சூனேம் ஊரைச் சேர்ந்த ஒரு பெண்ணும் அவளுடைய கணவரும் எலிசாவுக்கு அடிக்கடி சாப்பாடும் தங்க இடமும் கொடுத்தார்கள்; யெகோவா அவளுக்கு ஒரு மகனைக் கொடுத்து ஆசீர்வதித்தார். சில வருஷங்களுக்குப் பிறகு, அந்தப் பையன் வயலில் உடம்பு சரியில்லாமல் போய், அவளுடைய மடியிலேயே இறந்துபோனான். அவள் சுமார் 30 கிலோமீட்டர் பயணம் செய்து கர்மேல் மலையில் இருந்த எலிசாவிடம் போனாள்; அவர் அவளோடு வந்து, யெகோவாவிடம் ஜெபம் செய்தார், பையனின் உடம்பு சூடாகி அவன் மறுபடியும் உயிர்பெற்றான்."
+   },
+   "lesson": {
+    "en": "Jehovah notices the kindness we show his servants, and he has power over death.",
+    "ta": "தன் ஊழியர்களுக்கு நாம் காட்டும் அன்பை யெகோவா கவனிக்கிறார், மரணத்தின் மேலும் அவருக்கு அதிகாரம் இருக்கிறது."
+   },
+   "ref": {
+    "en": "2 Kings 4:8-37",
+    "ta": "2 ராஜாக்கள் 4:8-37"
+   },
+   "added": "2026-12-27",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/wp20100801/Lift-Up-Your-Son/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Lift Up Your Son",
+    "ta": "காவற்கோபுரம்: உன் மகனைத் தூக்கிக்கொள்"
+   }
+  },
+  {
+   "id": "josiah_named",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 11,
+   "chapter": 13,
+   "title": {
+    "en": "A king named before his birth",
+    "ta": "பிறப்பதற்கு முன்பே பெயர் சொல்லப்பட்ட ராஜா"
+   },
+   "text": {
+    "en": "A man of God stood before the altar King Jeroboam had set up and foretold that a king from David's family, named Josiah, would one day burn human bones on it. About 300 years later, King Josiah tore down that false worship and burned bones on the altar, just as Jehovah had said.",
+    "ta": "யெரொபெயாம் ராஜா அமைத்த பலிபீடத்துக்கு முன்னால் ஒரு கடவுளுடைய மனிதர் நின்று, தாவீதின் குடும்பத்தில் யோசியா என்ற பெயருடைய ஒரு ராஜா வருவார் என்றும், அந்தப் பலிபீடத்தின் மேல் மனித எலும்புகளைச் சுட்டெரிப்பார் என்றும் முன்னறிவித்தார். சுமார் 300 வருஷங்களுக்குப் பிறகு, யெகோவா சொன்னபடியே யோசியா ராஜா அந்தப் பொய் வணக்கத்தை ஒழித்து, அந்தப் பலிபீடத்தின் மேல் எலும்புகளைச் சுட்டெரித்தார்."
+   },
+   "lesson": {
+    "en": "What Jehovah foretells comes true, even centuries later.",
+    "ta": "யெகோவா முன்னறிவிப்பது, நூற்றாண்டுகள் கழித்தாலும் நிச்சயமாக நிறைவேறும்."
+   },
+   "ref": {
+    "en": "1 Kings 13:1, 2 · 2 Kings 23:15-17",
+    "ta": "1 ராஜாக்கள் 13:1, 2 · 2 ராஜாக்கள் 23:15-17"
+   },
+   "added": "2026-12-27",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/walk-courageously-with-god/kings-to-rebuilding-of-jerusalem/josiah-led-the-people-back-to-jehovah/"
+   },
+   "srcTitle": {
+    "en": "Walk With God: Josiah",
+    "ta": "கடவுளோடு நடங்கள்: யோசியா"
    }
   }
  ]
