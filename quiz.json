@@ -1949,6 +1949,156 @@
       "ref": "Genesis 28:10-19",
       "src": "https://www.jw.org/en/library/bible/study-bible/books/genesis/28/",
       "added": "2026-12-27"
+    },
+    {
+      "id": "q_lot_sodom",
+      "mode": "who",
+      "q": {
+        "en": "After parting from Abram, who chose the whole Jordan district and pitched his tent near Sodom?",
+        "ta": "ஆபிராமைவிட்டுப் பிரிந்த பிறகு, யோர்தான் பகுதி முழுவதையும் தேர்ந்தெடுத்து சோதோமுக்குப் பக்கத்தில் கூடாரம் போட்டவர் யார்?"
+      },
+      "options": [
+        {
+          "en": "Laban",
+          "ta": "லாபான்"
+        },
+        {
+          "en": "Nahor",
+          "ta": "நாகோர்"
+        },
+        {
+          "en": "Lot",
+          "ta": "லோத்து"
+        },
+        {
+          "en": "Ishmael",
+          "ta": "இஸ்மவேல்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Genesis 13:10-12",
+      "src": "https://wol.jw.org/en/wol/b/r1/lp-e/nwt/1/13",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "q_eutychus",
+      "mode": "who",
+      "q": {
+        "en": "Which young man fell from a third-story window while Paul was talking late at night in Troas, yet was taken home alive?",
+        "ta": "துரோவாவில் பவுல் இரவு நெடுநேரம் பேசிக்கொண்டிருந்தபோது மூன்றாவது மாடி ஜன்னலிலிருந்து விழுந்து, பிறகு உயிரோடு வீட்டுக்குக் கொண்டுபோகப்பட்ட இளைஞன் யார்?"
+      },
+      "options": [
+        {
+          "en": "Eutychus",
+          "ta": "ஐத்திகு"
+        },
+        {
+          "en": "Tychicus",
+          "ta": "தீகிக்கு"
+        },
+        {
+          "en": "Trophimus",
+          "ta": "துரோப்பீமு"
+        },
+        {
+          "en": "Aristarchus",
+          "ta": "அரிஸ்தர்க்கு"
+        }
+      ],
+      "answer": 0,
+      "ref": "Acts 20:7-12",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/acts/20",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "q_book_armor",
+      "mode": "book",
+      "q": {
+        "en": "Which letter tells Christians to put on the complete suit of armor from God, including the shield of faith and the sword of the spirit?",
+        "ta": "விசுவாசம் என்ற கேடயம், கடவுளுடைய சக்தியின் வாள் உட்பட, கடவுள் தரும் முழு கவசத்தையும் போட்டுக்கொள்ளும்படி கிறிஸ்தவர்களிடம் சொல்லும் கடிதம் எது?"
+      },
+      "options": [
+        {
+          "en": "Galatians",
+          "ta": "கலாத்தியர்"
+        },
+        {
+          "en": "Philippians",
+          "ta": "பிலிப்பியர்"
+        },
+        {
+          "en": "Colossians",
+          "ta": "கொலோசெயர்"
+        },
+        {
+          "en": "Ephesians",
+          "ta": "எபேசியர்"
+        }
+      ],
+      "answer": 3,
+      "ref": "Ephesians 6:11-17",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/ephesians/6/",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "q_mount_carmel",
+      "mode": "basics",
+      "q": {
+        "en": "On which mountain did Elijah gather all Israel and the prophets of Baal for the test of the true God?",
+        "ta": "உண்மைக் கடவுள் யார் என்று நிரூபிப்பதற்காக, இஸ்ரவேலர் எல்லாரையும் பாகாலின் தீர்க்கதரிசிகளையும் எலியா எந்த மலையில் கூட்டிச்சேர்த்தார்?"
+      },
+      "options": [
+        {
+          "en": "Mount Sinai",
+          "ta": "சீனாய் மலை"
+        },
+        {
+          "en": "Mount Carmel",
+          "ta": "கர்மேல் மலை"
+        },
+        {
+          "en": "Mount Hermon",
+          "ta": "எர்மோன் மலை"
+        },
+        {
+          "en": "Mount Gerizim",
+          "ta": "கெரிசீம் மலை"
+        }
+      ],
+      "answer": 1,
+      "ref": "1 Kings 18:19, 20",
+      "src": "https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/11/18",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "q_jordan_baptism",
+      "mode": "basics",
+      "q": {
+        "en": "Jesus came from Galilee to John to be baptized. In which river was it?",
+        "ta": "ஞானஸ்நானம் எடுப்பதற்காக இயேசு கலிலேயாவிலிருந்து யோவானிடம் வந்தார். அது எந்த ஆற்றில்?"
+      },
+      "options": [
+        {
+          "en": "The Euphrates",
+          "ta": "யூப்ரடிஸ்"
+        },
+        {
+          "en": "The Nile",
+          "ta": "நைல்"
+        },
+        {
+          "en": "The Jordan",
+          "ta": "யோர்தான்"
+        },
+        {
+          "en": "The Kishon",
+          "ta": "கீசோன்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Matthew 3:13-17",
+      "src": "https://wol.jw.org/en/wol/b/r1/lp-e/nwt/40/3",
+      "added": "2026-12-28"
     }
   ],
   "removed": []

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "removed": [],
  "facts": [
   {
@@ -7317,6 +7317,223 @@
    "srcTitle": {
     "en": "Walk With God: Josiah",
     "ta": "கடவுளோடு நடங்கள்: யோசியா"
+   }
+  },
+  {
+   "id": "ananias_damascus",
+   "cat": "character",
+   "scene": "city",
+   "book": 44,
+   "chapter": 9,
+   "title": {
+    "en": "Ananias visits Saul",
+    "ta": "சவுலைப் பார்க்கப் போன அனனியா"
+   },
+   "text": {
+    "en": "In a vision, Jesus told Ananias, a disciple in Damascus, to go to the house where Saul was staying. Ananias hesitated, since Saul was known for hurting Christians, but he obeyed. He laid his hands on Saul, Saul could see again, and he was baptized.",
+    "ta": "தமஸ்குவில் இருந்த அனனியா என்ற சீஷரிடம், சவுல் தங்கியிருந்த வீட்டுக்குப் போகும்படி இயேசு ஒரு தரிசனத்தில் சொன்னார். கிறிஸ்தவர்களைக் கொடுமைப்படுத்துகிறவன் என்று சவுலைப் பற்றி கேள்விப்பட்டிருந்ததால் அனனியா முதலில் தயங்கினார்; ஆனாலும் கீழ்ப்படிந்தார். அவர் சவுல்மேல் கைகளை வைத்ததும் சவுலுக்குப் பார்வை திரும்பி வந்தது, அவர் ஞானஸ்நானம் எடுத்தார்."
+   },
+   "lesson": {
+    "en": "Obey Jehovah's direction even when a task makes you nervous.",
+    "ta": "ஒரு வேலை பயமாக இருந்தாலும், யெகோவாவின் வழிநடத்துதலுக்குக் கீழ்ப்படியுங்கள்."
+   },
+   "ref": {
+    "en": "Acts 9:10-18 · Acts 22:12-16",
+    "ta": "அப்போஸ்தலர் 9:10-18 · அப்போஸ்தலர் 22:12-16"
+   },
+   "added": "2026-12-28",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ananias/"
+   },
+   "srcTitle": {
+    "en": "Insight: Ananias",
+    "ta": "Insight: அனனியா"
+   }
+  },
+  {
+   "id": "hanani",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 14,
+   "chapter": 16,
+   "title": {
+    "en": "Hanani the seer warns Asa",
+    "ta": "ஆசாவை எச்சரித்த தரிசனக்காரர் அனானி"
+   },
+   "text": {
+    "en": "King Asa of Judah paid the king of Syria for help in a war instead of leaning on Jehovah. Hanani the seer told Asa that this was foolish, because Jehovah looks for people whose hearts are fully his so he can show his strength for them. Asa got angry and had Hanani put in the stocks.",
+    "ta": "யூதாவின் ராஜா ஆசா, யெகோவாவை நம்பியிருப்பதற்குப் பதிலாக, போரில் உதவி கேட்டு சீரியாவின் ராஜாவுக்குப் பணம் கொடுத்தார். அது முட்டாள்தனம் என்று தரிசனக்காரரான அனானி ஆசாவிடம் சொன்னார்; முழு இதயத்தோடு தமக்குச் சேவை செய்கிறவர்களுக்காகத் தம் பலத்தைக் காட்ட யெகோவா அவர்களைத் தேடுகிறார் என்றும் சொன்னார். ஆசா கோபப்பட்டு அனானியைத் தொழுமரத்தில் மாட்டினார்."
+   },
+   "lesson": {
+    "en": "Rely on Jehovah first, and accept correction humbly when it comes.",
+    "ta": "முதலில் யெகோவாவையே நம்பியிருங்கள்; திருத்தம் கிடைக்கும்போது மனத்தாழ்மையோடு ஏற்றுக்கொள்ளுங்கள்."
+   },
+   "ref": {
+    "en": "2 Chronicles 16:1-3, 7-10",
+    "ta": "2 நாளாகமம் 16:1-3, 7-10"
+   },
+   "added": "2026-12-28",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hanani/"
+   },
+   "srcTitle": {
+    "en": "Insight: Hanani",
+    "ta": "Insight: அனானி"
+   }
+  },
+  {
+   "id": "passover",
+   "cat": "law",
+   "scene": "egypt",
+   "book": 2,
+   "chapter": 12,
+   "title": {
+    "en": "The first Passover",
+    "ta": "முதல் பஸ்கா"
+   },
+   "text": {
+    "en": "On Nisan 14 in 1513 B.C.E., each Israelite household killed a young sheep or goat and put its blood on the doorposts. That night the firstborn of Egypt died, but the houses marked with blood were passed over. Israel ate the roasted animal with unleavened bread and bitter greens, and kept the day every year as a memorial.",
+    "ta": "கி.மு. 1513-ல் நிசான் 14 அன்று, ஒவ்வொரு இஸ்ரவேல் குடும்பமும் ஒரு செம்மறியாட்டுக் குட்டியையோ வெள்ளாட்டுக் குட்டியையோ அடித்து, அதன் இரத்தத்தைக் கதவு நிலைகளில் பூசியது. அன்று இரவு எகிப்தின் முதல் பிறந்தவர்கள் இறந்தார்கள்; ஆனால் இரத்தம் பூசப்பட்ட வீடுகள் கடந்துபோகப்பட்டன. இஸ்ரவேலர் சுட்ட இறைச்சியைப் புளிப்பில்லாத ரொட்டியோடும் கசப்பான கீரையோடும் சாப்பிட்டார்கள்; ஒவ்வொரு வருஷமும் அந்த நாளை நினைவுநாளாக அனுசரித்தார்கள்."
+   },
+   "lesson": {
+    "en": "Remember with thanks how Jehovah saves his people; Christ is called our Passover lamb.",
+    "ta": "யெகோவா தம் மக்களைக் காப்பாற்றுவதை நன்றியோடு நினைத்துப் பாருங்கள்; கிறிஸ்து நம் பஸ்கா ஆட்டுக்குட்டி என்று அழைக்கப்படுகிறார்."
+   },
+   "ref": {
+    "en": "Exodus 12:1-14, 24-27 · 1 Corinthians 5:7",
+    "ta": "யாத்திராகமம் 12:1-14, 24-27 · 1 கொரிந்தியர் 5:7"
+   },
+   "added": "2026-12-28",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Passover/"
+   },
+   "srcTitle": {
+    "en": "Insight: Passover",
+    "ta": "Insight: பஸ்கா"
+   }
+  },
+  {
+   "id": "no_slander",
+   "cat": "principle",
+   "scene": "city",
+   "book": 20,
+   "chapter": 26,
+   "title": {
+    "en": "No wood, no fire",
+    "ta": "விறகு இல்லையென்றால் நெருப்பு இல்லை"
+   },
+   "text": {
+    "en": "Jehovah's Law told Israel not to go around spreading slander. Proverbs adds that repeating a matter can split close friends, and that a quarrel dies down when nobody keeps feeding it with talk, just as a fire goes out without wood.",
+    "ta": "மற்றவர்களைப் பற்றி அவதூறு பரப்பிக்கொண்டு திரியக் கூடாது என்று யெகோவாவின் திருச்சட்டம் இஸ்ரவேலருக்குச் சொன்னது. ஒரு விஷயத்தைத் திரும்பத் திரும்பச் சொல்வது நெருங்கிய நண்பர்களைக்கூடப் பிரித்துவிடும் என்றும், விறகு இல்லாமல் நெருப்பு அணைந்துவிடுவதுபோல, யாரும் பேசிப் பேசி தூண்டிவிடாவிட்டால் சண்டை அடங்கிவிடும் என்றும் நீதிமொழிகள் சொல்கிறது."
+   },
+   "lesson": {
+    "en": "When you hear a hurtful story about someone, let it stop with you.",
+    "ta": "ஒருவரைப் பற்றி புண்படுத்தும் பேச்சைக் கேட்டால், அது உங்களோடு நின்றுவிடட்டும்."
+   },
+   "ref": {
+    "en": "Leviticus 19:16 · Proverbs 17:9; 26:20",
+    "ta": "லேவியராகமம் 19:16 · நீதிமொழிகள் 17:9; 26:20"
+   },
+   "added": "2026-12-28",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Gossip-Slander/"
+   },
+   "srcTitle": {
+    "en": "Insight: Gossip, Slander",
+    "ta": "Insight: வீண்பேச்சு, அவதூறு"
+   }
+  },
+  {
+   "id": "shrewd_steward",
+   "cat": "parable",
+   "scene": "city",
+   "book": 42,
+   "chapter": 16,
+   "title": {
+    "en": "The steward who planned ahead",
+    "ta": "முன்யோசனையோடு நடந்த வீட்டு நிர்வாகி"
+   },
+   "text": {
+    "en": "In Jesus' illustration, a steward accused of wasting his master's goods was about to lose his job, so he made friends who could help him later. Jesus was not praising dishonesty. He urged his followers to use their material things to make friends with Jehovah and Jesus, who can welcome them into everlasting homes.",
+    "ta": "இயேசு சொன்ன உவமையில், எஜமானின் சொத்தை வீணாக்கியதாகக் குற்றம் சாட்டப்பட்ட ஒரு வீட்டு நிர்வாகி வேலையை இழக்கப்போனான்; அதனால், பிற்பாடு தனக்கு உதவக்கூடிய நண்பர்களைச் சம்பாதித்துக்கொண்டான். இயேசு நேர்மையின்மையைப் புகழவில்லை. நம்மிடம் இருக்கும் பொருள்களைப் பயன்படுத்தி யெகோவாவோடும் இயேசுவோடும் நட்பை வளர்த்துக்கொள்ளும்படி அவர் சொன்னார்; முடிவில்லாத வீடுகளுக்குள் அவர்கள் நம்மை வரவேற்பார்கள்."
+   },
+   "lesson": {
+    "en": "Use what you own to help others and support the Kingdom work, not just yourself.",
+    "ta": "உங்களிடம் இருப்பதை உங்களுக்காக மட்டுமல்ல, மற்றவர்களுக்கு உதவவும் கடவுளுடைய அரசாங்க வேலையை ஆதரிக்கவும் பயன்படுத்துங்கள்."
+   },
+   "ref": {
+    "en": "Luke 16:1-9",
+    "ta": "லூக்கா 16:1-9"
+   },
+   "added": "2026-12-28",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/watchtower-simplified-july-2017/seeking-riches-that-are-true/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Riches That Are True",
+    "ta": "காவற்கோபுரம்: உண்மையான செல்வம்"
+   }
+  },
+  {
+   "id": "ephphatha",
+   "cat": "miracle",
+   "scene": "sea",
+   "book": 41,
+   "chapter": 7,
+   "title": {
+    "en": "Be opened!",
+    "ta": "திறக்கப்படு!"
+   },
+   "text": {
+    "en": "In the Decapolis, people brought Jesus a deaf man who could hardly speak. Jesus took him away from the crowd, perhaps to spare him embarrassment, touched his ears and tongue, sighed deeply, and said \"Ephphatha,\" meaning \"Be opened.\" At once the man could hear and speak clearly.",
+    "ta": "தெக்கப்போலி பகுதியில், காது கேட்காத, சரியாகப் பேச முடியாத ஒருவரை மக்கள் இயேசுவிடம் கொண்டுவந்தார்கள். அவருக்குச் சங்கடம் ஏற்படாமல் இருப்பதற்காக இருக்கலாம், இயேசு அவரைக் கூட்டத்திலிருந்து தனியாக அழைத்துப்போய், அவருடைய காதுகளையும் நாக்கையும் தொட்டு, ஆழ்ந்த பெருமூச்சுவிட்டு, \"எப்பத்தா\" அதாவது \"திறக்கப்படு\" என்றார். உடனே அவருக்குக் காது கேட்டது, தெளிவாகப் பேசவும் முடிந்தது."
+   },
+   "lesson": {
+    "en": "Treat people's feelings with care when you help them.",
+    "ta": "மற்றவர்களுக்கு உதவும்போது அவர்களுடைய உணர்ச்சிகளை மதித்து நடந்துகொள்ளுங்கள்."
+   },
+   "ref": {
+    "en": "Mark 7:31-37",
+    "ta": "மாற்கு 7:31-37"
+   },
+   "added": "2026-12-28",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1001070635"
+   },
+   "srcTitle": {
+    "en": "Study note: Mark 7:33",
+    "ta": "ஆராய்ச்சிக் குறிப்பு: மாற்கு 7:33"
+   }
+  },
+  {
+   "id": "zeal_for_house",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 43,
+   "chapter": 2,
+   "title": {
+    "en": "Zeal for Jehovah's house",
+    "ta": "யெகோவாவின் ஆலயத்துக்கான பக்திவைராக்கியம்"
+   },
+   "text": {
+    "en": "At the Passover of 30 C.E., Jesus found merchants selling animals in the temple area. He drove them out and told them to stop making his Father's house a place of business. His disciples then remembered Psalm 69:9, which foretold that zeal for God's house would consume him.",
+    "ta": "கி.பி. 30-ன் பஸ்கா சமயத்தில், ஆலயப் பகுதியில் வியாபாரிகள் மிருகங்களை விற்றுக்கொண்டிருந்ததை இயேசு பார்த்தார். அவர்களைத் துரத்திவிட்டு, தம் தகப்பனுடைய வீட்டை வியாபாரக் கூடமாக்க வேண்டாம் என்று சொன்னார். கடவுளுடைய வீட்டின் மேலுள்ள பக்திவைராக்கியம் அவரை எரித்துவிடும் என்று சங்கீதம் 69:9-ல் முன்னறிவிக்கப்பட்டது அப்போது அவருடைய சீஷர்களுக்கு ஞாபகம் வந்தது."
+   },
+   "lesson": {
+    "en": "Let deep love for pure worship move you to act.",
+    "ta": "தூய வணக்கத்தின் மேல் உள்ள ஆழ்ந்த அன்பு உங்களைச் செயல்படத் தூண்டட்டும்."
+   },
+   "ref": {
+    "en": "Psalm 69:9 · John 2:13-17",
+    "ta": "சங்கீதம் 69:9 · யோவான் 2:13-17"
+   },
+   "added": "2026-12-28",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1001070670"
+   },
+   "srcTitle": {
+    "en": "Study note: John 2:17",
+    "ta": "ஆராய்ச்சிக் குறிப்பு: யோவான் 2:17"
    }
   }
  ]
