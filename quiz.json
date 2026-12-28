@@ -2099,6 +2099,156 @@
       "ref": "Matthew 3:13-17",
       "src": "https://wol.jw.org/en/wol/b/r1/lp-e/nwt/40/3",
       "added": "2026-12-28"
+    },
+    {
+      "id": "q_hannah_mother",
+      "mode": "who",
+      "q": {
+        "en": "Who was the mother of the prophet Samuel?",
+        "ta": "தீர்க்கதரிசி சாமுவேலின் அம்மா யார்?"
+      },
+      "options": [
+        {
+          "en": "Peninnah",
+          "ta": "பெனின்னாள்"
+        },
+        {
+          "en": "Hannah",
+          "ta": "அன்னாள்"
+        },
+        {
+          "en": "Naomi",
+          "ta": "நகோமி"
+        },
+        {
+          "en": "Elisabeth",
+          "ta": "எலிசபெத்"
+        }
+      ],
+      "answer": 1,
+      "ref": "1 Samuel 1:1, 2, 20",
+      "src": "https://www.jw.org/en/library/bible/nwt/books/1-samuel/1/",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "q_book_word_is_truth",
+      "mode": "book",
+      "q": {
+        "en": "In which Gospel does Jesus pray for his disciples and tell his Father, \"Your word is truth\"?",
+        "ta": "எந்தச் சுவிசேஷத்தில் இயேசு தம் சீஷர்களுக்காக ஜெபம் செய்து, \"உங்கள் வார்த்தைதான் சத்தியம்\" என்று தம் தகப்பனிடம் சொல்கிறார்?"
+      },
+      "options": [
+        {
+          "en": "Matthew",
+          "ta": "மத்தேயு"
+        },
+        {
+          "en": "Mark",
+          "ta": "மாற்கு"
+        },
+        {
+          "en": "Luke",
+          "ta": "லூக்கா"
+        },
+        {
+          "en": "John",
+          "ta": "யோவான்"
+        }
+      ],
+      "answer": 3,
+      "ref": "John 17:17",
+      "src": "https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/43/17",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "q_temple_seven_years",
+      "mode": "basics",
+      "q": {
+        "en": "How many years did Solomon spend building Jehovah's temple?",
+        "ta": "யெகோவாவின் ஆலயத்தைக் கட்ட சாலொமோன் எத்தனை வருஷங்கள் எடுத்துக்கொண்டார்?"
+      },
+      "options": [
+        {
+          "en": "Three",
+          "ta": "மூன்று"
+        },
+        {
+          "en": "Seven",
+          "ta": "ஏழு"
+        },
+        {
+          "en": "Twelve",
+          "ta": "பன்னிரண்டு"
+        },
+        {
+          "en": "Twenty",
+          "ta": "இருபது"
+        }
+      ],
+      "answer": 1,
+      "ref": "1 Kings 6:37, 38",
+      "src": "https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/11/6",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "q_josiah_age_eight",
+      "mode": "basics",
+      "q": {
+        "en": "How old was Josiah when he became king of Judah?",
+        "ta": "யூதாவின் ராஜாவானபோது யோசியாவுக்கு எத்தனை வயது?"
+      },
+      "options": [
+        {
+          "en": "Eight",
+          "ta": "எட்டு"
+        },
+        {
+          "en": "Twelve",
+          "ta": "பன்னிரண்டு"
+        },
+        {
+          "en": "Sixteen",
+          "ta": "பதினாறு"
+        },
+        {
+          "en": "Twenty-five",
+          "ta": "இருபத்தைந்து"
+        }
+      ],
+      "answer": 0,
+      "ref": "2 Kings 22:1",
+      "src": "https://wol.jw.org/en/wol/b/r1/lp-e/nwt/12/22",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "q_rhoda",
+      "mode": "who",
+      "q": {
+        "en": "Which servant girl was so overjoyed to hear Peter's voice at the gate that she ran inside without opening it?",
+        "ta": "வாசலில் பேதுருவின் குரலைக் கேட்டதும், சந்தோஷத்தில் கதவைத் திறக்காமலேயே உள்ளே ஓடிய வேலைக்காரப் பெண் யார்?"
+      },
+      "options": [
+        {
+          "en": "Lydia",
+          "ta": "லீதியாள்"
+        },
+        {
+          "en": "Dorcas",
+          "ta": "தொற்காள்"
+        },
+        {
+          "en": "Rhoda",
+          "ta": "ரோதை"
+        },
+        {
+          "en": "Priscilla",
+          "ta": "பிரிஸ்கில்லாள்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Acts 12:12-16",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Rhoda/",
+      "added": "2026-12-29"
     }
   ],
   "removed": []

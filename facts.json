@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "removed": [],
  "facts": [
   {
@@ -7534,6 +7534,223 @@
    "srcTitle": {
     "en": "Study note: John 2:17",
     "ta": "ஆராய்ச்சிக் குறிப்பு: யோவான் 2:17"
+   }
+  },
+  {
+   "id": "boaz",
+   "cat": "character",
+   "scene": "field",
+   "book": 8,
+   "chapter": 2,
+   "title": {
+    "en": "Boaz, a kind repurchaser",
+    "ta": "போவாஸ், அன்பான மீட்பர்"
+   },
+   "text": {
+    "en": "Boaz was a wealthy landowner in Bethlehem and a relative of Naomi's late husband, Elimelech. When Ruth came to glean in his field, he blessed her for her loyalty to Naomi and treated her generously. After a closer relative refused, Boaz bought back the family's land and married Ruth; their son Obed became King David's grandfather.",
+    "ta": "போவாஸ் பெத்லகேமில் வாழ்ந்த ஒரு பணக்கார நிலச்சொந்தக்காரர்; நகோமியின் இறந்துபோன கணவர் எலிமெலேக்குக்கு உறவினர். ரூத் அவருடைய வயலில் கதிர் பொறுக்க வந்தபோது, நகோமிக்கு அவள் காட்டிய உண்மைத்தன்மைக்காக அவளை ஆசீர்வதித்து, தாராளமாக நடத்தினார். நெருங்கிய உறவினர் ஒருவர் மறுத்த பிறகு, போவாஸ் அந்தக் குடும்ப நிலத்தை மீட்டு ரூத்தைத் திருமணம் செய்தார்; அவர்களுடைய மகன் ஓபேத் தாவீது ராஜாவின் தாத்தா ஆனார்."
+   },
+   "lesson": {
+    "en": "Be generous and kind, especially to those who are struggling.",
+    "ta": "கஷ்டப்படுகிறவர்களிடம் முக்கியமாகத் தாராளமாகவும் அன்பாகவும் நடந்துகொள்ளுங்கள்."
+   },
+   "ref": {
+    "en": "Ruth 2:1-12, 20; 4:1-17 · Matthew 1:5",
+    "ta": "ரூத் 2:1-12, 20; 4:1-17 · மத்தேயு 1:5"
+   },
+   "added": "2026-12-29",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Boaz-I/"
+   },
+   "srcTitle": {
+    "en": "Insight: Boaz",
+    "ta": "Insight: போவாஸ்"
+   }
+  },
+  {
+   "id": "nahum",
+   "cat": "prophet",
+   "scene": "stars",
+   "book": 34,
+   "chapter": 1,
+   "title": {
+    "en": "Nahum, a messenger of comfort",
+    "ta": "நாகூம், ஆறுதலின் தூதர்"
+   },
+   "text": {
+    "en": "Nahum, from Elkosh, prophesied in the seventh century B.C.E. His name means \"comforter.\" He announced that Jehovah would judge Nineveh, the bloodguilty capital of Assyria, and told Judah that their oppressor's power would end so they could keep their festivals. Nineveh was destroyed in 632 B.C.E.",
+    "ta": "எல்கோசைச் சேர்ந்த நாகூம் கி.மு. ஏழாம் நூற்றாண்டில் தீர்க்கதரிசனம் சொன்னார். அவருடைய பெயருக்கு \"ஆறுதல் சொல்கிறவர்\" என்று அர்த்தம். இரத்தப்பழி சுமந்த அசீரியாவின் தலைநகரான நினிவேயை யெகோவா நியாயந்தீர்ப்பார் என்று அவர் அறிவித்தார்; ஒடுக்கியவனின் பலம் முடிந்துவிடும், அதனால் பண்டிகைகளைக் கொண்டாடலாம் என்று யூதாவிடம் சொன்னார். கி.மு. 632-ல் நினிவே அழிக்கப்பட்டது."
+   },
+   "lesson": {
+    "en": "Jehovah's promises can comfort us even when oppression seems strong.",
+    "ta": "அடக்குமுறை பலமாகத் தெரிந்தாலும் யெகோவாவின் வாக்குறுதிகள் நமக்கு ஆறுதல் தரும்."
+   },
+   "ref": {
+    "en": "Nahum 1:1, 15; 3:1",
+    "ta": "நாகூம் 1:1, 15; 3:1"
+   },
+   "added": "2026-12-29",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nahum-Book-of"
+   },
+   "srcTitle": {
+    "en": "Insight: Nahum, Book of",
+    "ta": "Insight: நாகூம் புத்தகம்"
+   }
+  },
+  {
+   "id": "bull_and_donkey",
+   "cat": "law",
+   "scene": "field",
+   "book": 5,
+   "chapter": 22,
+   "title": {
+    "en": "A bull and a donkey under one yoke",
+    "ta": "ஒரே நுகத்தில் காளையும் கழுதையும்"
+   },
+   "text": {
+    "en": "The Law told Israelites not to plow with a bull and a donkey yoked together. The two animals differ in strength and pace, so pairing them would be hard on them. A related proverb says a righteous person cares for the needs of his animals.",
+    "ta": "காளையையும் கழுதையையும் ஒன்றாகப் பூட்டி உழக்கூடாது என்று திருச்சட்டம் இஸ்ரவேலர்களுக்குச் சொன்னது. அந்த இரண்டு மிருகங்களின் பலமும் நடையும் வித்தியாசமானவை; அதனால் அவற்றை ஒன்றாகப் பூட்டுவது அவற்றுக்குக் கஷ்டமாக இருக்கும். நீதிமான் தன் மிருகங்களின் தேவைகளைக் கவனித்துக்கொள்கிறான் என்று ஒரு நீதிமொழி சொல்கிறது."
+   },
+   "lesson": {
+    "en": "Be considerate, even toward animals in your care.",
+    "ta": "உங்கள் பொறுப்பில் இருக்கும் மிருகங்களிடம்கூட கரிசனையோடு நடந்துகொள்ளுங்கள்."
+   },
+   "ref": {
+    "en": "Deuteronomy 22:10 · Proverbs 12:10",
+    "ta": "உபாகமம் 22:10 · நீதிமொழிகள் 12:10"
+   },
+   "added": "2026-12-29",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Plowing/"
+   },
+   "srcTitle": {
+    "en": "Insight: Plowing",
+    "ta": "Insight: உழுதல்"
+   }
+  },
+  {
+   "id": "speak_truth",
+   "cat": "principle",
+   "scene": "city",
+   "book": 49,
+   "chapter": 4,
+   "title": {
+    "en": "Speak the truth with your neighbor",
+    "ta": "அயலாரிடம் உண்மை பேசுங்கள்"
+   },
+   "text": {
+    "en": "Paul told Christians to put away deceit and speak truth with one another, because they belong to one another like parts of one body. He apparently drew on Zechariah 8:16, and the Law also forbade dealing deceptively with others.",
+    "ta": "ஏமாற்றுவதை விட்டுவிட்டு ஒருவரோடொருவர் உண்மை பேசும்படி பவுல் கிறிஸ்தவர்களிடம் சொன்னார்; ஏனென்றால், ஒரே உடலின் உறுப்புகளைப் போல் அவர்கள் ஒருவருக்கொருவர் சொந்தமானவர்கள். அவர் சகரியா 8:16-ஐ மேற்கோள் காட்டியதாகத் தெரிகிறது; மற்றவர்களை ஏமாற்றக்கூடாது என்று திருச்சட்டமும் சொன்னது."
+   },
+   "lesson": {
+    "en": "Be honest with others; trust in the congregation depends on it.",
+    "ta": "மற்றவர்களிடம் நேர்மையாக இருங்கள்; சபையில் நம்பிக்கை அதைப் பொறுத்தே இருக்கிறது."
+   },
+   "ref": {
+    "en": "Ephesians 4:15, 25 · Zechariah 8:16 · Leviticus 19:11",
+    "ta": "எபேசியர் 4:15, 25 · சகரியா 8:16 · லேவியராகமம் 19:11"
+   },
+   "added": "2026-12-29",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/ephesians/4/"
+   },
+   "srcTitle": {
+    "en": "Study note: Ephesians 4:15",
+    "ta": "ஆராய்ச்சிக் குறிப்பு: எபேசியர் 4:15"
+   }
+  },
+  {
+   "id": "lamp_on_stand",
+   "cat": "parable",
+   "scene": "dawn",
+   "book": 40,
+   "chapter": 5,
+   "title": {
+    "en": "A lamp on a lampstand",
+    "ta": "விளக்குத்தண்டின் மேல் விளக்கு"
+   },
+   "text": {
+    "en": "Jesus told his disciples they were the light of the world. No one lights a lamp and hides it under a measuring basket; it is set on a lampstand so it lights up the whole house. In the same way, his followers should let their light shine so that others see their fine works and glorify their Father.",
+    "ta": "நீங்கள் உலகத்துக்கு ஒளியாக இருக்கிறீர்கள் என்று இயேசு தம் சீஷர்களிடம் சொன்னார். யாரும் விளக்கை ஏற்றி அளவுக்கூடையால் மூடிவைப்பதில்லை; வீடு முழுவதற்கும் வெளிச்சம் தர விளக்குத்தண்டின் மேல் வைக்கிறார்கள். அதேபோல், மற்றவர்கள் தங்களுடைய நல்ல செயல்களைப் பார்த்து பரலோகத் தகப்பனை மகிமைப்படுத்தும்படி அவருடைய சீஷர்கள் தங்கள் ஒளியைப் பிரகாசிக்க வைக்க வேண்டும்."
+   },
+   "lesson": {
+    "en": "Don't hide what you have learned; let your conduct and words honor Jehovah.",
+    "ta": "கற்றுக்கொண்டதை மறைத்துவைக்காதீர்கள்; உங்கள் நடத்தையும் பேச்சும் யெகோவாவுக்கு மகிமை சேர்க்கட்டும்."
+   },
+   "ref": {
+    "en": "Matthew 5:14-16",
+    "ta": "மத்தேயு 5:14-16"
+   },
+   "added": "2026-12-29",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/pc/r1/lp-e/1200020040/61/27"
+   },
+   "srcTitle": {
+    "en": "Aid: Lamp",
+    "ta": "Aid: விளக்கு"
+   }
+  },
+  {
+   "id": "leper_touched",
+   "cat": "miracle",
+   "scene": "city",
+   "book": 41,
+   "chapter": 1,
+   "title": {
+    "en": "\"I want to!\"",
+    "ta": "\"எனக்கு மனமிருக்கிறது!\""
+   },
+   "text": {
+    "en": "While Jesus was preaching in Galilee, a man covered with leprosy fell before him and said that Jesus could make him clean if he just wanted to. The Law required lepers to keep away from others, yet Jesus reached out, touched him and said he wanted to. The leprosy left at once, and Jesus told him to show himself to the priest.",
+    "ta": "இயேசு கலிலேயாவில் பிரசங்கித்துக்கொண்டிருந்தபோது, உடல் முழுவதும் தொழுநோய் இருந்த ஒருவன் அவர் முன் விழுந்து, \"நீங்கள் மனம் வைத்தால் என்னைச் சுத்தமாக்க முடியும்\" என்றான். தொழுநோயாளிகள் மற்றவர்களைவிட்டு விலகியிருக்க வேண்டும் என்று திருச்சட்டம் சொன்னது; ஆனாலும் இயேசு கையை நீட்டி அவனைத் தொட்டு, தமக்கு மனமிருக்கிறது என்று சொன்னார். உடனே தொழுநோய் நீங்கியது; குருவிடம் போய்க் காட்டும்படி இயேசு அவனிடம் சொன்னார்."
+   },
+   "lesson": {
+    "en": "Show compassion with your actions, not only your words.",
+    "ta": "வார்த்தைகளால் மட்டுமல்ல, செயல்களாலும் கரிசனை காட்டுங்கள்."
+   },
+   "ref": {
+    "en": "Mark 1:39-45 · Matthew 8:2-4 · Leviticus 13:45, 46",
+    "ta": "மாற்கு 1:39-45 · மத்தேயு 8:2-4 · லேவியராகமம் 13:45, 46"
+   },
+   "added": "2026-12-29",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/jesus/ministry-in-galilee/heals-leper/"
+   },
+   "srcTitle": {
+    "en": "Jesus—The Way: Chapter 25",
+    "ta": "இயேசு—வழி: அதிகாரம் 25"
+   }
+  },
+  {
+   "id": "pierced_one",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 43,
+   "chapter": 19,
+   "title": {
+    "en": "The one they pierced",
+    "ta": "அவர்கள் குத்தியவர்"
+   },
+   "text": {
+    "en": "Zechariah foretold that people would look to the one whom they had pierced. When Jesus had died on the stake, the soldiers did not break his legs, but one of them jabbed his side with a spear. John, who saw it, wrote that this fulfilled the scripture about looking to the one pierced.",
+    "ta": "தாங்கள் குத்தியவரை மக்கள் பார்ப்பார்கள் என்று சகரியா முன்னறிவித்தார். இயேசு கழுமரத்தில் இறந்த பிறகு, படைவீரர்கள் அவருடைய கால்களை முறிக்கவில்லை; ஆனால் அவர்களில் ஒருவன் ஈட்டியால் அவருடைய விலாவில் குத்தினான். அதை நேரில் பார்த்த யோவான், குத்தப்பட்டவரைப் பார்ப்பார்கள் என்ற வசனம் இதன் மூலம் நிறைவேறியது என்று எழுதினார்."
+   },
+   "lesson": {
+    "en": "Fulfilled details like this strengthen our trust in Jehovah's word.",
+    "ta": "இதுபோல் நிறைவேறிய விவரங்கள் யெகோவாவின் வார்த்தையின் மேல் நம் நம்பிக்கையைப் பலப்படுத்துகின்றன."
+   },
+   "ref": {
+    "en": "Zechariah 12:10 · John 19:33-37",
+    "ta": "சகரியா 12:10 · யோவான் 19:33-37"
+   },
+   "added": "2026-12-29",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/john/19/"
+   },
+   "srcTitle": {
+    "en": "Study Bible: John 19",
+    "ta": "படிப்பு பைபிள்: யோவான் 19"
    }
   }
  ]
