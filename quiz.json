@@ -2249,6 +2249,156 @@
       "ref": "Acts 12:12-16",
       "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Rhoda/",
       "added": "2026-12-29"
+    },
+    {
+      "id": "q_uzziah_leprosy",
+      "mode": "who",
+      "q": {
+        "en": "Which king of Judah was struck with leprosy when he proudly went into the temple to burn incense?",
+        "ta": "ஆலயத்துக்குள் போய் தூபம் காட்டத் துணிந்தபோது தொழுநோயால் தாக்கப்பட்ட யூதா ராஜா யார்?"
+      },
+      "options": [
+        {
+          "en": "Hezekiah",
+          "ta": "எசேக்கியா"
+        },
+        {
+          "en": "Uzziah",
+          "ta": "உசியா"
+        },
+        {
+          "en": "Josiah",
+          "ta": "யோசியா"
+        },
+        {
+          "en": "Asa",
+          "ta": "ஆசா"
+        }
+      ],
+      "answer": 1,
+      "ref": "2 Chronicles 26:16-21",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Uzziah/",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "q_book_feet_washing",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book tells how Jesus washed his apostles' feet and Peter at first refused?",
+        "ta": "இயேசு தன் அப்போஸ்தலர்களின் கால்களைக் கழுவியதையும், முதலில் பேதுரு மறுத்ததையும் சொல்லும் பைபிள் புத்தகம் எது?"
+      },
+      "options": [
+        {
+          "en": "Matthew",
+          "ta": "மத்தேயு"
+        },
+        {
+          "en": "Mark",
+          "ta": "மாற்கு"
+        },
+        {
+          "en": "Luke",
+          "ta": "லூக்கா"
+        },
+        {
+          "en": "John",
+          "ta": "யோவான்"
+        }
+      ],
+      "answer": 3,
+      "ref": "John 13:4-9",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/john/13",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "q_gideon_300",
+      "mode": "basics",
+      "q": {
+        "en": "How many men did Jehovah leave Gideon to fight Midian with, after the water test?",
+        "ta": "தண்ணீர் குடிக்கும் சோதனைக்குப் பிறகு, மீதியானியர்களோடு போரிட கிதியோனிடம் யெகோவா எத்தனை பேரை விட்டுவைத்தார்?"
+      },
+      "options": [
+        {
+          "en": "300",
+          "ta": "300"
+        },
+        {
+          "en": "1,000",
+          "ta": "1,000"
+        },
+        {
+          "en": "3,000",
+          "ta": "3,000"
+        },
+        {
+          "en": "10,000",
+          "ta": "10,000"
+        }
+      ],
+      "answer": 0,
+      "ref": "Judges 7:6-8",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/judges/7/",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "q_pentecost_3000",
+      "mode": "basics",
+      "q": {
+        "en": "About how many people were baptized on the day of Pentecost 33 C.E.?",
+        "ta": "கி.பி. 33 பெந்தெகொஸ்தே நாளில் சுமார் எத்தனை பேர் ஞானஸ்நானம் எடுத்தார்கள்?"
+      },
+      "options": [
+        {
+          "en": "120",
+          "ta": "120"
+        },
+        {
+          "en": "500",
+          "ta": "500"
+        },
+        {
+          "en": "3,000",
+          "ta": "3,000"
+        },
+        {
+          "en": "5,000",
+          "ta": "5,000"
+        }
+      ],
+      "answer": 2,
+      "ref": "Acts 2:41",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/acts/2",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "q_matthew_levi",
+      "mode": "who",
+      "q": {
+        "en": "Which tax collector, also called Levi, left his tax office to follow Jesus and became an apostle?",
+        "ta": "லேவி என்றும் அழைக்கப்பட்ட எந்த வரி வசூலிப்பவர், வரி அலுவலகத்தை விட்டு இயேசுவைப் பின்பற்றி அப்போஸ்தலரானார்?"
+      },
+      "options": [
+        {
+          "en": "Zacchaeus",
+          "ta": "சகேயு"
+        },
+        {
+          "en": "Thomas",
+          "ta": "தோமா"
+        },
+        {
+          "en": "Matthew",
+          "ta": "மத்தேயு"
+        },
+        {
+          "en": "Bartholomew",
+          "ta": "பர்த்தொலொமேயு"
+        }
+      ],
+      "answer": 2,
+      "ref": "Luke 5:27-29",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Matthew/",
+      "added": "2026-12-30"
     }
   ],
   "removed": []

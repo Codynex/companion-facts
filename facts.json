@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "removed": [],
  "facts": [
   {
@@ -7751,6 +7751,223 @@
    "srcTitle": {
     "en": "Study Bible: John 19",
     "ta": "படிப்பு பைபிள்: யோவான் 19"
+   }
+  },
+  {
+   "id": "jochebed",
+   "cat": "character",
+   "scene": "egypt",
+   "book": 2,
+   "chapter": 2,
+   "title": {
+    "en": "Jochebed hides her baby",
+    "ta": "யோகெபேத் தன் குழந்தையை மறைக்கிறாள்"
+   },
+   "text": {
+    "en": "Jochebed, a Levite woman married to Amram, was the mother of Miriam, Aaron and Moses. When Pharaoh ordered Hebrew baby boys killed, she hid Moses for three months, then placed him in a papyrus basket among the reeds of the Nile. Pharaoh's daughter found him, and Jochebed herself was given the job of nursing her own son.",
+    "ta": "லேவி கோத்திரத்தைச் சேர்ந்த யோகெபேத், அம்ராமின் மனைவி; மிரியாம், ஆரோன், மோசே ஆகியோரின் அம்மா. எபிரெய ஆண் குழந்தைகளைக் கொல்லும்படி பார்வோன் கட்டளையிட்டபோது, அவள் மோசேயை மூன்று மாதம் மறைத்து வைத்தாள்; பிறகு நாணல் பெட்டியில் வைத்து நைல் நதிக்கரையில் நாணல்களுக்கு நடுவே விட்டாள். பார்வோனின் மகள் அவனைக் கண்டெடுத்தாள்; தன் சொந்தப் பிள்ளைக்குப் பால் கொடுக்கும் வேலை யோகெபேத்துக்கே கிடைத்தது."
+   },
+   "lesson": {
+    "en": "Parents who act with courage and teach their children about Jehovah give them a lasting gift.",
+    "ta": "தைரியமாகச் செயல்பட்டு, பிள்ளைகளுக்கு யெகோவாவைப் பற்றிச் சொல்லிக்கொடுக்கும் பெற்றோர் அவர்களுக்கு நிலையான பரிசைக் கொடுக்கிறார்கள்."
+   },
+   "ref": {
+    "en": "Exodus 2:1-10 · Exodus 6:20",
+    "ta": "யாத்திராகமம் 2:1-10 · யாத்திராகமம் 6:20"
+   },
+   "added": "2026-12-30",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jochebed/"
+   },
+   "srcTitle": {
+    "en": "Insight: Jochebed",
+    "ta": "Insight: யோகெபேத்"
+   }
+  },
+  {
+   "id": "jahaziel",
+   "cat": "prophet",
+   "scene": "desert",
+   "book": 14,
+   "chapter": 20,
+   "title": {
+    "en": "Jahaziel: the battle is God's",
+    "ta": "யகாசியேல்: போர் கடவுளுடையது"
+   },
+   "text": {
+    "en": "When a huge enemy army threatened Judah, King Jehoshaphat and the people gathered to ask Jehovah for help. Jehovah's spirit came on Jahaziel, a Levite descended from Asaph, and he told them not to fear the crowd, because the battle belonged to God. They would not need to fight; they were to take their places, stand still and see Jehovah save them.",
+    "ta": "பெரிய எதிரிப் படை யூதாவைத் தாக்க வந்தபோது, யோசபாத் ராஜாவும் மக்களும் யெகோவாவிடம் உதவி கேட்க ஒன்றுகூடினார்கள். அப்போது, ஆசாபின் வம்சத்தில் வந்த லேவியனான யகாசியேல் மேல் யெகோவாவின் சக்தி வந்தது. அந்தக் கூட்டத்தைப் பார்த்துப் பயப்பட வேண்டாம், இந்தப் போர் கடவுளுடையது என்று அவர் சொன்னார். அவர்கள் சண்டை போட வேண்டியதில்லை; தங்கள் இடத்தில் அசையாமல் நின்று யெகோவா தரும் மீட்பைப் பார்த்தால் போதும் என்றார்."
+   },
+   "lesson": {
+    "en": "When a problem feels too big for us, we can pray and trust Jehovah to act.",
+    "ta": "ஒரு பிரச்சினை நம்மால் சமாளிக்க முடியாத அளவுக்குப் பெரிதாகத் தெரியும்போது, ஜெபம் செய்து யெகோவா செயல்படுவார் என்று நம்பலாம்."
+   },
+   "ref": {
+    "en": "2 Chronicles 20:14-17",
+    "ta": "2 நாளாகமம் 20:14-17"
+   },
+   "added": "2026-12-30",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jahaziel/"
+   },
+   "srcTitle": {
+    "en": "Insight: Jahaziel",
+    "ta": "Insight: யகாசியேல்"
+   }
+  },
+  {
+   "id": "sabbath_year",
+   "cat": "law",
+   "scene": "field",
+   "book": 3,
+   "chapter": 25,
+   "title": {
+    "en": "A rest year for the land",
+    "ta": "நிலத்துக்கு ஓய்வு வருஷம்"
+   },
+   "text": {
+    "en": "Every seventh year Israel's fields were to rest: no sowing, pruning or harvesting. Whatever grew by itself was food for the owner, his workers, foreigners and even animals. Jehovah promised that the sixth year's harvest would be enough to carry them through, and during the Festival of Booths in that year the Law was read aloud to everyone.",
+    "ta": "ஒவ்வொரு ஏழாம் வருஷமும் இஸ்ரவேலின் நிலங்களுக்கு ஓய்வு கொடுக்க வேண்டியிருந்தது; விதைக்கவோ, கிளை நறுக்கவோ, அறுவடை செய்யவோ கூடாது. தானாக விளைந்தது நிலச் சொந்தக்காரருக்கும், வேலையாட்களுக்கும், அன்னியர்களுக்கும், மிருகங்களுக்கும்கூட உணவாக இருந்தது. ஆறாம் வருஷ விளைச்சல் போதுமானதாக இருக்கும் என்று யெகோவா வாக்குக் கொடுத்தார்; அந்த வருஷம் கூடாரப் பண்டிகையின்போது திருச்சட்டம் எல்லாருக்கும் சத்தமாக வாசிக்கப்பட்டது."
+   },
+   "lesson": {
+    "en": "Putting Jehovah's ways first shows that we trust him to provide what we need.",
+    "ta": "யெகோவாவின் வழிகளுக்கு முதலிடம் கொடுக்கும்போது, நமக்குத் தேவையானதை அவர் தருவார் என்று நம்புவதைக் காட்டுகிறோம்."
+   },
+   "ref": {
+    "en": "Leviticus 25:1-7, 20-22 · Deuteronomy 31:10-13",
+    "ta": "லேவியராகமம் 25:1-7, 20-22 · உபாகமம் 31:10-13"
+   },
+   "added": "2026-12-30",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Sabbath-Year/"
+   },
+   "srcTitle": {
+    "en": "Insight: Sabbath Year",
+    "ta": "Insight: ஓய்வு வருஷம்"
+   }
+  },
+  {
+   "id": "love_enemies",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 40,
+   "chapter": 5,
+   "title": {
+    "en": "Love even your enemies",
+    "ta": "எதிரிகளையும் நேசியுங்கள்"
+   },
+   "text": {
+    "en": "Jesus taught his followers to keep loving their enemies and to pray for those who persecute them. His reason: Jehovah lets his sun shine and his rain fall on both good and bad people. Loving only those who love us back, Jesus said, is nothing special.",
+    "ta": "எதிரிகளைத் தொடர்ந்து நேசிக்கவும், துன்புறுத்துகிறவர்களுக்காக ஜெபம் செய்யவும் இயேசு தன் சீஷர்களுக்குக் கற்பித்தார். ஏனென்றால், யெகோவா நல்லவர்கள் மேலும் கெட்டவர்கள் மேலும் சூரியனைப் பிரகாசிக்கச் செய்கிறார், மழையைப் பெய்யச் செய்கிறார். நம்மை நேசிக்கிறவர்களை மட்டும் நேசிப்பது பெரிய விஷயமல்ல என்று இயேசு சொன்னார்."
+   },
+   "lesson": {
+    "en": "Praying for someone who treats us badly helps us imitate Jehovah's generous love.",
+    "ta": "நம்மிடம் மோசமாக நடந்துகொள்கிறவருக்காக ஜெபம் செய்வது, யெகோவாவின் தாராளமான அன்பைப் பின்பற்ற உதவுகிறது."
+   },
+   "ref": {
+    "en": "Matthew 5:43-48",
+    "ta": "மத்தேயு 5:43-48"
+   },
+   "added": "2026-12-30",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1978482"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Love Your Enemies",
+    "ta": "காவற்கோபுரம்: எதிரிகளை நேசியுங்கள்"
+   }
+  },
+  {
+   "id": "children_marketplace",
+   "cat": "parable",
+   "scene": "city",
+   "book": 40,
+   "chapter": 11,
+   "title": {
+    "en": "Children in the marketplace",
+    "ta": "சந்தையில் உட்கார்ந்திருக்கும் பிள்ளைகள்"
+   },
+   "text": {
+    "en": "Jesus compared his generation to children in a marketplace who complain that their friends would neither dance when the flute played nor mourn when they wailed. John lived simply without wine and was called demon-possessed; Jesus ate and drank normally and was called a glutton. Yet, Jesus said, wisdom is proved right by what it produces.",
+    "ta": "இயேசு தன் காலத்து மக்களை, சந்தையில் உட்கார்ந்திருக்கும் பிள்ளைகளுக்கு ஒப்பிட்டார்; புல்லாங்குழல் ஊதியபோது நண்பர்கள் ஆடவில்லை, ஒப்பாரி வைத்தபோது அழவுமில்லை என்று அந்தப் பிள்ளைகள் குறை சொன்னார்கள். திராட்சமது குடிக்காமல் எளிமையாக வாழ்ந்த யோவானைப் பேய் பிடித்தவன் என்றார்கள்; சாதாரணமாகச் சாப்பிட்டுக் குடித்த இயேசுவைப் பெருந்தீனிக்காரன் என்றார்கள். ஆனாலும், ஞானம் அதன் செயல்களால் சரியென்று நிரூபிக்கப்படும் என்று இயேசு சொன்னார்."
+   },
+   "lesson": {
+    "en": "We need not be discouraged when some find fault no matter what we do; good works speak for themselves.",
+    "ta": "நாம் என்ன செய்தாலும் சிலர் குறை கண்டுபிடிக்கும்போது சோர்ந்துபோக வேண்டியதில்லை; நல்ல செயல்களே உண்மையைக் காட்டும்."
+   },
+   "ref": {
+    "en": "Matthew 11:16-19 · Luke 7:31-35",
+    "ta": "மத்தேயு 11:16-19 · லூக்கா 7:31-35"
+   },
+   "added": "2026-12-30",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/pc/r1/lp-e/1200029049/1508/0"
+   },
+   "srcTitle": {
+    "en": "Jesus book: chapter 39",
+    "ta": "இயேசு புத்தகம்: அதிகாரம் 39"
+   }
+  },
+  {
+   "id": "flow_of_blood",
+   "cat": "miracle",
+   "scene": "city",
+   "book": 41,
+   "chapter": 5,
+   "title": {
+    "en": "A touch of his garment",
+    "ta": "அவருடைய மேலங்கியைத் தொட்டாள்"
+   },
+   "text": {
+    "en": "A woman had suffered from bleeding for 12 years and had spent everything on doctors, only to get worse. In the crowd she touched Jesus' outer garment, and the bleeding stopped at once. When Jesus asked who had touched him, she came trembling and told him everything, and he kindly called her \"Daughter\" and told her to go in peace.",
+    "ta": "ஒரு பெண் 12 வருஷங்களாக இரத்தப்போக்கினால் கஷ்டப்பட்டாள்; வைத்தியர்களுக்காகத் தன்னிடம் இருந்ததையெல்லாம் செலவு செய்தும் அவள் நிலைமை இன்னும் மோசமானது. கூட்டத்தில் அவள் இயேசுவின் மேலங்கியைத் தொட்டதும் இரத்தப்போக்கு உடனே நின்றது. தன்னைத் தொட்டது யார் என்று இயேசு கேட்டபோது, அவள் நடுங்கிக்கொண்டே வந்து எல்லாவற்றையும் சொன்னாள்; அவர் அன்போடு அவளை \"மகளே\" என்று கூப்பிட்டு, சமாதானத்தோடு போ என்றார்."
+   },
+   "lesson": {
+    "en": "Jesus' gentle words show how tenderly Jehovah cares for those who suffer.",
+    "ta": "கஷ்டப்படுகிறவர்கள்மேல் யெகோவா எவ்வளவு கனிவாக அக்கறை காட்டுகிறார் என்பதை இயேசுவின் மென்மையான வார்த்தைகள் காட்டுகின்றன."
+   },
+   "ref": {
+    "en": "Mark 5:25-34",
+    "ta": "மாற்கு 5:25-34"
+   },
+   "added": "2026-12-30",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/41/5"
+   },
+   "srcTitle": {
+    "en": "Study Bible: Mark 5",
+    "ta": "படிப்பு பைபிள்: மாற்கு 5"
+   }
+  },
+  {
+   "id": "spirit_poured_out",
+   "cat": "prophecy",
+   "scene": "dawn",
+   "book": 44,
+   "chapter": 2,
+   "title": {
+    "en": "Spirit on all sorts of people",
+    "ta": "எல்லா விதமான மக்கள்மேலும் சக்தி"
+   },
+   "text": {
+    "en": "Through Joel, Jehovah foretold that he would pour out his spirit on all sorts of people, and that sons and daughters would prophesy. At Pentecost 33 C.E., the disciples in Jerusalem received holy spirit and spoke in many languages. Peter explained that this was what Joel had foretold, and about 3,000 people were baptized that day.",
+    "ta": "எல்லா விதமான மக்கள்மேலும் தன் சக்தியைப் பொழிவதாகவும், மகன்களும் மகள்களும் தீர்க்கதரிசனம் சொல்வார்கள் என்றும் யெகோவா யோவேல் மூலம் முன்னறிவித்தார். கி.பி. 33 பெந்தெகொஸ்தே நாளில், எருசலேமில் இருந்த சீஷர்கள் கடவுளுடைய சக்தியைப் பெற்று பல மொழிகளில் பேசினார்கள். யோவேல் முன்னறிவித்தது இதுதான் என்று பேதுரு விளக்கினார்; அன்று சுமார் 3,000 பேர் ஞானஸ்நானம் எடுத்தார்கள்."
+   },
+   "lesson": {
+    "en": "Jehovah keeps his word, and he still gives his spirit to those who serve him.",
+    "ta": "யெகோவா தன் வார்த்தையைக் காப்பாற்றுகிறார்; தன்னைச் சேவிக்கிறவர்களுக்கு இன்றும் தன் சக்தியைக் கொடுக்கிறார்."
+   },
+   "ref": {
+    "en": "Joel 2:28, 29 · Acts 2:1-4, 16-18, 41",
+    "ta": "யோவேல் 2:28, 29 · அப்போஸ்தலர் 2:1-4, 16-18, 41"
+   },
+   "added": "2026-12-30",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/acts/2"
+   },
+   "srcTitle": {
+    "en": "Study Bible: Acts 2",
+    "ta": "படிப்பு பைபிள்: அப்போஸ்தலர் 2"
    }
   }
  ]
