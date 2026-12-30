@@ -2399,6 +2399,156 @@
       "ref": "Luke 5:27-29",
       "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Matthew/",
       "added": "2026-12-30"
+    },
+    {
+      "id": "q_jehoash_age_seven",
+      "mode": "who",
+      "q": {
+        "en": "Which boy, hidden in the temple for six years, was made king of Judah when he was about seven?",
+        "ta": "ஆலயத்தில் ஆறு வருஷம் மறைத்து வைக்கப்பட்டு, சுமார் ஏழு வயதில் யூதாவின் ராஜாவான சிறுவன் யார்?"
+      },
+      "options": [
+        {
+          "en": "Josiah",
+          "ta": "யோசியா"
+        },
+        {
+          "en": "Jehoash",
+          "ta": "யோவாஸ்"
+        },
+        {
+          "en": "Uzziah",
+          "ta": "உசியா"
+        },
+        {
+          "en": "Manasseh",
+          "ta": "மனாசே"
+        }
+      ],
+      "answer": 1,
+      "ref": "2 Kings 11:1-3, 21",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jehoash/",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "q_demetrius_silversmith",
+      "mode": "who",
+      "q": {
+        "en": "Which silversmith in Ephesus, who made shrines of Artemis, stirred up a riot against Paul's preaching?",
+        "ta": "அர்தேமி தேவியின் சிறிய கோயில்களைச் செய்த எந்த எபேசு வெள்ளி வேலைக்காரன், பவுலின் பிரசங்கத்துக்கு எதிராகக் கலவரத்தைத் தூண்டினான்?"
+      },
+      "options": [
+        {
+          "en": "Alexander",
+          "ta": "அலெக்சந்தர்"
+        },
+        {
+          "en": "Gallio",
+          "ta": "கல்லியோன்"
+        },
+        {
+          "en": "Tertullus",
+          "ta": "தெர்த்துல்லு"
+        },
+        {
+          "en": "Demetrius",
+          "ta": "தெமேத்திரியு"
+        }
+      ],
+      "answer": 3,
+      "ref": "Acts 19:23-29",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Demetrius/",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "q_book_fruitage_spirit",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book lists love, joy, peace and the other qualities of \"the fruitage of the spirit\"?",
+        "ta": "அன்பு, சந்தோஷம், சமாதானம் போன்ற \"கடவுளுடைய சக்தியால் பிறக்கும் குணங்களை\" பட்டியலிடும் பைபிள் புத்தகம் எது?"
+      },
+      "options": [
+        {
+          "en": "Galatians",
+          "ta": "கலாத்தியர்"
+        },
+        {
+          "en": "Ephesians",
+          "ta": "எபேசியர்"
+        },
+        {
+          "en": "Colossians",
+          "ta": "கொலோசெயர்"
+        },
+        {
+          "en": "James",
+          "ta": "யாக்கோபு"
+        }
+      ],
+      "answer": 0,
+      "ref": "Galatians 5:22, 23",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/galatians/5/",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "q_jacob_fourteen_years",
+      "mode": "basics",
+      "q": {
+        "en": "How many years did Jacob serve Laban for his two daughters, Leah and Rachel?",
+        "ta": "லேயாள், ராகேல் என்ற இரண்டு மகள்களுக்காக யாக்கோபு லாபானிடம் எத்தனை வருஷம் வேலை செய்தார்?"
+      },
+      "options": [
+        {
+          "en": "7 years",
+          "ta": "7 வருஷம்"
+        },
+        {
+          "en": "10 years",
+          "ta": "10 வருஷம்"
+        },
+        {
+          "en": "14 years",
+          "ta": "14 வருஷம்"
+        },
+        {
+          "en": "20 years",
+          "ta": "20 வருஷம்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Genesis 31:41",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/genesis/31",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "q_forty_days_appeared",
+      "mode": "basics",
+      "q": {
+        "en": "Over how many days did the resurrected Jesus appear to his apostles before going back to heaven?",
+        "ta": "உயிர்த்தெழுப்பப்பட்ட இயேசு பரலோகத்துக்குப் போவதற்கு முன் எத்தனை நாட்களாகத் தன் அப்போஸ்தலர்களுக்குத் தோன்றினார்?"
+      },
+      "options": [
+        {
+          "en": "3 days",
+          "ta": "3 நாட்கள்"
+        },
+        {
+          "en": "40 days",
+          "ta": "40 நாட்கள்"
+        },
+        {
+          "en": "7 days",
+          "ta": "7 நாட்கள்"
+        },
+        {
+          "en": "50 days",
+          "ta": "50 நாட்கள்"
+        }
+      ],
+      "answer": 1,
+      "ref": "Acts 1:3",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/acts/1",
+      "added": "2026-12-31"
     }
   ],
   "removed": []

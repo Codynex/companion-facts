@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "removed": [],
  "facts": [
   {
@@ -7968,6 +7968,223 @@
    "srcTitle": {
     "en": "Study Bible: Acts 2",
     "ta": "படிப்பு பைபிள்: அப்போஸ்தலர் 2"
+   }
+  },
+  {
+   "id": "philip_evangelizer",
+   "cat": "character",
+   "scene": "desert",
+   "book": 44,
+   "chapter": 8,
+   "title": {
+    "en": "Philip the evangelizer",
+    "ta": "சுவிசேஷகரான பிலிப்பு"
+   },
+   "text": {
+    "en": "Philip was one of seven men chosen to handle the daily food distribution for widows in Jerusalem. When persecution scattered the disciples, he preached in Samaria, then explained the Scriptures to an Ethiopian official on the road to Gaza, who got baptized. Years later he was living in Caesarea, and his four unmarried daughters prophesied.",
+    "ta": "எருசலேமில் விதவைகளுக்குத் தினமும் உணவு பகிர்ந்துகொடுக்கத் தேர்ந்தெடுக்கப்பட்ட ஏழு பேரில் பிலிப்புவும் ஒருவர். துன்புறுத்தலால் சீஷர்கள் சிதறிப்போனபோது, அவர் சமாரியாவில் பிரசங்கித்தார்; பிறகு காசாவுக்குப் போகும் வழியில் எத்தியோப்பிய அதிகாரி ஒருவருக்கு வேதவசனங்களை விளக்கினார், அவர் ஞானஸ்நானம் எடுத்தார். பல வருஷங்களுக்குப் பிறகு அவர் செசரியாவில் வாழ்ந்தார்; திருமணமாகாத அவருடைய நான்கு மகள்கள் தீர்க்கதரிசனம் சொன்னார்கள்."
+   },
+   "lesson": {
+    "en": "Humble work and zealous preaching both have a place in serving Jehovah.",
+    "ta": "தாழ்மையான வேலைக்கும் ஆர்வமான பிரசங்க வேலைக்கும் யெகோவாவின் சேவையில் இடம் இருக்கிறது."
+   },
+   "ref": {
+    "en": "Acts 6:1-6; 8:4-8, 26-40; 21:8, 9",
+    "ta": "அப்போஸ்தலர் 6:1-6; 8:4-8, 26-40; 21:8, 9"
+   },
+   "added": "2026-12-31",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Philip/"
+   },
+   "srcTitle": {
+    "en": "Insight: Philip",
+    "ta": "Insight: பிலிப்பு"
+   }
+  },
+  {
+   "id": "jehu_son_of_hanani",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 14,
+   "chapter": 19,
+   "title": {
+    "en": "Jehu, son of Hanani",
+    "ta": "அனானியின் மகன் ஏகூ"
+   },
+   "text": {
+    "en": "The prophet Jehu son of Hanani announced Jehovah's judgment on the house of Baasha, king of Israel. Years later a prophet of that name boldly asked King Jehoshaphat of Judah why he was helping the wicked King Ahab, yet also noted the good Jehoshaphat had done. Jehu's writings recorded Jehoshaphat's history.",
+    "ta": "அனானியின் மகனான ஏகூ தீர்க்கதரிசி, இஸ்ரவேல் ராஜாவான பாஷாவின் வம்சத்துக்கு எதிரான யெகோவாவின் தீர்ப்பை அறிவித்தார். பல வருஷங்களுக்குப் பிறகு, அதே பெயருடைய தீர்க்கதரிசி, பொல்லாத ராஜா ஆகாபுக்கு ஏன் உதவுகிறீர்கள் என்று யூதாவின் ராஜா யோசபாத்திடம் தைரியமாகக் கேட்டார்; ஆனால் யோசபாத் செய்த நல்ல காரியங்களையும் குறிப்பிட்டார். யோசபாத்தின் சரித்திரம் ஏகூவின் எழுத்துக்களில் பதிவானது."
+   },
+   "lesson": {
+    "en": "Give needed counsel with courage, and also recognize the good in others.",
+    "ta": "தேவையான ஆலோசனையைத் தைரியமாகக் கொடுங்கள், மற்றவர்களிடம் இருக்கும் நல்லதையும் பாராட்டுங்கள்."
+   },
+   "ref": {
+    "en": "1 Kings 16:1-4 · 2 Chronicles 19:1-3; 20:34",
+    "ta": "1 ராஜாக்கள் 16:1-4 · 2 நாளாகமம் 19:1-3; 20:34"
+   },
+   "added": "2026-12-31",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jehu/"
+   },
+   "srcTitle": {
+    "en": "Insight: Jehu",
+    "ta": "Insight: ஏகூ"
+   }
+  },
+  {
+   "id": "zelophehad_daughters",
+   "cat": "law",
+   "scene": "desert",
+   "book": 4,
+   "chapter": 27,
+   "title": {
+    "en": "Five daughters ask for land",
+    "ta": "நிலம் கேட்ட ஐந்து மகள்கள்"
+   },
+   "text": {
+    "en": "Zelophehad of the tribe of Manasseh died in the wilderness with no sons. His daughters Mahlah, Noah, Hoglah, Milcah and Tirzah asked Moses for their father's share of land. Moses took the case to Jehovah, who ruled that daughters with no brothers should inherit. Later they were told to marry within their father's tribe so the land would stay there.",
+    "ta": "மனாசே கோத்திரத்தைச் சேர்ந்த செலோப்பியாத் மகன்கள் இல்லாமல் வனாந்தரத்தில் இறந்துபோனார். அவருடைய மகள்களான மக்லாள், நோவாள், ஒக்லாள், மில்காள், திர்சாள் ஆகியோர் தங்கள் அப்பாவின் நிலப் பங்கைக் கேட்டு மோசேயிடம் வந்தார்கள். மோசே அந்த வழக்கை யெகோவாவிடம் கொண்டுபோனார்; சகோதரர்கள் இல்லாத மகள்களுக்குச் சொத்து கிடைக்க வேண்டும் என்று யெகோவா தீர்ப்பு சொன்னார். நிலம் அந்தக் கோத்திரத்திலேயே இருப்பதற்காக, அவர்கள் தங்கள் அப்பாவின் கோத்திரத்துக்குள் திருமணம் செய்ய வேண்டும் என்று பிறகு சொல்லப்பட்டது."
+   },
+   "lesson": {
+    "en": "Jehovah is impartial and listens when his servants bring a sincere concern to him.",
+    "ta": "யெகோவா பாரபட்சம் இல்லாதவர்; தன் ஊழியர்கள் உண்மையான கவலையோடு வரும்போது அவர் கேட்கிறார்."
+   },
+   "ref": {
+    "en": "Numbers 27:1-11; 36:1-12",
+    "ta": "எண்ணாகமம் 27:1-11; 36:1-12"
+   },
+   "added": "2026-12-31",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Zelophehad/"
+   },
+   "srcTitle": {
+    "en": "Insight: Zelophehad",
+    "ta": "Insight: செலோப்பியாத்"
+   }
+  },
+  {
+   "id": "sheep_and_goats",
+   "cat": "parable",
+   "scene": "field",
+   "book": 40,
+   "chapter": 25,
+   "title": {
+    "en": "The sheep and the goats",
+    "ta": "செம்மறியாடுகளும் வெள்ளாடுகளும்"
+   },
+   "text": {
+    "en": "Jesus said that when the Son of man sits on his glorious throne, he will separate people as a shepherd separates sheep from goats. Those who helped his brothers with food, drink, clothing and care are treated as having helped him, and they receive everlasting life. Those who refused to help are cut off forever.",
+    "ta": "மனிதகுமாரன் தன்னுடைய மகிமையான சிம்மாசனத்தில் உட்காரும்போது, மேய்ப்பன் செம்மறியாடுகளை வெள்ளாடுகளிலிருந்து பிரிப்பதுபோல் மக்களைப் பிரிப்பார் என்று இயேசு சொன்னார். அவருடைய சகோதரர்களுக்கு உணவு, தண்ணீர், உடை கொடுத்து கவனித்துக்கொண்டவர்கள் அவருக்கே உதவி செய்ததாகக் கருதப்பட்டு, முடிவில்லாத வாழ்வைப் பெறுகிறார்கள். உதவ மறுத்தவர்கள் என்றென்றுமாக அழிக்கப்படுகிறார்கள்."
+   },
+   "lesson": {
+    "en": "Jesus takes personally the kindness we show to his brothers.",
+    "ta": "இயேசுவின் சகோதரர்களுக்கு நாம் காட்டும் அன்பை அவர் தனக்கே காட்டியதாக எடுத்துக்கொள்கிறார்."
+   },
+   "ref": {
+    "en": "Matthew 25:31-46",
+    "ta": "மத்தேயு 25:31-46"
+   },
+   "added": "2026-12-31",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/matthew/25"
+   },
+   "srcTitle": {
+    "en": "Study Bible: Matthew 25",
+    "ta": "படிப்பு பைபிள்: மத்தேயு 25"
+   }
+  },
+  {
+   "id": "syrophoenician_daughter",
+   "cat": "miracle",
+   "scene": "city",
+   "book": 41,
+   "chapter": 7,
+   "title": {
+    "en": "Crumbs from the table",
+    "ta": "மேஜையிலிருந்து விழும் துணுக்குகள்"
+   },
+   "text": {
+    "en": "In the region of Tyre and Sidon, a non-Israelite woman kept begging Jesus to free her daughter from a demon. Jesus tested her by saying it was not right to give the children's bread to little dogs. She humbly agreed but said little dogs still eat the crumbs that fall from the table. Jesus praised her faith, and her daughter was healed.",
+    "ta": "தீரு, சீதோன் பகுதியில், இஸ்ரவேலர் அல்லாத ஒரு பெண் தன் மகளைப் பேயிடமிருந்து விடுவிக்கும்படி இயேசுவிடம் திரும்பத் திரும்பக் கெஞ்சினாள். பிள்ளைகளின் ரொட்டியை நாய்க்குட்டிகளுக்குப் போடுவது சரியல்ல என்று சொல்லி இயேசு அவளைச் சோதித்தார். அவள் தாழ்மையாக அதை ஒப்புக்கொண்டாலும், மேஜையிலிருந்து விழும் துணுக்குகளை நாய்க்குட்டிகளும் சாப்பிடுகின்றனவே என்றாள். இயேசு அவளுடைய விசுவாசத்தைப் பாராட்டினார், அவளுடைய மகள் குணமானாள்."
+   },
+   "lesson": {
+    "en": "Humble, persistent faith is precious to Jehovah and to Jesus.",
+    "ta": "தாழ்மையோடு விடாமல் காட்டும் விசுவாசம் யெகோவாவுக்கும் இயேசுவுக்கும் மதிப்புள்ளது."
+   },
+   "ref": {
+    "en": "Mark 7:24-30 · Matthew 15:21-28",
+    "ta": "மாற்கு 7:24-30 · மத்தேயு 15:21-28"
+   },
+   "added": "2026-12-31",
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1200004286"
+   },
+   "srcTitle": {
+    "en": "Insight: Syrophoenician",
+    "ta": "Insight: சீரோபேனிக்கேயா"
+   }
+  },
+  {
+   "id": "peter_denial_foretold",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 42,
+   "chapter": 22,
+   "title": {
+    "en": "Before the rooster crows",
+    "ta": "சேவல் கூவுவதற்கு முன்"
+   },
+   "text": {
+    "en": "On his last night, Jesus told Peter that before a rooster crowed he would deny knowing him. That night in the courtyard of the high priest's house, Peter was recognized and denied Jesus three times, and then a rooster crowed. Jesus turned and looked at Peter, who remembered his words, went outside and wept bitterly.",
+    "ta": "தன்னுடைய கடைசி ராத்திரியில், சேவல் கூவுவதற்கு முன் தன்னைத் தெரியாது என்று பேதுரு மறுதலிப்பார் என்று இயேசு சொன்னார். அன்று ராத்திரி தலைமைக் குருவின் வீட்டு முற்றத்தில், மக்கள் பேதுருவை அடையாளம் கண்டபோது அவர் மூன்று தடவை இயேசுவை மறுதலித்தார்; உடனே சேவல் கூவியது. இயேசு திரும்பி பேதுருவைப் பார்த்தார்; அவர் சொன்னது பேதுருவுக்கு ஞாபகம் வந்து, வெளியே போய் மனம் உடைந்து அழுதார்."
+   },
+   "lesson": {
+    "en": "Even faithful people can fall, but sincere repentance opens the way back.",
+    "ta": "உண்மையுள்ளவர்கள்கூட தவறலாம், ஆனால் உண்மையான மனந்திரும்புதல் திரும்பி வர வழி திறக்கிறது."
+   },
+   "ref": {
+    "en": "Luke 22:34, 54-62 · John 13:38",
+    "ta": "லூக்கா 22:34, 54-62 · யோவான் 13:38"
+   },
+   "added": "2026-12-31",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/jesus/final-ministry/peter-denies-jesus/"
+   },
+   "srcTitle": {
+    "en": "Jesus book: Chapter 126",
+    "ta": "இயேசு புத்தகம்: அதிகாரம் 126"
+   }
+  },
+  {
+   "id": "throw_your_burden",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 19,
+   "chapter": 55,
+   "title": {
+    "en": "Throw your burden on Jehovah",
+    "ta": "உங்கள் பாரத்தை யெகோவாமேல் போடுங்கள்"
+   },
+   "text": {
+    "en": "David urged God's servants to throw their burden on Jehovah, who will support them, and Peter wrote that we can do this because God cares for us. We do it by praying, by reading and thinking about God's Word, by asking for holy spirit, and by talking with a trusted friend or an elder.",
+    "ta": "தங்கள் பாரத்தை யெகோவாமேல் போடும்படி தாவீது கடவுளுடைய ஊழியர்களை உற்சாகப்படுத்தினார்; அவர் நம்மைத் தாங்குவார். கடவுள் நம்மேல் அக்கறை காட்டுவதால் இப்படிச் செய்யலாம் என்று பேதுரு எழுதினார். ஜெபம் செய்வது, கடவுளுடைய வார்த்தையைப் படித்து யோசிப்பது, கடவுளுடைய சக்திக்காகக் கேட்பது, நம்பகமான நண்பரிடமோ மூப்பரிடமோ பேசுவது மூலம் இதைச் செய்யலாம்."
+   },
+   "lesson": {
+    "en": "When worries pile up, tell Jehovah about them in prayer and let him help you carry them.",
+    "ta": "கவலைகள் கூடும்போது, ஜெபத்தில் யெகோவாவிடம் சொல்லுங்கள்; அவற்றைச் சுமக்க அவர் உதவட்டும்."
+   },
+   "ref": {
+    "en": "Psalm 55:22 · 1 Peter 5:7 · Philippians 4:6, 7",
+    "ta": "சங்கீதம் 55:22 · 1 பேதுரு 5:7 · பிலிப்பியர் 4:6, 7"
+   },
+   "added": "2026-12-31",
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/watchtower-study-december-2016/throw-all-your-anxiety-on-jehovah/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Throw All Your Anxiety on Jehovah",
+    "ta": "காவற்கோபுரம்: கவலைகளை யெகோவாமேல் போடுங்கள்"
    }
   }
  ]
