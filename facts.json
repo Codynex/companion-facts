@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "removed": [],
  "facts": [
   {
@@ -8186,6 +8186,223 @@
     "en": "Watchtower: Throw All Your Anxiety on Jehovah",
     "ta": "காவற்கோபுரம்: கவலைகளை யெகோவாமேல் போடுங்கள்"
    }
+  },
+  {
+   "id": "hushai",
+   "cat": "character",
+   "scene": "city",
+   "book": 10,
+   "chapter": 15,
+   "title": {
+    "en": "Hushai, a loyal friend to David",
+    "ta": "தாவீதின் உண்மையுள்ள நண்பர் ஊசாய்"
+   },
+   "text": {
+    "en": "When Absalom rebelled, Hushai the Archite met the fleeing David on the Mount of Olives in mourning. At David's request he went back to Jerusalem, gained Absalom's trust, and talked him out of Ahithophel's plan to attack at once. That bought David time, and Hushai sent word to him through the priests Zadok and Abiathar.",
+    "ta": "அப்சலோம் கலகம் செய்தபோது, தப்பி ஓடிய தாவீதை அர்கியனான ஊசாய் ஒலிவ மலையில் துக்கத்தோடு சந்தித்தார். தாவீது கேட்டுக்கொண்டபடி எருசலேமுக்குத் திரும்பிப் போய், அப்சலோமின் நம்பிக்கையைச் சம்பாதித்தார்; உடனே தாக்க வேண்டும் என்ற அகித்தோப்பேலின் திட்டத்தை அவன் ஏற்காதபடி செய்தார். இதனால் தாவீதுக்கு நேரம் கிடைத்தது; ஆசாரியர்களான சாதோக், அபியத்தார் மூலம் ஊசாய் அவருக்குத் தகவல் அனுப்பினார்."
+   },
+   "lesson": {
+    "en": "A true friend stays loyal when things go badly and is willing to take risks to help.",
+    "ta": "உண்மையான நண்பர் கஷ்ட காலத்திலும் உண்மையாக இருப்பார்; உதவுவதற்காக ஆபத்தையும் எதிர்கொள்வார்."
+   },
+   "ref": {
+    "en": "2 Samuel 15:30-37; 16:16-19; 17:1-16 · 1 Chronicles 27:33",
+    "ta": "2 சாமுவேல் 15:30-37; 16:16-19; 17:1-16 · 1 நாளாகமம் 27:33"
+   },
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1200002114"
+   },
+   "srcTitle": {
+    "en": "Insight: Hushai",
+    "ta": "Insight: ஊசாய்"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "zechariah_jehoiada",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 14,
+   "chapter": 24,
+   "title": {
+    "en": "Zechariah, son of Jehoiada",
+    "ta": "யோய்தாவின் மகன் சகரியா"
+   },
+   "text": {
+    "en": "After the high priest Jehoiada died, King Jehoash turned away from pure worship. Jehoiada's son Zechariah, the king's own cousin, warned the people, but they stoned him in the temple courtyard on the king's order. As he died he asked Jehovah to see it and call them to account, and Jehovah did.",
+    "ta": "தலைமைக் குருவான யோய்தா இறந்த பிறகு, யோவாஸ் ராஜா தூய வணக்கத்தை விட்டு விலகினான். யோய்தாவின் மகனும் ராஜாவின் சொந்த ஒன்றுவிட்ட சகோதரனுமான சகரியா மக்களை எச்சரித்தார்; ஆனால் ராஜாவின் கட்டளைப்படி அவர்கள் அவரை ஆலய முற்றத்தில் கல்லெறிந்து கொன்றார்கள். சாகும்போது, யெகோவா இதைப் பார்த்து கணக்குக் கேட்கும்படி அவர் கேட்டார்; யெகோவா அப்படியே செய்தார்."
+   },
+   "lesson": {
+    "en": "Speak up for what is right even when it is unpopular, and leave justice in Jehovah's hands.",
+    "ta": "பலருக்குப் பிடிக்காவிட்டாலும் சரியானதைப் பேசுங்கள்; நியாயத்தை யெகோவாவின் கையில் விட்டுவிடுங்கள்."
+   },
+   "ref": {
+    "en": "2 Chronicles 24:17-25 · Luke 11:50, 51",
+    "ta": "2 நாளாகமம் 24:17-25 · லூக்கா 11:50, 51"
+   },
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Zechariah/"
+   },
+   "srcTitle": {
+    "en": "Insight: Zechariah",
+    "ta": "Insight: சகரியா"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "kid_mothers_milk",
+   "cat": "law",
+   "scene": "field",
+   "book": 2,
+   "chapter": 23,
+   "title": {
+    "en": "Not in its mother's milk",
+    "ta": "தாயின் பாலில் வேண்டாம்"
+   },
+   "text": {
+    "en": "Three times the Law said not to boil a young goat in its mother's milk. The milk given to feed the kid was not to be used to cook it. Similar laws kept a newborn animal with its mother for seven days and forbade killing an animal and its young on the same day.",
+    "ta": "ஆட்டுக்குட்டியை அதன் தாயின் பாலில் வேகவைக்கக் கூடாது என்று திருச்சட்டம் மூன்று தடவை சொன்னது. குட்டியை வளர்ப்பதற்காகக் கொடுக்கப்பட்ட பாலை அதைச் சமைக்கப் பயன்படுத்தக் கூடாது. இதுபோன்ற மற்ற சட்டங்களின்படி, புதிதாகப் பிறந்த மிருகம் ஏழு நாட்கள் தாயோடு இருக்க வேண்டும்; ஒரு மிருகத்தையும் அதன் குட்டியையும் ஒரே நாளில் வெட்டக் கூடாது."
+   },
+   "lesson": {
+    "en": "Jehovah's laws show his tenderness, so we too should treat even animals with kindness and respect.",
+    "ta": "யெகோவாவின் சட்டங்கள் அவருடைய கனிவைக் காட்டுகின்றன; நாமும் மிருகங்களைக்கூட அன்போடும் மதிப்போடும் நடத்த வேண்டும்."
+   },
+   "ref": {
+    "en": "Exodus 23:19; 34:26 · Deuteronomy 14:21 · Leviticus 22:27, 28",
+    "ta": "யாத்திராகமம் 23:19; 34:26 · உபாகமம் 14:21 · லேவியராகமம் 22:27, 28"
+   },
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/w20060401/Questions-From-Readers/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Questions From Readers",
+    "ta": "காவற்கோபுரம்: வாசகரின் கேள்விகள்"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "slave_from_field",
+   "cat": "parable",
+   "scene": "field",
+   "book": 42,
+   "chapter": 17,
+   "title": {
+    "en": "The slave in from the field",
+    "ta": "வயலிலிருந்து வந்த அடிமை"
+   },
+   "text": {
+    "en": "Jesus described a slave who comes home after plowing or tending sheep all day. His master does not tell him to sit and eat first; the slave gets his master's meal ready and serves him, then eats. Jesus said his disciples should likewise say they have only done what they ought to do.",
+    "ta": "நாள் முழுவதும் உழுதுவிட்டோ ஆடு மேய்த்துவிட்டோ வீட்டுக்கு வரும் ஒரு அடிமையைப் பற்றி இயேசு சொன்னார். முதலில் உட்கார்ந்து சாப்பிடும்படி எஜமான் அவனிடம் சொல்வதில்லை; அடிமை எஜமானுக்கு உணவைத் தயார் செய்து பரிமாறிய பின்புதான் சாப்பிடுகிறான். அதேபோல், செய்ய வேண்டியதைத்தான் செய்தோம் என்று சீஷர்கள் சொல்ல வேண்டும் என்று இயேசு சொன்னார்."
+   },
+   "lesson": {
+    "en": "Put Jehovah's will ahead of your own comfort, knowing he never forgets the work you do for him.",
+    "ta": "உங்கள் சௌகரியத்தைவிட யெகோவாவின் விருப்பத்துக்கு முதலிடம் கொடுங்கள்; அவருக்காக நீங்கள் செய்வதை அவர் ஒருபோதும் மறக்க மாட்டார்."
+   },
+   "ref": {
+    "en": "Luke 17:7-10 · Hebrews 6:10",
+    "ta": "லூக்கா 17:7-10 · எபிரெயர் 6:10"
+   },
+   "src": {
+    "en": "https://www.jw.org/en/library/magazines/ws20121215/you-are-a-trusted-steward/"
+   },
+   "srcTitle": {
+    "en": "Watchtower: You Are a Trusted Steward!",
+    "ta": "காவற்கோபுரம்: நீங்கள் நம்பகமான நிர்வாகி!"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "jordan_crossing",
+   "cat": "miracle",
+   "scene": "sea",
+   "book": 6,
+   "chapter": 3,
+   "title": {
+    "en": "The Jordan stops flowing",
+    "ta": "யோர்தான் நின்றது"
+   },
+   "text": {
+    "en": "At harvesttime the Jordan was overflowing its banks. Joshua told the people to follow the ark at a distance of about 2,000 cubits. As soon as the priests carrying it stepped into the edge of the water, the river stopped far upstream at the city of Adam, and the whole nation crossed on dry ground near Jericho while the priests stood in the riverbed.",
+    "ta": "அறுவடைக் காலத்தில் யோர்தான் கரைபுரண்டு ஓடிக்கொண்டிருந்தது. சுமார் 2,000 முழ இடைவெளி விட்டு பெட்டியைப் பின்தொடரும்படி யோசுவா மக்களிடம் சொன்னார். அதைச் சுமந்த குருமார்கள் தண்ணீரின் ஓரத்தில் கால் வைத்தவுடன், வெகு தூரத்திலுள்ள ஆதாம் நகரத்தருகே ஆறு நின்றது; குருமார்கள் ஆற்றின் நடுவில் நின்றபோது, முழு தேசமும் எரிகோவுக்கு எதிரே காய்ந்த தரையில் கடந்துபோனது."
+   },
+   "lesson": {
+    "en": "Faith often means taking the first step before Jehovah opens the way.",
+    "ta": "யெகோவா வழியைத் திறப்பதற்கு முன்பே முதல் அடியை எடுத்து வைப்பதுதான் பெரும்பாலும் விசுவாசம்."
+   },
+   "ref": {
+    "en": "Joshua 3:1-17",
+    "ta": "யோசுவா 3:1-17"
+   },
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/joshua/3/"
+   },
+   "srcTitle": {
+    "en": "Study Bible: Joshua 3",
+    "ta": "படிப்பு பைபிள்: யோசுவா 3"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "ram_two_horns",
+   "cat": "prophecy",
+   "scene": "stars",
+   "book": 27,
+   "chapter": 8,
+   "title": {
+    "en": "The ram with two horns",
+    "ta": "இரண்டு கொம்புள்ள செம்மறியாட்டுக் கடா"
+   },
+   "text": {
+    "en": "Daniel saw a ram with two tall horns, the higher one coming up later; it charged west, north and south, and nothing could stop it. The angel said it stood for the kings of Media and Persia. Persia, the later horn, rose above Media under Cyrus, and Cyrus went on to take Babylon in 539 B.C.E.",
+    "ta": "உயரமான இரண்டு கொம்புகள் உள்ள ஒரு செம்மறியாட்டுக் கடாவை தானியேல் பார்த்தார்; அதிக உயரமான கொம்பு பிறகுதான் முளைத்தது. அது மேற்கு, வடக்கு, தெற்கு திசைகளில் முட்டித் தள்ளியது; எதுவும் அதைத் தடுக்கவில்லை. அது மேதியா, பெர்சியா ராஜாக்களைக் குறிப்பதாகத் தேவதூதர் சொன்னார். பிறகு முளைத்த கொம்பான பெர்சியா, கோரேசின் கீழ் மேதியாவைவிட மேலோங்கியது; கி.மு. 539-ல் கோரேசு பாபிலோனைக் கைப்பற்றினார்."
+   },
+   "lesson": {
+    "en": "Seeing Bible prophecy come true builds trust that Jehovah's other promises will come true too.",
+    "ta": "பைபிள் தீர்க்கதரிசனங்கள் நிறைவேறியதைப் பார்க்கும்போது, யெகோவாவின் மற்ற வாக்குறுதிகளும் நிறைவேறும் என்ற நம்பிக்கை பலப்படுகிறது."
+   },
+   "ref": {
+    "en": "Daniel 8:3, 4, 20",
+    "ta": "தானியேல் 8:3, 4, 20"
+   },
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1977007"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Medo-Persia in Prophecy",
+    "ta": "காவற்கோபுரம்: தீர்க்கதரிசனத்தில் மேதிய-பெர்சியா"
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "costly_promise",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 19,
+   "chapter": 15,
+   "title": {
+    "en": "Keep your word, even when it costs",
+    "ta": "நஷ்டமானாலும் சொன்ன சொல்லைக் காப்பாற்றுங்கள்"
+   },
+   "text": {
+    "en": "Psalm 15 describes the person Jehovah welcomes as a guest in his tent: one who keeps a promise even when it turns out to be to his own loss. Jephthah kept his vow though it cost him his only child, and the psalmist wanted to pay his vows day after day.",
+    "ta": "யெகோவாவின் கூடாரத்தில் விருந்தாளியாக இருக்க அவர் வரவேற்கும் நபரைப் பற்றி சங்கீதம் 15 சொல்கிறது: தனக்கு நஷ்டமானாலும் கொடுத்த வாக்கை மாற்றாதவர். ஒரே பிள்ளையை இழக்க வேண்டியிருந்தும் யெப்தா தன் நேர்த்திக்கடனைக் காப்பாற்றினார்; தன் நேர்த்திக்கடன்களை நாள்தோறும் செலுத்த சங்கீதக்காரர் விரும்பினார்."
+   },
+   "lesson": {
+    "en": "Think before you promise, and once you give your word, keep it.",
+    "ta": "வாக்குக் கொடுப்பதற்கு முன் யோசியுங்கள்; கொடுத்த பின் அதைக் காப்பாற்றுங்கள்."
+   },
+   "ref": {
+    "en": "Psalm 15:1, 4; 61:8 · Judges 11:30-40",
+    "ta": "சங்கீதம் 15:1, 4; 61:8 · நியாயாதிபதிகள் 11:30-40"
+   },
+   "src": {
+    "en": "https://wol.jw.org/en/wol/d/r1/lp-e/1999682"
+   },
+   "srcTitle": {
+    "en": "Watchtower: Why Keep Your Promises?",
+    "ta": "காவற்கோபுரம்: வாக்குறுதிகளை ஏன் காப்பாற்ற வேண்டும்?"
+   },
+   "added": "2027-01-01"
   }
  ]
 }

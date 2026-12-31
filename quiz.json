@@ -2549,6 +2549,156 @@
       "ref": "Acts 1:3",
       "src": "https://www.jw.org/en/library/bible/study-bible/books/acts/1",
       "added": "2026-12-31"
+    },
+    {
+      "id": "q_naomi",
+      "mode": "who",
+      "q": {
+        "en": "Who was the mother-in-law of Ruth and Orpah, the widow of Elimelech from Bethlehem?",
+        "ta": "ரூத், ஒர்பாள் ஆகியோரின் மாமியாரும் பெத்லகேமைச் சேர்ந்த எலிமெலேக்கின் மனைவியுமானவர் யார்?"
+      },
+      "options": [
+        {
+          "en": "Hannah",
+          "ta": "அன்னாள்"
+        },
+        {
+          "en": "Deborah",
+          "ta": "தெபொராள்"
+        },
+        {
+          "en": "Naomi",
+          "ta": "நகோமி"
+        },
+        {
+          "en": "Rebekah",
+          "ta": "ரெபெக்காள்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Ruth 1:1-5",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Naomi/",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "q_book_grand_creator",
+      "mode": "book",
+      "q": {
+        "en": "Which Bible book tells young people to remember their Grand Creator in the days of their youth?",
+        "ta": "இளமைக் காலத்திலேயே மகத்தான படைப்பாளரை நினைக்கும்படி இளைஞர்களிடம் சொல்லும் பைபிள் புத்தகம் எது?"
+      },
+      "options": [
+        {
+          "en": "Ecclesiastes",
+          "ta": "பிரசங்கி"
+        },
+        {
+          "en": "Proverbs",
+          "ta": "நீதிமொழிகள்"
+        },
+        {
+          "en": "Song of Solomon",
+          "ta": "உன்னதப்பாட்டு"
+        },
+        {
+          "en": "Lamentations",
+          "ta": "புலம்பல்"
+        }
+      ],
+      "answer": 0,
+      "ref": "Ecclesiastes 12:1",
+      "src": "https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/21/12",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "q_pontius_pilate",
+      "mode": "who",
+      "q": {
+        "en": "Which Roman governor of Judea handed Jesus over to be executed?",
+        "ta": "இயேசுவைக் கொல்லப்படுவதற்கு ஒப்படைத்த யூதேயாவின் ரோம ஆளுநர் யார்?"
+      },
+      "options": [
+        {
+          "en": "Felix",
+          "ta": "பேலிக்ஸ்"
+        },
+        {
+          "en": "Festus",
+          "ta": "பெஸ்து"
+        },
+        {
+          "en": "Herod Antipas",
+          "ta": "ஏரோது அந்திப்பா"
+        },
+        {
+          "en": "Pontius Pilate",
+          "ta": "பொந்தியு பிலாத்து"
+        }
+      ],
+      "answer": 3,
+      "ref": "Luke 3:1 · Matthew 27:1-26",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Pilate/",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "q_nazareth_brought_up",
+      "mode": "basics",
+      "q": {
+        "en": "In which town of Galilee was Jesus brought up?",
+        "ta": "கலிலேயாவிலுள்ள எந்த ஊரில் இயேசு வளர்ந்தார்?"
+      },
+      "options": [
+        {
+          "en": "Capernaum",
+          "ta": "கப்பர்நகூம்"
+        },
+        {
+          "en": "Nazareth",
+          "ta": "நாசரேத்"
+        },
+        {
+          "en": "Cana",
+          "ta": "கானா"
+        },
+        {
+          "en": "Bethsaida",
+          "ta": "பெத்சாயிதா"
+        }
+      ],
+      "answer": 1,
+      "ref": "Luke 2:51; 4:16",
+      "src": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nazareth/",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "q_ark_distance_jordan",
+      "mode": "basics",
+      "q": {
+        "en": "Before crossing the Jordan, how far behind the ark were the Israelites told to keep?",
+        "ta": "யோர்தானைக் கடப்பதற்கு முன், பெட்டிக்கு எவ்வளவு தூரம் பின்னால் இருக்கும்படி இஸ்ரவேலர்களிடம் சொல்லப்பட்டது?"
+      },
+      "options": [
+        {
+          "en": "About 200 cubits",
+          "ta": "சுமார் 200 முழம்"
+        },
+        {
+          "en": "About 500 cubits",
+          "ta": "சுமார் 500 முழம்"
+        },
+        {
+          "en": "About 2,000 cubits",
+          "ta": "சுமார் 2,000 முழம்"
+        },
+        {
+          "en": "About 5,000 cubits",
+          "ta": "சுமார் 5,000 முழம்"
+        }
+      ],
+      "answer": 2,
+      "ref": "Joshua 3:4",
+      "src": "https://www.jw.org/en/library/bible/study-bible/books/joshua/3/",
+      "added": "2027-01-01"
     }
   ],
   "removed": []
