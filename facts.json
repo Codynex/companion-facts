@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "removed": [],
  "facts": [
   {
@@ -8403,6 +8403,223 @@
     "ta": "காவற்கோபுரம்: வாக்குறுதிகளை ஏன் காப்பாற்ற வேண்டும்?"
    },
    "added": "2027-01-01"
+  },
+  {
+   "id": "obed_edom",
+   "cat": "character",
+   "scene": "city",
+   "book": 10,
+   "chapter": 6,
+   "title": {
+    "en": "Obed-edom hosts the ark",
+    "ta": "பெட்டியை வீட்டில் வைத்த ஓபேத்-ஏதோம்"
+   },
+   "text": {
+    "en": "After Uzzah died, David left the ark of the covenant at the home of Obed-edom the Gittite, and it stayed there three months. Jehovah blessed Obed-edom and his whole household, and when David heard of it, he brought the ark on to Jerusalem with joy.",
+    "ta": "ஊசா இறந்த பிறகு, தாவீது ஒப்பந்தப் பெட்டியைக் காத்தியனான ஓபேத்-ஏதோமின் வீட்டில் வைத்தார்; அது அங்கே மூன்று மாதம் இருந்தது. யெகோவா ஓபேத்-ஏதோமையும் அவருடைய குடும்பம் முழுவதையும் ஆசீர்வதித்தார். அதைக் கேள்விப்பட்ட தாவீது சந்தோஷத்தோடு பெட்டியை எருசலேமுக்குக் கொண்டுபோனார்."
+   },
+   "lesson": {
+    "en": "Treat what belongs to Jehovah with respect, and he will bless your home.",
+    "ta": "யெகோவாவுக்குச் சொந்தமானவற்றை மதிப்போடு நடத்துங்கள்; அவர் உங்கள் வீட்டை ஆசீர்வதிப்பார்."
+   },
+   "ref": {
+    "en": "2 Samuel 6:10-12 · 1 Chronicles 13:13, 14",
+    "ta": "2 சாமுவேல் 6:10-12 · 1 நாளாகமம் 13:13, 14"
+   },
+   "added": "2027-01-02",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Obed-edom/"
+   },
+   "srcTitle": {
+    "en": "Insight: Obed-edom",
+    "ta": "Insight: ஓபேத்-ஏதோம்"
+   }
+  },
+  {
+   "id": "silas",
+   "cat": "prophet",
+   "scene": "city",
+   "book": 44,
+   "chapter": 16,
+   "title": {
+    "en": "Silas, a prophet who sang in prison",
+    "ta": "சிறையில் பாடிய தீர்க்கதரிசி சீலா"
+   },
+   "text": {
+    "en": "Silas, a prophet and leading brother in Jerusalem, helped take the decision on circumcision to Antioch. Traveling with Paul, he was beaten and put in stocks at Philippi, yet he prayed and sang there. Later, Peter wrote his first letter through him.",
+    "ta": "எருசலேமில் முன்நின்று வழிநடத்திய சகோதரரும் தீர்க்கதரிசியுமான சீலா, விருத்தசேதனம் பற்றிய தீர்மானத்தை அந்தியோகியாவுக்குக் கொண்டுபோக உதவினார். பவுலோடு பயணம் செய்தபோது, பிலிப்பியில் அடிக்கப்பட்டு தொழுமரத்தில் மாட்டப்பட்டார்; ஆனாலும் அங்கே ஜெபம் செய்து பாடினார். பிற்பாடு, பேதுரு தன் முதல் கடிதத்தை அவர் மூலம் எழுதினார்."
+   },
+   "lesson": {
+    "en": "Keep serving Jehovah with joy, even when things get hard.",
+    "ta": "கஷ்டங்கள் வந்தாலும் சந்தோஷத்தோடு யெகோவாவுக்குச் சேவை செய்துகொண்டே இருங்கள்."
+   },
+   "ref": {
+    "en": "Acts 15:22, 30-32, 40; 16:22-25 · 1 Peter 5:12",
+    "ta": "அப்போஸ்தலர் 15:22, 30-32, 40; 16:22-25 · 1 பேதுரு 5:12"
+   },
+   "added": "2027-01-02",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Silas/"
+   },
+   "srcTitle": {
+    "en": "Insight: Silas",
+    "ta": "Insight: சீலா"
+   }
+  },
+  {
+   "id": "awl_ear_slave",
+   "cat": "law",
+   "scene": "field",
+   "book": 2,
+   "chapter": 21,
+   "title": {
+    "en": "An ear pierced at the doorpost",
+    "ta": "வாசல் நிலையில் குத்தப்பட்ட காது"
+   },
+   "text": {
+    "en": "A Hebrew slave went free in the seventh year, but if he loved his master and chose to stay, he could serve for life. His master brought him to the doorpost and pierced his ear with an awl. The mark on his ear showed that he wanted to keep listening obediently to his master.",
+    "ta": "எபிரெய அடிமை ஏழாம் வருஷத்தில் விடுதலையானார்; ஆனால், தன் எஜமானை நேசித்து அவரிடமே இருக்க விரும்பினால், வாழ்நாள் முழுக்கச் சேவை செய்யலாம். எஜமான் அவரை வாசல் நிலைக்குக் கொண்டுபோய், ஒரு ஊசியால் அவருடைய காதைக் குத்துவார். கேட்கும் உறுப்பான காதில் இருந்த அந்த அடையாளம், அவர் தொடர்ந்து தன் எஜமானுக்குக் கீழ்ப்படிந்து கேட்க விரும்பியதைக் காட்டியது."
+   },
+   "lesson": {
+    "en": "Serve Jehovah willingly, out of love, always ready to listen to him.",
+    "ta": "அன்பினால், மனப்பூர்வமாக யெகோவாவுக்குச் சேவை செய்யுங்கள்; அவர் சொல்வதைக் கேட்க எப்போதும் தயாராக இருங்கள்."
+   },
+   "ref": {
+    "en": "Exodus 21:2, 5, 6",
+    "ta": "யாத்திராகமம் 21:2, 5, 6"
+   },
+   "added": "2027-01-02",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ear/"
+   },
+   "srcTitle": {
+    "en": "Insight: Ear",
+    "ta": "Insight: காது"
+   }
+  },
+  {
+   "id": "reasonableness",
+   "cat": "principle",
+   "scene": "dawn",
+   "book": 50,
+   "chapter": 4,
+   "title": {
+    "en": "Let your reasonableness be known",
+    "ta": "நியாயமானவர்கள் என்று பெயரெடுங்கள்"
+   },
+   "text": {
+    "en": "Paul urged Christians to let everyone see that they are reasonable. The Greek word has the sense of being yielding: fair, moderate and considerate, not rigidly insisting on the letter of a rule. James lists it as a mark of wisdom from above, and overseers must show it too.",
+    "ta": "தாங்கள் நியாயமானவர்கள் என்பதை எல்லாரும் பார்க்கும்படி நடந்துகொள்ள கிறிஸ்தவர்களைப் பவுல் உற்சாகப்படுத்தினார். அதற்கான கிரேக்க வார்த்தை விட்டுக்கொடுப்பதைக் குறிக்கிறது: நேர்மையாக, நிதானமாக, மற்றவர்களைப் புரிந்துகொண்டு நடப்பது; ஒரு விதியின் எழுத்துக்கு மட்டுமே பிடிவாதமாக ஒட்டிக்கொள்ளாமல் இருப்பது. பரலோக ஞானத்தின் அடையாளமாக யாக்கோபு இதைக் குறிப்பிடுகிறார்; கண்காணிகளும் இந்தக் குணத்தைக் காட்ட வேண்டும்."
+   },
+   "lesson": {
+    "en": "Be fair and considerate, ready to yield instead of insisting on your own way.",
+    "ta": "உங்கள் வழிதான் சரி என்று பிடிவாதம் பிடிக்காமல், நேர்மையாகவும் அனுசரணையாகவும் விட்டுக்கொடுங்கள்."
+   },
+   "ref": {
+    "en": "Philippians 4:5 · James 3:17 · 1 Timothy 3:2, 3",
+    "ta": "பிலிப்பியர் 4:5 · யாக்கோபு 3:17 · 1 தீமோத்தேயு 3:2, 3"
+   },
+   "added": "2027-01-02",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Reasonableness/"
+   },
+   "srcTitle": {
+    "en": "Insight: Reasonableness",
+    "ta": "Insight: நியாயத்தன்மை"
+   }
+  },
+  {
+   "id": "marriage_feast",
+   "cat": "parable",
+   "scene": "city",
+   "book": 40,
+   "chapter": 22,
+   "title": {
+    "en": "The king's marriage feast",
+    "ta": "ராஜா கொடுத்த கல்யாண விருந்து"
+   },
+   "text": {
+    "en": "A king prepared a marriage feast for his son, but the invited guests would not come. Some went off to their field or business; others killed his slaves. So the king had people gathered from the roads until the hall was full, yet a man without a wedding garment was thrown out. Many are invited, but few are chosen.",
+    "ta": "ஒரு ராஜா தன் மகனுக்குக் கல்யாண விருந்து ஏற்பாடு செய்தார்; ஆனால், அழைக்கப்பட்டவர்கள் வர மறுத்தார்கள். சிலர் தங்கள் வயலுக்கும் வியாபாரத்துக்கும் போய்விட்டார்கள்; மற்றவர்கள் அவருடைய அடிமைகளைக் கொன்றார்கள். அதனால், ராஜா தெருக்களிலிருந்து ஆட்களைக் கூட்டிவரச் செய்தார், மண்டபம் நிறைந்தது. ஆனால், கல்யாண உடை போடாத ஒருவன் வெளியே தள்ளப்பட்டான். அழைக்கப்பட்டவர்கள் அநேகர், தேர்ந்தெடுக்கப்பட்டவர்களோ சிலர்."
+   },
+   "lesson": {
+    "en": "Don't let daily concerns make you ignore Jehovah's invitation.",
+    "ta": "அன்றாடக் கவலைகளால் யெகோவாவின் அழைப்பை அலட்சியம் செய்துவிடாதீர்கள்."
+   },
+   "ref": {
+    "en": "Matthew 22:1-14",
+    "ta": "மத்தேயு 22:1-14"
+   },
+   "added": "2027-01-02",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/jesus/final-ministry/marriage-feast/"
+   },
+   "srcTitle": {
+    "en": "Jesus—The Way: The Marriage Feast",
+    "ta": "இயேசு—வழி: கல்யாண விருந்து"
+   }
+  },
+  {
+   "id": "aarons_rod",
+   "cat": "miracle",
+   "scene": "desert",
+   "book": 4,
+   "chapter": 17,
+   "title": {
+    "en": "The rod that grew almonds",
+    "ta": "வாதுமைப் பழம் காய்த்த கோல்"
+   },
+   "text": {
+    "en": "To stop Israel's complaining, the 12 tribal chieftains each put a rod bearing his name in the tent of meeting, with Aaron's name on Levi's rod. The next day Aaron's rod had budded, blossomed and produced ripe almonds. Jehovah had it kept before the Testimony as a sign.",
+    "ta": "இஸ்ரவேலர்களின் முணுமுணுப்பை நிறுத்த, 12 கோத்திரத் தலைவர்களும் தங்கள் பெயர் எழுதப்பட்ட கோலைச் சந்திப்புக் கூடாரத்தில் வைத்தார்கள்; லேவியின் கோலில் ஆரோனின் பெயர் இருந்தது. மறுநாள், ஆரோனின் கோல் துளிர்த்து, பூத்து, பழுத்த வாதுமைப் பழங்களைக் கொடுத்திருந்தது. ஒரு அடையாளமாக அதைச் சாட்சிப் பெட்டிக்கு முன்னால் வைக்கும்படி யெகோவா சொன்னார்."
+   },
+   "lesson": {
+    "en": "Respect those Jehovah has chosen to lead instead of complaining.",
+    "ta": "முணுமுணுப்பதற்குப் பதிலாக, யெகோவா தேர்ந்தெடுத்த வழிநடத்துபவர்களை மதியுங்கள்."
+   },
+   "ref": {
+    "en": "Numbers 17:1-10",
+    "ta": "எண்ணாகமம் 17:1-10"
+   },
+   "added": "2027-01-02",
+   "src": {
+    "en": "https://www.jw.org/en/library/bible/study-bible/books/numbers/17"
+   },
+   "srcTitle": {
+    "en": "Study Bible: Numbers 17",
+    "ta": "படிப்பு பைபிள்: எண்ணாகமம் 17"
+   }
+  },
+  {
+   "id": "office_of_oversight",
+   "cat": "prophecy",
+   "scene": "city",
+   "book": 44,
+   "chapter": 1,
+   "title": {
+    "en": "Another takes his place",
+    "ta": "அவன் பொறுப்பை வேறொருவர் எடுத்துக்கொண்டார்"
+   },
+   "text": {
+    "en": "David wrote that someone else would take over the position of oversight of an unfaithful man. After Judas betrayed Jesus, Peter applied these words, and about 120 disciples put forward two men. After prayer, lots were cast, and Matthias was counted with the eleven apostles.",
+    "ta": "உண்மையில்லாத ஒருவனுடைய கண்காணிப்புப் பொறுப்பை வேறொருவர் எடுத்துக்கொள்வார் என்று தாவீது எழுதினார். யூதாஸ் இயேசுவைக் காட்டிக்கொடுத்த பிறகு, பேதுரு அந்த வார்த்தைகளைக் குறிப்பிட்டார்; சுமார் 120 சீஷர்கள் இரண்டு பேரைத் தெரிவு செய்தார்கள். ஜெபம் செய்த பிறகு சீட்டுப் போடப்பட்டது; மத்தியா 11 அப்போஸ்தலர்களோடு சேர்த்து எண்ணப்பட்டார்."
+   },
+   "lesson": {
+    "en": "Jehovah's work goes on, even when someone proves unfaithful.",
+    "ta": "யாராவது உண்மையற்றவராக மாறினாலும், யெகோவாவின் வேலை தொடர்ந்து நடக்கும்."
+   },
+   "ref": {
+    "en": "Psalm 109:8 · Acts 1:15-26",
+    "ta": "சங்கீதம் 109:8 · அப்போஸ்தலர் 1:15-26"
+   },
+   "added": "2027-01-02",
+   "src": {
+    "en": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Matthias/"
+   },
+   "srcTitle": {
+    "en": "Insight: Matthias",
+    "ta": "Insight: மத்தியா"
+   }
   }
  ]
 }
